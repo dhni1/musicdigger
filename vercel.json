@@ -9,6 +9,10 @@
       "destination": "/index.html"
     },
     {
+      "source": "/listening/:path*",
+      "destination": "/index.html"
+    },
+    {
       "source": "/profile/:path*",
       "destination": "/index.html"
     },

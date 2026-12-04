@@ -1,6 +1,7 @@
 import { MAP_ZOOM_STEP, elements, state } from './shared/context.js';
 import {
   openLibraryView,
+  openListeningView,
   openProfileView,
   openSettingsView,
   resolveRouteKey,
@@ -10,7 +11,8 @@ import {
   toggleTheme,
   updateThemeUI,
 } from './shared/navigation.js';
-import { createHomePage } from './pages/home/index.js?v=20260716-1';
+import { createHomePage } from './pages/home/index.js?v=20261204-1';
+import { bindListeningPage } from './pages/listening/index.js';
 import { createMapPage } from './pages/map/index.js';
 import { createSpotifyService } from './services/spotify/index.js?v=20260716-1';
 
@@ -44,8 +46,15 @@ async function initialize() {
   bindEvents();
   updateThemeUI();
   spotifyService.renderSpotifyState();
-  await Promise.all([homePage.loadGenres(), spotifyService.initializeSpotify()]);
-  applyRouteFromLocation();
+  const localGenreCatalog = homePage.loadGenres();
+  bindListeningPage(elements.listeningView, localGenreCatalog);
+  if (resolveRouteKey(window.location.pathname) === 'listening') {
+    openListeningView({ updateHistory: false });
+  }
+  await Promise.all([localGenreCatalog, spotifyService.initializeSpotify()]);
+  if (state.currentView !== 'listening') {
+    applyRouteFromLocation();
+  }
 }
 
 function bindEvents() {
@@ -72,6 +81,9 @@ function bindEvents() {
   addClick(elements.navMap, mapPage.openMapView);
   addClick(elements.navLibrary, () => {
     openLibraryView(elements.navLibrary);
+  });
+  addClick(elements.navListening, () => {
+    openListeningView();
   });
   addClick(elements.navPlaylists, () => {
     setMenuOpen(false);
@@ -206,6 +218,9 @@ function applyRouteFromLocation() {
       break;
     case 'library':
       openLibraryView(elements.navLibrary, null, { updateHistory: false });
+      break;
+    case 'listening':
+      openListeningView({ updateHistory: false });
       break;
     case 'profile':
       openProfileView({ updateHistory: false });

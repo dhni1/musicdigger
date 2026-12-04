@@ -4,6 +4,7 @@ const ROUTE_PATHS = {
   home: '/',
   map: '/map',
   library: '/library',
+  listening: '/listening',
   profile: '/profile',
   settings: '/settings',
 };
@@ -63,6 +64,7 @@ function showView(view, options = {}) {
     ['home', elements.homeView],
     ['map', elements.mapView],
     ['library', elements.libraryView],
+    ['listening', elements.listeningView],
     ['profile', elements.profileView],
     ['settings', elements.settingsView],
   ].forEach(([name, element]) => {
@@ -98,6 +100,11 @@ function openProfileView(options = {}) {
     routeKey: options.routeKey ?? 'profile',
   });
   setActiveNav(elements.navProfile);
+}
+
+function openListeningView(options = {}) {
+  showView('listening', options);
+  setActiveNav(elements.navListening);
 }
 
 function openSettingsView(options = {}) {
@@ -147,6 +154,7 @@ function setActiveNav(target) {
     elements.navHome,
     elements.navMap,
     elements.navLibrary,
+    elements.navListening,
     elements.navPlaylists,
     elements.navProfile,
   ].forEach(button => {
@@ -157,6 +165,7 @@ function setActiveNav(target) {
 export {
   focusSection,
   openLibraryView,
+  openListeningView,
   openProfileView,
   openSettingsView,
   resolveRouteKey,

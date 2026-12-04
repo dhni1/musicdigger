@@ -16,7 +16,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="design.css?v=20260723-1">
+  <link rel="stylesheet" href="design.css?v=20261204-1">
   <script src="config.js"></script>
   <script src="spotify-config.js"></script>
 </head>
@@ -48,6 +48,9 @@
         </button>
         <button id="nav-library" class="dock-link" type="button" aria-label="Library">
           <span class="dock-icon" aria-hidden="true">♫</span><span>Library</span>
+        </button>
+        <button id="nav-listening" class="dock-link" type="button">
+          <span class="dock-icon" aria-hidden="true">▥</span><span>Listening</span>
         </button>
         <button id="nav-playlists" class="dock-link" type="button" aria-label="Playlists">
           <span class="dock-icon" aria-hidden="true">＋</span><span>Playlists</span>
@@ -389,6 +392,65 @@
           </section>
         </section>
 
+        <section id="listening-view" class="app-view listening-view" aria-labelledby="listening-title">
+          <header class="panel-surface listening-hero">
+            <div>
+              <h1 id="listening-title">청취 통계</h1>
+              <p>좋아했던 곡과 장르를 연도별, 월별, 주별로 돌아보세요.</p>
+            </div>
+            <div class="listening-import">
+              <div class="listening-import-actions">
+                <button id="listening-open-files" class="primary-button" type="button" aria-describedby="listening-import-help">기록 파일 열기</button>
+                <input id="listening-files" type="file" accept=".json,application/json" multiple hidden>
+                <button id="listening-clear" class="secondary-button" type="button" hidden>기록 지우기</button>
+              </div>
+              <a href="https://www.spotify.com/account/privacy/" target="_blank" rel="noreferrer">
+                Spotify에서 전체 스트리밍 기록 받기 <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </header>
+
+          <div class="listening-source">
+            <p id="listening-import-help">압축을 풀고 재생 기록 JSON 파일을 한 번에 선택하세요. 기록은 이 탭에서만 사용돼요.</p>
+            <p id="listening-status" role="status"></p>
+          </div>
+
+          <div id="listening-results" hidden>
+            <div class="panel-surface listening-controls">
+              <fieldset class="listening-periods">
+                <legend class="sr-only">집계 단위</legend>
+                <label><input class="sr-only" type="radio" name="listening-unit" value="year" checked><span>연간</span></label>
+                <label><input class="sr-only" type="radio" name="listening-unit" value="month"><span>월간</span></label>
+                <label><input class="sr-only" type="radio" name="listening-unit" value="week"><span>주간</span></label>
+              </fieldset>
+              <label class="listening-date">
+                <span class="sr-only">조회 기간</span>
+                <select id="listening-period"></select>
+              </label>
+              <dl class="listening-total">
+                <dt>총 청취 시간</dt>
+                <dd id="listening-total-time"></dd>
+              </dl>
+            </div>
+            <p class="listening-calendar">재생이 끝난 시각을 이 기기의 시간대로 표시해요. 한 주는 월요일에 시작해요.</p>
+
+            <div class="listening-charts">
+              <section class="panel-surface listening-chart" aria-labelledby="listening-tracks-title">
+                <h2 id="listening-tracks-title">곡 순위</h2>
+                <p>들은 시간이 긴 순으로 최대 10곡</p>
+                <ol id="listening-tracks" class="listening-ranks" role="list"></ol>
+              </section>
+              <section class="panel-surface listening-chart listening-chart-genres" aria-labelledby="listening-genres-title">
+                <h2 id="listening-genres-title">장르 순위</h2>
+                <p id="listening-coverage"></p>
+                <p id="listening-no-genres" class="empty-state" hidden>이 기간에 MusicDigger에서 장르를 확인할 수 있는 곡이 없어요.</p>
+                <ol id="listening-genres" class="listening-ranks" role="list"></ol>
+                <p>여러 장르에 속한 곡은 해당 장르마다 집계돼요.</p>
+              </section>
+            </div>
+          </div>
+        </section>
+
         <section id="profile-view" class="app-view profile-view">
           <section class="panel-surface profile-hero">
             <div class="section-heading">
@@ -648,6 +710,6 @@
       </div>
     </section>
   </div>
-  <script type="module" src="script.js?v=20260716-1"></script>
+  <script type="module" src="script.js?v=20261204-1"></script>
 </body>
 </html>

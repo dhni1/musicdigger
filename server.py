@@ -80,6 +80,7 @@ PUBLIC_PREFIXES = ("src/", "styles/", "data/")
 CLIENT_ROUTES = {
     "/",
     "/library",
+    "/listening",
     "/map",
     "/profile",
     "/settings",

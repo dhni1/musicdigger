@@ -28,26 +28,26 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
   const spotifyOembedCoverRequests = new Map();
 
   async function loadGenres() {
+    let bootstrapGenres;
     try {
-      const bootstrapGenres = await fetchLocalGenres();
-      commitGenreCatalog(bootstrapGenres, { usingBackendGenres: false });
+      bootstrapGenres = await fetchLocalGenres();
     } catch {
-      commitGenreCatalog(cloneGenres(BUILTIN_GENRES), {
-        usingBackendGenres: false,
-      });
+      bootstrapGenres = BUILTIN_GENRES;
     }
+    commitGenreCatalog(bootstrapGenres, { usingBackendGenres: false });
 
     if (state.filteredGenres.length > 0) {
       void showGenre(state.filteredGenres[0].id);
     }
 
     void refreshGenresFromBackend();
+    return bootstrapGenres;
   }
 
   async function fetchLocalGenres() {
     const [baseGenres, expandedGenres] = await Promise.all([
-      fetchGenreFile('data/genres.json'),
-      fetchGenreFile('data/genre-expansion.json').catch(() => []),
+      fetchGenreFile('/data/genres.json'),
+      fetchGenreFile('/data/genre-expansion.json').catch(() => []),
     ]);
     return cloneGenres(attachParentGenres([...baseGenres, ...expandedGenres]));
   }
