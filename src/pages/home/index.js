@@ -21,7 +21,7 @@ import {
 } from '../../shared/utils.js?v=20260716-1';
 
 function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActiveNav, showView }) {
-  const GENRE_CATALOG_VERSION = '20260716-1';
+  const GENRE_CATALOG_VERSION = '20261221-1';
   const GENRE_DETAIL_RETRY_MS = 60_000;
   const COVER_IMAGE_RETRY_DELAY_MS = 750;
   const genreDetailRequests = new Map();
