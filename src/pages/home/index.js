@@ -21,11 +21,12 @@ import {
 } from '../../shared/utils.js?v=20260716-1';
 
 function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActiveNav, showView }) {
-  const GENRE_CATALOG_VERSION = '20261221-1';
+  const GENRE_CATALOG_VERSION = '20261221-3';
   const GENRE_DETAIL_RETRY_MS = 60_000;
   const COVER_IMAGE_RETRY_DELAY_MS = 750;
   const genreDetailRequests = new Map();
   const spotifyOembedCoverRequests = new Map();
+  let browseScope = 'all';
 
   async function loadGenres() {
     let bootstrapGenres;
@@ -35,10 +36,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       bootstrapGenres = BUILTIN_GENRES;
     }
     commitGenreCatalog(bootstrapGenres, { usingBackendGenres: false });
-
-    if (state.filteredGenres.length > 0) {
-      void showGenre(state.filteredGenres[0].id);
-    }
 
     void refreshGenresFromBackend();
     return bootstrapGenres;
@@ -101,6 +98,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       nextGenres.forEach(genre => {
         const existing = existingGenres.get(genre.id);
         if (existing) {
+          genre.koreanName = genre.koreanName || existing.koreanName;
           genre.tracks = mergeTrackDetails(existing.tracks, genre.tracks);
         }
       });
@@ -114,7 +112,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
 
     state.genres = nextGenres;
     state.usingBackendGenres = usingBackendGenres;
-    elements.genreCount.textContent = String(state.genres.length);
     applySearch(state.searchQuery);
   }
 
@@ -123,16 +120,11 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       const backendGenres = await fetchBackendGenres();
       commitGenreCatalog(backendGenres, { usingBackendGenres: true });
 
-      const targetGenreId =
-        state.currentGenreId && state.genres.some(genre => genre.id === state.currentGenreId)
-          ? state.currentGenreId
-          : state.filteredGenres[0]?.id;
-
-      if (targetGenreId) {
-        void showGenre(targetGenreId);
+      if (state.currentGenreId) {
+        void showGenre(state.currentGenreId);
       }
     } catch {
-      updateSearchStatus(buildSearchToken(state.searchQuery));
+      // Keep the local catalogue available when the backend cannot respond.
     }
   }
 
@@ -200,40 +192,54 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
 
     state.genreListPage = 0;
 
-    if (state.currentGenreId && state.filteredGenres.some(genre => genre.id === state.currentGenreId)) {
+    if (state.currentGenreId) {
       ensureGenreVisibleInPage(state.currentGenreId);
     }
 
-    updateSearchStatus(keyword);
     renderGenreList();
     renderGenreMap();
 
-    if (state.filteredGenres.length === 0) {
+    const candidates = state.currentView === 'map' ? state.filteredGenres : getBrowseGenres();
+    if (candidates.length === 0) {
       renderEmptyGenre();
       return;
     }
 
-    const bestMatch = state.filteredGenres[0];
-    const exactMatch = keyword.normalized && [bestMatch.name, bestMatch.id].some(
-      value => buildSearchToken(value).normalized === keyword.normalized,
+    const bestMatch = candidates[0];
+    const exactMatch = keyword.normalized && getGenreNames(bestMatch).some(
+      value => compactSearchText(normalizeSearchText(value)) === keyword.compact,
     );
     if (
-      !state.filteredGenres.some(genre => genre.id === state.currentGenreId) ||
+      !candidates.some(genre => genre.id === state.currentGenreId) ||
       (exactMatch && bestMatch.id !== state.currentGenreId)
     ) {
       void showGenre(bestMatch.id);
     }
   }
 
-  function updateSearchStatus(keyword) {
-    updateGenrePagination(Boolean(keyword.normalized));
+  function setBrowseScope(scope) {
+    if (scope === browseScope) {
+      return;
+    }
+
+    browseScope = scope;
+    elements.browseAll.setAttribute('aria-pressed', String(scope === 'all'));
+    elements.browseKorean.setAttribute('aria-pressed', String(scope === 'korean'));
+
+    const previousGenre = state.currentGenreId;
+    applySearch(state.searchQuery);
+    if (previousGenre === state.currentGenreId) {
+      renderTracksForCurrentGenre();
+    }
+  }
+
+  function getGenreNames(genre) {
+    return [genre.name, genre.id, genre.koreanName, ...(genre.aliases ?? [])];
   }
 
   function getGenreSearchScore(genre, keyword) {
-    const primaryTerms = [genre.name, genre.id];
     const secondaryTerms = [
       genre.description,
-      ...(genre.aliases ?? []),
       ...(genre.spotifySeedGenres ?? []),
       ...(genre.spotifySearchTerms ?? []),
       ...(genre.subgenres ?? []).map(resolveGenreSearchLabel),
@@ -244,7 +250,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
 
     let score = 0;
 
-    primaryTerms.forEach(value => {
+    getGenreNames(genre).forEach(value => {
       score = Math.max(score, scoreSearchValue(value, keyword, 120, 90, 70));
     });
 
@@ -306,24 +312,34 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
 
   function normalizeSearchText(value) {
     return String(value ?? '')
+      .normalize('NFC')
       .toLowerCase()
-      .replace(/[^a-z0-9]+/g, ' ')
-      .replace(/\s+/g, ' ')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ')
       .trim();
   }
 
   function compactSearchText(value) {
-    return value.replace(/[^a-z0-9]+/g, '');
+    return value.replace(/\s+/g, '');
+  }
+
+  function getBrowseGenres() {
+    return browseScope === 'korean'
+      ? state.filteredGenres.filter(genre => genre.koreanName)
+      : state.filteredGenres;
+  }
+
+  function getBrowseGenreName(genre) {
+    return browseScope === 'korean' && genre.koreanName ? genre.koreanName : genre.name;
   }
 
   function getVisibleGenres() {
     clampGenreListPage();
     const start = state.genreListPage * DEFAULT_VISIBLE_GENRES;
-    return state.filteredGenres.slice(start, start + DEFAULT_VISIBLE_GENRES);
+    return getBrowseGenres().slice(start, start + DEFAULT_VISIBLE_GENRES);
   }
 
   function getGenrePageCount() {
-    return Math.max(1, Math.ceil(state.filteredGenres.length / DEFAULT_VISIBLE_GENRES));
+    return Math.max(1, Math.ceil(getBrowseGenres().length / DEFAULT_VISIBLE_GENRES));
   }
 
   function clampGenreListPage() {
@@ -331,50 +347,47 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
   }
 
   function ensureGenreVisibleInPage(genreId) {
-    const genreIndex = state.filteredGenres.findIndex(genre => genre.id === genreId);
+    const genreIndex = getBrowseGenres().findIndex(genre => genre.id === genreId);
 
     if (genreIndex >= 0) {
       state.genreListPage = Math.floor(genreIndex / DEFAULT_VISIBLE_GENRES);
     }
   }
 
-  function updateGenrePagination(isSearching = false) {
+  function updateGenrePagination() {
     if (!elements.genrePagePrev || !elements.genrePageNext || !elements.genrePageInfo) {
       return;
     }
 
     clampGenreListPage();
     const pageCount = getGenrePageCount();
-    const shouldShow = state.filteredGenres.length > DEFAULT_VISIBLE_GENRES;
+    const shouldShow = pageCount > 1;
 
-    elements.genrePagePrev.hidden = !shouldShow;
-    elements.genrePageNext.hidden = !shouldShow;
-    elements.genrePageInfo.hidden = !shouldShow;
+    elements.genrePageInfo.parentElement.hidden = !shouldShow;
     elements.genrePagePrev.disabled = !shouldShow || state.genreListPage === 0;
     elements.genrePageNext.disabled = !shouldShow || state.genreListPage >= pageCount - 1;
-    elements.genrePageInfo.textContent = shouldShow
-      ? `${state.genreListPage + 1} / ${pageCount}`
-      : isSearching && state.filteredGenres.length
-        ? 'Search'
-        : '1 / 1';
+    elements.genrePageInfo.textContent = `${state.genreListPage + 1} / ${pageCount}`;
   }
 
   function changeGenreListPage(delta) {
     const nextPage = state.genreListPage + delta;
     state.genreListPage = Math.min(Math.max(nextPage, 0), getGenrePageCount() - 1);
     renderGenreList();
-    updateGenrePagination(Boolean(buildSearchToken(state.searchQuery).normalized));
   }
 
   function renderGenreList() {
     clearChildren(elements.genreList);
     clampGenreListPage();
+    const count = getBrowseGenres().length;
+    elements.genreCount.textContent = String(count);
+    updateGenrePagination();
 
-    if (state.filteredGenres.length === 0) {
+    if (!count) {
       elements.genreList.appendChild(
-        createEmptyState('검색된 장르가 없습니다. 다른 장르 이름으로 다시 찾아보세요.'),
+        createEmptyState(browseScope === 'korean'
+          ? '조건에 맞는 한국 장르가 없습니다.'
+          : '검색된 장르가 없습니다. 다른 장르 이름으로 다시 찾아보세요.'),
       );
-      updateGenrePagination(Boolean(buildSearchToken(state.searchQuery).normalized));
       return;
     }
 
@@ -390,7 +403,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
         button.classList.add('is-active');
       }
 
-      button.appendChild(createTextBlock('strong', genre.name, 'genre-card-title'));
+      button.appendChild(createTextBlock('strong', getBrowseGenreName(genre), 'genre-card-title'));
       button.appendChild(
         createTextBlock(
           'span',
@@ -402,8 +415,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       button.addEventListener('click', event => activateGenre(genre.id, event));
       elements.genreList.appendChild(button);
     });
-
-    updateGenrePagination(Boolean(buildSearchToken(state.searchQuery).normalized));
   }
 
   function activateGenre(genreId, event) {
@@ -462,6 +473,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       const mergedTracks = mergeTrackDetails(genre.tracks, detail.tracks);
       const preservedMetadata = {
         name: genre.name || detail.name,
+        koreanName: genre.koreanName || detail.koreanName,
         description: genre.description || detail.description || '',
         parent: genre.parent || detail.parent || '',
         subgenres: mergeUniqueValues(genre.subgenres, detail.subgenres),
@@ -571,9 +583,9 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
   function applyGenreToUI(genre) {
     const tracks = genre.tracks ?? [];
 
-    elements.genreTitle.textContent = genre.name;
+    elements.genreTitle.textContent = getBrowseGenreName(genre);
     elements.genreDesc.textContent = genre.description ?? '';
-    elements.currentGenreChip.textContent = genre.name;
+    elements.currentGenreChip.textContent = getBrowseGenreName(genre);
     elements.trackCount.textContent = String(tracks.length);
     elements.homeTracksLink.hidden = !tracks.length && !genre.detailsLoading;
     updateSpotlight(tracks[0]);
@@ -955,7 +967,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'pill-btn';
-      button.textContent = genre.name;
+      button.textContent = getBrowseGenreName(genre);
       button.addEventListener('click', event => activateGenre(genre.id, event));
       container.appendChild(button);
     });
@@ -984,12 +996,12 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
   }
 
   async function showRandomGenre() {
-    if (state.filteredGenres.length === 0) {
+    const choices = getBrowseGenres();
+    if (choices.length === 0) {
       return;
     }
 
-    const randomGenre =
-      state.filteredGenres[Math.floor(Math.random() * state.filteredGenres.length)];
+    const randomGenre = choices[Math.floor(Math.random() * choices.length)];
 
     showView('home');
     setActiveNav(elements.navHome);
@@ -1000,8 +1012,9 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     showView('home', options);
     setActiveNav(elements.navHome);
 
-    if (!state.currentGenreId && state.filteredGenres.length > 0) {
-      void showGenre(state.filteredGenres[0].id);
+    const firstGenre = getBrowseGenres()[0];
+    if (!state.currentGenreId && firstGenre) {
+      void showGenre(firstGenre.id);
     }
   }
 
@@ -1068,6 +1081,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     getCurrentGenreName,
     loadGenres,
     renderTracksForCurrentGenre,
+    setBrowseScope,
     showGenre,
     showRandomGenre,
   };

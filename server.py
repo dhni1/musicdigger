@@ -85,7 +85,7 @@ CLIENT_ROUTES = {
     "/profile",
     "/settings",
 }
-GENRE_QUERY_RE = re.compile(r"^[a-zA-Z0-9][a-zA-Z0-9 &'(),./-]{0,79}$")
+GENRE_QUERY_RE = re.compile(r"^[a-zA-Z0-9가-힣][a-zA-Z0-9가-힣 &'(),./-]{0,79}$")
 SPOTIFY_TRACK_ID_RE = re.compile(r"^[A-Za-z0-9]{22}$")
 
 
@@ -196,6 +196,7 @@ class SpotifyCatalog:
         data = {
             "id": local_genre.get("id", genre) if local_genre else genre,
             "name": local_genre.get("name", format_genre_name(genre)) if local_genre else format_genre_name(genre),
+            "koreanName": local_genre.get("koreanName", "") if local_genre else "",
             "description": description,
             "subgenres": local_genre.get("subgenres", []) if local_genre else [],
             "similar": local_genre.get("similar", []) if local_genre else [],
@@ -983,6 +984,7 @@ def load_local_genres(spotify_backed):
             {
                 "id": genre.get("id", ""),
                 "name": genre.get("name") or format_genre_name(genre.get("id", "")),
+                "koreanName": genre.get("koreanName", ""),
                 "description": genre.get("description", ""),
                 "parent": genre.get("parent", ""),
                 "subgenres": genre.get("subgenres", []),
@@ -1064,7 +1066,8 @@ def build_local_genre_index(local_genres):
     index = {}
 
     for genre in local_genres:
-        for candidate in [genre.get("id", ""), genre.get("name", "")]:
+        for field in ("id", "name", "koreanName"):
+            candidate = genre.get(field, "")
             key = normalize_genre_name(candidate)
             if key:
                 index[key] = genre
@@ -1382,7 +1385,8 @@ def rank_track_match(target, candidate):
 
 
 def normalize_genre_name(name):
-    return re.sub(r"[^a-z0-9]+", " ", str(name or "").lower()).strip()
+    text = unicodedata.normalize("NFC", str(name or "")).lower()
+    return re.sub(r"[\W_]+", " ", text).strip()
 
 
 def build_description(genre, artist_names, tracks):

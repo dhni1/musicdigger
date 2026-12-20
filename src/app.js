@@ -11,7 +11,7 @@ import {
   toggleTheme,
   updateThemeUI,
 } from './shared/navigation.js';
-import { createHomePage } from './pages/home/index.js?v=20261221-2';
+import { createHomePage } from './pages/home/index.js?v=20261221-3';
 import { bindListeningPage } from './pages/listening/index.js';
 import { createMapPage } from './pages/map/index.js';
 import { createSpotifyService } from './services/spotify/index.js?v=20260716-1';
@@ -145,6 +145,12 @@ function bindEvents() {
   });
   addClick(elements.spotifyRefreshButton, () => {
     void spotifyService.handleSpotifyRefreshButton();
+  });
+  addClick(elements.browseAll, () => {
+    homePage.setBrowseScope('all');
+  });
+  addClick(elements.browseKorean, () => {
+    homePage.setBrowseScope('korean');
   });
   addClick(elements.genrePagePrev, () => {
     homePage.changeGenreListPage(-1);

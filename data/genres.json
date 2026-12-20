@@ -2426,7 +2426,10 @@
       "description": "강한 훅과 퍼포먼스 중심 구조가 특징인 한국 대중음악",
       "aliases": [
         "kpop",
-        "k pop"
+        "k pop",
+        "한국팝",
+        "국내 팝",
+        "케이팝"
       ],
       "spotifySeedGenres": [
         "k-pop"
@@ -2579,7 +2582,8 @@
           ],
           "durationMs": 218000
         }
-      ]
+      ],
+      "koreanName": "한국 팝"
     },
     {
       "id": "dance",

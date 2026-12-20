@@ -202,6 +202,8 @@ const elements = {
   similar: document.getElementById('similar'),
   fusion: document.getElementById('fusion'),
   genreCount: document.getElementById('genre-count'),
+  browseAll: document.getElementById('browse-all'),
+  browseKorean: document.getElementById('browse-korean'),
   trackCount: document.getElementById('track-count'),
   relationCount: document.getElementById('relation-count'),
   connectionsEmpty: document.getElementById('connections-empty'),

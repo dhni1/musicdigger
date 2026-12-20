@@ -548,7 +548,7 @@ class GenreIdentityTests(unittest.TestCase):
             server.GENRES_EXPANSION_FILE.read_text(encoding="utf-8")
         )["genres"]
 
-        self.assertEqual(len(expansion), 61)
+        self.assertEqual(len(expansion), 63)
         self.assertTrue(all(genre["spotifySearchTerms"] for genre in expansion))
         self.assertTrue(
             all(
@@ -562,10 +562,28 @@ class GenreIdentityTests(unittest.TestCase):
 
         for genre in server.load_local_genres(spotify_backed=False):
             candidates = [genre["id"], genre["name"], *genre.get("aliases", [])]
+            if genre["koreanName"]:
+                candidates.append(genre["koreanName"])
             for candidate in candidates:
                 normalized = server.normalize_genre_name(candidate)
                 existing_owner = owners.setdefault(normalized, genre["id"])
                 self.assertEqual(existing_owner, genre["id"], normalized)
+
+    def test_korean_genres_expose_names_and_curated_tracks(self):
+        catalog = server.SpotifyCatalog()
+        with mock.patch.object(catalog, "configured", return_value=False):
+            names = {
+                genre["koreanName"]
+                for genre in catalog.get_genres()
+                if genre["koreanName"]
+            }
+            detail = catalog.get_genre_details("한국 인디락")
+        self.assertEqual(
+            names, {"한국 인디", "한국 록", "한국 인디 록", "한국 팝", "한국 힙합"}
+        )
+        self.assertEqual(detail["id"], "korean-indie-rock")
+        self.assertEqual(detail["koreanName"], "한국 인디 록")
+        self.assertEqual(len(detail["tracks"]), server.TRACKS_PER_GENRE)
 
     def test_neo_soul_canonical_id_wins_over_other_genre_aliases(self):
         genre = server.find_local_genre("neo-soul", spotify_backed=False)

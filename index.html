@@ -16,7 +16,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="design.css?v=20261221-2">
+  <link rel="stylesheet" href="design.css?v=20261221-3">
   <script src="config.js"></script>
   <script src="spotify-config.js"></script>
 </head>
@@ -202,10 +202,16 @@
             <section id="browse-genres" class="panel-surface browse-panel" aria-labelledby="browse-heading" tabindex="-1">
               <header class="home-section-heading">
                 <h2 id="browse-heading">장르 둘러보기</h2>
-                <p><span id="genre-count">0</span>개 장르</p>
+                <div class="browse-options">
+                  <div class="genre-scope" role="group" aria-label="장르 범위">
+                    <button id="browse-all" type="button" aria-pressed="true">전체</button>
+                    <button id="browse-korean" type="button" aria-pressed="false">한국 장르</button>
+                  </div>
+                  <p aria-live="polite" aria-atomic="true"><span id="genre-count">0</span>개 장르</p>
+                </div>
               </header>
               <div id="genre-list" class="genre-grid"></div>
-              <div class="section-tools genre-pagination">
+              <div class="section-tools genre-pagination" hidden>
                 <button id="genre-page-prev" class="secondary-button ghost-button" type="button">이전</button>
                 <span id="genre-page-info" class="section-meta">1 / 1</span>
                 <button id="genre-page-next" class="secondary-button ghost-button" type="button">다음</button>
@@ -675,6 +681,6 @@
       </div>
     </section>
   </div>
-  <script type="module" src="script.js?v=20261221-2"></script>
+  <script type="module" src="script.js?v=20261221-3"></script>
 </body>
 </html>
