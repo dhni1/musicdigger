@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0C1018">
+  <meta name="theme-color" content="#f8f5ef">
   <title>MUSICDIGGER</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260723-1">
   <link rel="alternate icon" type="image/x-icon" href="/favicon.ico?v=20260723-1">
@@ -16,11 +16,11 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="design.css?v=20261204-1">
+  <link rel="stylesheet" href="design.css?v=20261221-2">
   <script src="config.js"></script>
   <script src="spotify-config.js"></script>
 </head>
-<body class="theme-dark">
+<body class="theme-light">
   <div class="background-layer" aria-hidden="true">
     <div class="ambient ambient-purple"></div>
     <div class="ambient ambient-cyan"></div>
@@ -34,7 +34,6 @@
         <span class="brand-mark" aria-hidden="true"><span></span></span>
         <div>
           <strong class="dock-brand">MUSICDIGGER</strong>
-          <span class="dock-caption">Follow the sound</span>
         </div>
       </div>
 
@@ -84,6 +83,10 @@
             <span class="brand-mark" aria-hidden="true"><span></span></span>
             <span class="brand-wordmark">MUSICDIGGER</span>
           </strong>
+          <nav class="topbar-discovery" aria-label="장르 탐색">
+            <button id="topbar-home" type="button" aria-current="page">탐색</button>
+            <button id="topbar-map" type="button">지도</button>
+          </nav>
         </div>
 
         <div class="topbar-center">
@@ -93,13 +96,13 @@
             <input
               id="genre-search"
               type="search"
-              placeholder="Search genres, moods and scenes"
+              placeholder="장르, 분위기, 스타일 검색"
               autocomplete="off"
             >
           </div>
           <button id="sidebar-random" class="secondary-button ghost-button topbar-random" type="button">
             <span aria-hidden="true">↝</span>
-            <span>Random Dig</span>
+            <span>랜덤 탐색</span>
           </button>
         </div>
 
@@ -144,109 +147,71 @@
 
       <main class="page-shell">
         <section id="home-view" class="app-view is-active">
-          <section class="hero">
-            <div class="hero-copy">
-              <p class="eyebrow"><span></span> Discover beyond the obvious</p>
-              <h2 id="genre-title">장르를 선택해보세요</h2>
-              <p id="genre-desc" class="hero-description">
-                MUSICDIGGER는 장르를 따라가며 비슷한 결을 발견하는 탐색형 음악 아카이브입니다.
-              </p>
-
-              <div class="hero-flags">
-                <span id="hero-tag" class="hero-flag">Genre Focus</span>
-              </div>
-            </div>
-
-            <div class="hero-stats">
-              <article class="hero-stat-card">
-                <span>Genres</span>
-                <strong id="genre-count">0</strong>
-              </article>
-              <article class="hero-stat-card">
-                <span>Tracks</span>
-                <strong id="track-count">0</strong>
-              </article>
-              <article class="hero-stat-card">
-                <span>Connections</span>
-                <strong id="relation-count">0</strong>
-              </article>
-            </div>
-          </section>
-
-          <section class="content-grid">
-            <section class="panel-surface browse-panel">
-              <div class="section-heading">
-                <div>
-                  <p class="section-kicker">Explore</p>
-                  <h3>Browse genres</h3>
-                </div>
-                <div class="section-tools">
-                  <button id="genre-page-prev" class="secondary-button ghost-button" type="button">
-                    Prev
-                  </button>
-                  <span id="genre-page-info" class="section-meta">1 / 1</span>
-                  <button id="genre-page-next" class="secondary-button ghost-button" type="button">
-                    Next
-                  </button>
+          <div class="home-layout">
+            <section class="hero" aria-labelledby="genre-title">
+              <div class="hero-record" aria-hidden="true"></div>
+              <div class="hero-copy">
+                <h1 id="genre-title" tabindex="-1">장르를 선택해보세요</h1>
+                <p id="genre-desc" class="hero-description">
+                  장르를 골라 대표곡과 비슷한 음악을 찾아보세요.
+                </p>
+                <div class="hero-actions">
+                  <a id="home-tracks-link" class="primary-button hero-action" href="#essential-tracks" hidden>대표곡 보기</a>
+                  <a class="hero-browse" href="#browse-genres">장르 둘러보기</a>
                 </div>
               </div>
-
-              <div id="genre-list" class="genre-grid"></div>
             </section>
 
-            <section class="panel-surface detail-panel">
-              <div class="section-heading">
-                <div>
-                  <p class="section-kicker">Selected genre</p>
-                  <h3>Essential tracks</h3>
-                </div>
-                <span id="current-genre-chip" class="section-meta accent">No Genre</span>
-              </div>
+            <section id="essential-tracks" class="panel-surface detail-panel" aria-labelledby="tracks-heading" tabindex="-1">
+              <header class="home-section-heading">
+                <h2 id="tracks-heading">대표곡</h2>
+                <p class="home-track-meta"><span id="current-genre-chip"></span><span><span id="track-count">0</span>곡</span></p>
+              </header>
 
+              <ol id="track-list" class="track-list"></ol>
               <div class="spotlight-card">
                 <div id="player-album-art" class="spotlight-art" aria-hidden="true"></div>
                 <div class="spotlight-copy">
-                  <span class="spotlight-label">Now playing</span>
-                  <strong id="player-track-title">Select a genre</strong>
-                  <p id="player-track-artist">Track information will appear here.</p>
+                  <span class="spotlight-label">첫 곡</span>
+                  <strong id="player-track-title">장르를 선택해보세요</strong>
+                  <p id="player-track-artist"></p>
                 </div>
               </div>
-
-              <ul id="track-list" class="track-list"></ul>
             </section>
 
-            <aside class="panel-surface side-panel">
+            <aside class="panel-surface side-panel" aria-labelledby="connections-heading">
+              <header class="home-section-heading">
+                <h2 id="connections-heading">이어 듣기</h2>
+                <p><span id="relation-count">0</span>개 장르</p>
+              </header>
+              <p id="connections-empty" class="home-empty" hidden>연결된 장르가 아직 없습니다.</p>
               <section class="side-block">
-                <div class="section-heading tight">
-                  <div>
-                    <p class="section-kicker">Go deeper</p>
-                    <h3>Subgenres</h3>
-                  </div>
-                </div>
+                <h3>하위 장르</h3>
                 <div id="subgenres" class="pill-group"></div>
               </section>
-
               <section class="side-block">
-                <div class="section-heading tight">
-                  <div>
-                    <p class="section-kicker">Same energy</p>
-                    <h3>Similar</h3>
-                  </div>
-                </div>
+                <h3>비슷한 장르</h3>
                 <div id="similar" class="pill-group"></div>
               </section>
-
               <section class="side-block">
-                <div class="section-heading tight">
-                  <div>
-                    <p class="section-kicker">Cross-pollinated</p>
-                    <h3>Fusion</h3>
-                  </div>
-                </div>
+                <h3>퓨전</h3>
                 <div id="fusion" class="pill-group"></div>
               </section>
             </aside>
-          </section>
+
+            <section id="browse-genres" class="panel-surface browse-panel" aria-labelledby="browse-heading" tabindex="-1">
+              <header class="home-section-heading">
+                <h2 id="browse-heading">장르 둘러보기</h2>
+                <p><span id="genre-count">0</span>개 장르</p>
+              </header>
+              <div id="genre-list" class="genre-grid"></div>
+              <div class="section-tools genre-pagination">
+                <button id="genre-page-prev" class="secondary-button ghost-button" type="button">이전</button>
+                <span id="genre-page-info" class="section-meta">1 / 1</span>
+                <button id="genre-page-next" class="secondary-button ghost-button" type="button">다음</button>
+              </div>
+            </section>
+          </div>
         </section>
 
         <section id="map-view" class="app-view map-view">
@@ -710,6 +675,6 @@
       </div>
     </section>
   </div>
-  <script type="module" src="script.js?v=20261221-1"></script>
+  <script type="module" src="script.js?v=20261221-2"></script>
 </body>
 </html>

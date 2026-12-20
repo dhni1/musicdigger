@@ -11,7 +11,7 @@ import {
   toggleTheme,
   updateThemeUI,
 } from './shared/navigation.js';
-import { createHomePage } from './pages/home/index.js?v=20261221-1';
+import { createHomePage } from './pages/home/index.js?v=20261221-2';
 import { bindListeningPage } from './pages/listening/index.js';
 import { createMapPage } from './pages/map/index.js';
 import { createSpotifyService } from './services/spotify/index.js?v=20260716-1';
@@ -78,7 +78,11 @@ function bindEvents() {
   addClick(elements.navHome, () => {
     homePage.focusHome();
   });
+  addClick(elements.topbarHome, () => {
+    homePage.focusHome();
+  });
   addClick(elements.navMap, mapPage.openMapView);
+  addClick(elements.topbarMap, mapPage.openMapView);
   addClick(elements.navLibrary, () => {
     openLibraryView(elements.navLibrary);
   });

@@ -213,8 +213,15 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       return;
     }
 
-    if (!state.filteredGenres.some(genre => genre.id === state.currentGenreId)) {
-      void showGenre(state.filteredGenres[0].id);
+    const bestMatch = state.filteredGenres[0];
+    const exactMatch = keyword.normalized && [bestMatch.name, bestMatch.id].some(
+      value => buildSearchToken(value).normalized === keyword.normalized,
+    );
+    if (
+      !state.filteredGenres.some(genre => genre.id === state.currentGenreId) ||
+      (exactMatch && bestMatch.id !== state.currentGenreId)
+    ) {
+      void showGenre(bestMatch.id);
     }
   }
 
@@ -375,7 +382,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'genre-card';
-      const genreIndex = state.filteredGenres.findIndex(item => item.id === genre.id) + 1;
       const isActive = genre.id === state.currentGenreId;
 
       button.setAttribute('aria-pressed', String(isActive));
@@ -384,25 +390,29 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
         button.classList.add('is-active');
       }
 
-      const content = createElement('div', { className: 'genre-card-content' });
-      content.appendChild(
-        createTextBlock('span', String(genreIndex).padStart(2, '0'), 'genre-index'),
+      button.appendChild(createTextBlock('strong', genre.name, 'genre-card-title'));
+      button.appendChild(
+        createTextBlock(
+          'span',
+          genre.description ?? 'Spotify 장르 데이터를 불러오는 중입니다.',
+          'genre-card-description',
+        ),
       );
-      content.appendChild(createTextBlock('h4', genre.name));
-      content.appendChild(
-        createTextBlock('p', genre.description ?? 'Spotify 장르 데이터를 불러오는 중입니다.'),
-      );
-      button.appendChild(content);
 
-      button.addEventListener('click', () => {
-        showView('home');
-        setActiveNav(elements.navHome);
-        void showGenre(genre.id);
-      });
+      button.addEventListener('click', event => activateGenre(genre.id, event));
       elements.genreList.appendChild(button);
     });
 
     updateGenrePagination(Boolean(buildSearchToken(state.searchQuery).normalized));
+  }
+
+  function activateGenre(genreId, event) {
+    showView('home');
+    setActiveNav(elements.navHome);
+    void showGenre(genreId);
+    if (event.detail === 0) {
+      elements.genreTitle.focus({ preventScroll: true });
+    }
   }
 
   async function showGenre(id, prefetchedDetailRequest = null) {
@@ -560,36 +570,29 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
 
   function applyGenreToUI(genre) {
     const tracks = genre.tracks ?? [];
-    const relationTotal =
-      (genre.subgenres?.length ?? 0) +
-      (genre.similar?.length ?? 0) +
-      (genre.fusion?.length ?? 0);
-    const leadTrack = tracks[0];
 
     elements.genreTitle.textContent = genre.name;
     elements.genreDesc.textContent = genre.description ?? '';
-    elements.heroTag.textContent = `${genre.name} Focus`;
     elements.currentGenreChip.textContent = genre.name;
     elements.trackCount.textContent = String(tracks.length);
-    elements.relationCount.textContent = String(relationTotal);
-    elements.playerTrackTitle.textContent = leadTrack ? leadTrack.title : 'No track available';
-    elements.playerTrackArtist.textContent = leadTrack
-      ? formatTrackSecondary(leadTrack)
-      : 'Track information will appear here.';
-    renderSpotlightCover(leadTrack);
-    if (genre.detailsLoading && tracks.length) {
-      renderTracks(tracks);
-    } else if (genre.detailsLoading) {
+    elements.homeTracksLink.hidden = !tracks.length && !genre.detailsLoading;
+    updateSpotlight(tracks[0]);
+    if (genre.detailsLoading && !tracks.length) {
       renderTrackLoading();
     } else {
       renderTracks(tracks);
     }
 
-    renderButtons(elements.subgenres, genre.subgenres ?? []);
-    renderButtons(elements.similar, genre.similar ?? []);
-    renderButtons(elements.fusion, genre.fusion ?? []);
+    renderGenreConnections(genre);
     renderMapSelection(genre);
     renderGenreMap();
+  }
+
+  function updateSpotlight(track) {
+    elements.playerAlbumArt.parentElement.hidden = !track;
+    elements.playerTrackTitle.textContent = track?.title ?? '';
+    elements.playerTrackArtist.textContent = track ? formatTrackSecondary(track) : '';
+    renderSpotlightCover(track);
   }
 
   function renderTrackLoading() {
@@ -648,6 +651,14 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       const item = document.createElement('li');
       const info = createElement('div', { className: 'track-info' });
       const secondaryText = formatTrackSecondary(track);
+      const spotifyUrl = getSpotifyTrackUrl(track);
+      const title = createTextBlock(spotifyUrl ? 'a' : 'span', track.title, 'track-title');
+      if (spotifyUrl) {
+        title.href = spotifyUrl;
+        title.target = '_blank';
+        title.rel = 'noopener noreferrer';
+        title.setAttribute('aria-label', `${track.title} 곡을 Spotify에서 열기 (새 탭)`);
+      }
       const actionButton = createElement('button', {
         className: `track-action${saved ? ' is-saved' : ''}`,
         text: saved ? 'Liked' : 'Like',
@@ -658,11 +669,8 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       });
       actionButton.type = 'button';
 
-      item.appendChild(
-        createTextBlock('span', String(index + 1).padStart(2, '0'), 'track-order'),
-      );
       item.appendChild(createTrackCover(track, index));
-      info.appendChild(createTextBlock('span', track.title, 'track-title'));
+      info.appendChild(title);
       info.appendChild(createTextBlock('span', secondaryText, 'track-artist'));
       item.appendChild(info);
       item.appendChild(createTextBlock('span', formatDuration(track.durationMs), 'track-duration'));
@@ -780,17 +788,19 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     return getOptimizedSpotifyImageUrls(imageUrls, preferredSize);
   }
 
-  function getSpotifyCoverRecovery(track) {
+  function getSpotifyTrackUrl(track) {
     const spotifyTrackId = getSpotifyTrackId(track);
     const spotifyUrl = sanitizeHttpUrl(
       spotifyTrackId
         ? `https://open.spotify.com/track/${spotifyTrackId}`
         : track?.spotifyUrl,
     );
-    if (!spotifyUrl || !isSpotifyTrackUrl(spotifyUrl)) {
-      return null;
-    }
-    return () => fetchSpotifyOembedCover(spotifyUrl);
+    return spotifyUrl && isSpotifyTrackUrl(spotifyUrl) ? spotifyUrl : null;
+  }
+
+  function getSpotifyCoverRecovery(track) {
+    const spotifyUrl = getSpotifyTrackUrl(track);
+    return spotifyUrl ? () => fetchSpotifyOembedCover(spotifyUrl) : null;
   }
 
   function isSpotifyTrackUrl(value) {
@@ -922,13 +932,18 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     return words.slice(0, 2).map(word => word[0]).join('').toUpperCase() || 'MD';
   }
 
+  function renderGenreConnections(genre) {
+    const count =
+      renderButtons(elements.subgenres, genre?.subgenres ?? []) +
+      renderButtons(elements.similar, genre?.similar ?? []) +
+      renderButtons(elements.fusion, genre?.fusion ?? []);
+
+    elements.relationCount.textContent = String(count);
+    elements.connectionsEmpty.hidden = count > 0;
+  }
+
   function renderButtons(container, ids) {
     clearChildren(container);
-
-    if (!ids.length) {
-      container.appendChild(createEmptyState('연결된 장르가 아직 없습니다.'));
-      return;
-    }
 
     ids.forEach(id => {
       const genre = state.genres.find(item => item.id === id);
@@ -941,38 +956,29 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       button.type = 'button';
       button.className = 'pill-btn';
       button.textContent = genre.name;
-      button.addEventListener('click', () => {
-        showView('home');
-        setActiveNav(elements.navHome);
-        void showGenre(genre.id);
-      });
+      button.addEventListener('click', event => activateGenre(genre.id, event));
       container.appendChild(button);
     });
+    const count = container.childElementCount;
+    container.parentElement.hidden = count === 0;
+    return count;
   }
 
   function renderEmptyGenre() {
     state.currentGenreId = null;
     elements.genreTitle.textContent = '검색된 장르가 없습니다';
     elements.genreDesc.textContent = '다른 장르 이름이나 스타일 키워드로 다시 찾아보세요.';
-    elements.heroTag.textContent = 'Search Empty';
-    elements.currentGenreChip.textContent = 'No Match';
+    elements.homeTracksLink.hidden = true;
+    elements.currentGenreChip.textContent = '';
     elements.trackCount.textContent = '0';
-    elements.relationCount.textContent = '0';
-    elements.playerTrackTitle.textContent = 'No track available';
-    elements.playerTrackArtist.textContent = 'Track information will appear here.';
-    renderSpotlightCover(null);
+    updateSpotlight(null);
     clearChildren(elements.trackList);
     elements.trackList.appendChild(
       createEmptyState('표시할 트랙이 없습니다.', {
         tagName: 'li',
       }),
     );
-    clearChildren(elements.subgenres);
-    clearChildren(elements.similar);
-    clearChildren(elements.fusion);
-    elements.subgenres.appendChild(createEmptyState('표시할 결과가 없습니다.'));
-    elements.similar.appendChild(createEmptyState('표시할 결과가 없습니다.'));
-    elements.fusion.appendChild(createEmptyState('표시할 결과가 없습니다.'));
+    renderGenreConnections(null);
     renderMapSelection(null);
     renderGenreMap();
   }

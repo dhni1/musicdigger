@@ -135,6 +135,10 @@ function updateThemeUI() {
 
   elements.body.classList.remove(oldThemeClass);
   elements.body.classList.add(themeClass);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute(
+    'content',
+    getComputedStyle(elements.body).getPropertyValue('--bg-main').trim(),
+  );
 
   if (elements.profileThemeToggle) {
     elements.profileThemeToggle.textContent = state.isDarkMode ? 'Light Mode' : 'Dark Mode';
@@ -160,6 +164,9 @@ function setActiveNav(target) {
   ].forEach(button => {
     button?.classList.toggle('is-current', button === target);
   });
+
+  elements.topbarHome?.setAttribute('aria-current', target === elements.navHome ? 'page' : 'false');
+  elements.topbarMap?.setAttribute('aria-current', target === elements.navMap ? 'page' : 'false');
 }
 
 export {
