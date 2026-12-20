@@ -595,7 +595,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     elements.currentGenreChip.textContent = getBrowseGenreName(genre);
     elements.trackCount.textContent = String(tracks.length);
     elements.homeTracksLink.hidden = !tracks.length && !genre.detailsLoading;
-    updateSpotlight(tracks[0]);
     if (genre.detailsLoading && !tracks.length) {
       renderTrackLoading();
     } else {
@@ -605,13 +604,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     renderGenreConnections(genre);
     renderMapSelection(genre);
     renderGenreMap();
-  }
-
-  function updateSpotlight(track) {
-    elements.playerAlbumArt.parentElement.hidden = !track;
-    elements.playerTrackTitle.textContent = track?.title ?? '';
-    elements.playerTrackArtist.textContent = track ? formatTrackSecondary(track) : '';
-    renderSpotlightCover(track);
   }
 
   function renderTrackLoading() {
@@ -708,7 +700,9 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
       className: 'track-cover',
       attributes: { 'aria-hidden': 'true' },
     });
-    const imageUrls = getTrackImageUrls(track, 'small');
+    const imageUrls = index === 0
+      ? getTrackImageUrls(track, 'medium')
+      : getTrackImageUrls(track, 'small');
     const recoverImageUrl = getSpotifyCoverRecovery(track);
 
     applyFallbackTrackCover(cover, track);
@@ -745,59 +739,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     return cover;
   }
 
-  function renderSpotlightCover(track) {
-    const imageUrls = getTrackImageUrls(track, 'medium');
-    const recoverImageUrl = getSpotifyCoverRecovery(track);
-    const artworkKey = [makeTrackKey(track ?? {}), ...imageUrls].join('|');
-
-    if (
-      elements.playerAlbumArt.dataset.artworkKey === artworkKey &&
-      elements.playerAlbumArt.dataset.loadState !== 'error'
-    ) {
-      return;
-    }
-
-    elements.playerAlbumArt.dataset.artworkKey = artworkKey;
-    elements.playerAlbumArt.dataset.loadState = imageUrls.length ? 'loading' : 'fallback';
-    clearChildren(elements.playerAlbumArt);
-    elements.playerAlbumArt.classList.remove('has-image', 'is-fallback');
-
-    applySpotlightFallback(track);
-
-    if (!imageUrls.length && !recoverImageUrl) {
-      return;
-    }
-
-    const image = createElement('img', {
-      attributes: {
-        alt: '',
-        loading: 'eager',
-        decoding: 'async',
-        fetchpriority: 'high',
-      },
-    });
-    elements.playerAlbumArt.appendChild(image);
-
-    loadImageWithFallback(image, imageUrls, {
-      recoverImageUrl,
-      onReady: () => {
-        if (image.parentElement !== elements.playerAlbumArt) {
-          return;
-        }
-        elements.playerAlbumArt.classList.add('has-image');
-        elements.playerAlbumArt.dataset.loadState = 'ready';
-        image.classList.add('is-ready');
-      },
-      onError: () => {
-        if (image.parentElement === elements.playerAlbumArt) {
-          elements.playerAlbumArt.dataset.loadState = 'error';
-          image.remove();
-        }
-      },
-    });
-  }
-
-  function getTrackImageUrls(track, preferredSize = 'medium') {
+  function getTrackImageUrls(track, preferredSize) {
     const imageUrls = [...new Set([
       track?.albumImage,
       ...(track?.albumImages ?? []),
@@ -924,14 +866,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     void loadNextImage();
   }
 
-  function applySpotlightFallback(track) {
-    const hue = hashString(`${track?.title ?? 'music'}::${track?.artist ?? 'digger'}`) % 360;
-    elements.playerAlbumArt.classList.remove('has-image');
-    elements.playerAlbumArt.classList.add('is-fallback');
-    elements.playerAlbumArt.style.setProperty('--cover-hue', String(hue));
-    elements.playerAlbumArt.appendChild(createElement('span', { className: 'art-core' }));
-  }
-
   function applyFallbackTrackCover(cover, track) {
     const hue = hashString(`${track.title}::${track.artist}`) % 360;
     const monogram = getTrackMonogram(track.title);
@@ -990,7 +924,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     elements.homeTracksLink.hidden = true;
     elements.currentGenreChip.textContent = '';
     elements.trackCount.textContent = '0';
-    updateSpotlight(null);
+    delete elements.trackList.dataset.renderSignature;
     clearChildren(elements.trackList);
     elements.trackList.appendChild(
       createEmptyState('표시할 트랙이 없습니다.', {

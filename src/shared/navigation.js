@@ -30,7 +30,7 @@ function resolveRouteKey(pathname) {
 function syncRouteHistory(routeKey, replaceHistory) {
   const nextPath = ROUTE_PATHS[routeKey] ?? ROUTE_PATHS.home;
 
-  if (normalizePathname(window.location.pathname) === nextPath) {
+  if (normalizePathname(window.location.pathname) === nextPath && !window.location.hash) {
     return;
   }
 

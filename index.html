@@ -16,7 +16,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="design.css?v=20261221-3">
+  <link rel="stylesheet" href="design.css?v=20261221-5">
   <script src="config.js"></script>
   <script src="spotify-config.js"></script>
 </head>
@@ -79,10 +79,10 @@
             <span></span>
             <span></span>
           </button>
-          <strong class="brand">
+          <a id="home-brand" class="brand" href="/" aria-label="MusicDigger 홈">
             <span class="brand-mark" aria-hidden="true"><span></span></span>
             <span class="brand-wordmark">MUSICDIGGER</span>
-          </strong>
+          </a>
           <nav class="topbar-discovery" aria-label="장르 탐색">
             <button id="topbar-home" type="button" aria-current="page">탐색</button>
             <button id="topbar-map" type="button">지도</button>
@@ -169,14 +169,6 @@
               </header>
 
               <ol id="track-list" class="track-list"></ol>
-              <div class="spotlight-card">
-                <div id="player-album-art" class="spotlight-art" aria-hidden="true"></div>
-                <div class="spotlight-copy">
-                  <span class="spotlight-label">첫 곡</span>
-                  <strong id="player-track-title">장르를 선택해보세요</strong>
-                  <p id="player-track-artist"></p>
-                </div>
-              </div>
             </section>
 
             <aside class="panel-surface side-panel" aria-labelledby="connections-heading">
@@ -681,6 +673,6 @@
       </div>
     </section>
   </div>
-  <script type="module" src="script.js?v=20261221-4"></script>
+  <script type="module" src="script.js?v=20261221-5"></script>
 </body>
 </html>

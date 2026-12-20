@@ -316,7 +316,16 @@ body.is-nav-open {
 
 .brand {
   gap: 10px;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 8px;
+  color: var(--text-main);
   font-size: 1.08rem;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--accent);
 }
 
 .topbar-search {

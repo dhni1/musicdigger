@@ -11,7 +11,7 @@ import {
   toggleTheme,
   updateThemeUI,
 } from './shared/navigation.js';
-import { createHomePage } from './pages/home/index.js?v=20261221-4';
+import { createHomePage } from './pages/home/index.js?v=20261221-5';
 import { bindListeningPage } from './pages/listening/index.js';
 import { createMapPage } from './pages/map/index.js';
 import { createSpotifyService } from './services/spotify/index.js?v=20260716-1';
@@ -80,6 +80,17 @@ function bindEvents() {
   });
   addClick(elements.topbarHome, () => {
     homePage.focusHome();
+  });
+  addClick(elements.homeBrand, event => {
+    if (
+      event.defaultPrevented || event.button !== 0 ||
+      event.metaKey || event.ctrlKey || event.shiftKey || event.altKey
+    ) {
+      return;
+    }
+
+    event.preventDefault();
+    homePage.focusHome({ scrollBehavior: 'instant' });
   });
   addClick(elements.navMap, mapPage.openMapView);
   addClick(elements.topbarMap, mapPage.openMapView);
@@ -215,7 +226,9 @@ function bindEvents() {
   });
 
   window.addEventListener('popstate', () => {
-    applyRouteFromLocation();
+    if (resolveRouteKey(window.location.pathname) !== state.currentRoute) {
+      applyRouteFromLocation();
+    }
   });
 }
 
