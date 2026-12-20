@@ -21,7 +21,7 @@ import {
 } from '../../shared/utils.js?v=20260716-1';
 
 function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActiveNav, showView }) {
-  const GENRE_CATALOG_VERSION = '20261221-3';
+  const GENRE_CATALOG_VERSION = '20261221-4';
   const GENRE_DETAIL_RETRY_MS = 60_000;
   const COVER_IMAGE_RETRY_DELAY_MS = 750;
   const genreDetailRequests = new Map();
@@ -334,12 +334,19 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
 
   function getVisibleGenres() {
     clampGenreListPage();
-    const start = state.genreListPage * DEFAULT_VISIBLE_GENRES;
-    return getBrowseGenres().slice(start, start + DEFAULT_VISIBLE_GENRES);
+    const pageSize = getBrowsePageSize();
+    const start = state.genreListPage * pageSize;
+    return getBrowseGenres().slice(start, start + pageSize);
+  }
+
+  function getBrowsePageSize() {
+    return browseScope === 'korean'
+      ? Math.max(getBrowseGenres().length, DEFAULT_VISIBLE_GENRES)
+      : DEFAULT_VISIBLE_GENRES;
   }
 
   function getGenrePageCount() {
-    return Math.max(1, Math.ceil(getBrowseGenres().length / DEFAULT_VISIBLE_GENRES));
+    return Math.max(1, Math.ceil(getBrowseGenres().length / getBrowsePageSize()));
   }
 
   function clampGenreListPage() {
@@ -350,7 +357,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     const genreIndex = getBrowseGenres().findIndex(genre => genre.id === genreId);
 
     if (genreIndex >= 0) {
-      state.genreListPage = Math.floor(genreIndex / DEFAULT_VISIBLE_GENRES);
+      state.genreListPage = Math.floor(genreIndex / getBrowsePageSize());
     }
   }
 

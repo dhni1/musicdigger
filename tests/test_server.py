@@ -548,7 +548,7 @@ class GenreIdentityTests(unittest.TestCase):
             server.GENRES_EXPANSION_FILE.read_text(encoding="utf-8")
         )["genres"]
 
-        self.assertEqual(len(expansion), 63)
+        self.assertEqual(len(expansion), 73)
         self.assertTrue(all(genre["spotifySearchTerms"] for genre in expansion))
         self.assertTrue(
             all(
@@ -571,19 +571,28 @@ class GenreIdentityTests(unittest.TestCase):
 
     def test_korean_genres_expose_names_and_curated_tracks(self):
         catalog = server.SpotifyCatalog()
+        expected_names = {
+            "한국 인디", "한국 록", "한국 인디 록", "한국 팝", "한국 힙합",
+            "한국 하우스", "한국 테크노", "한국 R&B", "한국 재즈", "한국 포크",
+            "한국 시티팝", "한국 슈게이즈", "한국 메탈", "한국 발라드", "트로트",
+        }
         with mock.patch.object(catalog, "configured", return_value=False):
             names = {
                 genre["koreanName"]
                 for genre in catalog.get_genres()
                 if genre["koreanName"]
             }
-            detail = catalog.get_genre_details("한국 인디락")
-        self.assertEqual(
-            names, {"한국 인디", "한국 록", "한국 인디 록", "한국 팝", "한국 힙합"}
-        )
-        self.assertEqual(detail["id"], "korean-indie-rock")
-        self.assertEqual(detail["koreanName"], "한국 인디 록")
-        self.assertEqual(len(detail["tracks"]), server.TRACKS_PER_GENRE)
+            for query, genre_id, name in (
+                ("한국 인디락", "korean-indie-rock", "한국 인디 록"),
+                ("국내 하우스", "korean-house", "한국 하우스"),
+            ):
+                with self.subTest(query=query):
+                    detail = catalog.get_genre_details(query)
+                    self.assertEqual(detail["id"], genre_id)
+                    self.assertEqual(detail["koreanName"], name)
+                    self.assertEqual(len(detail["tracks"]), server.TRACKS_PER_GENRE)
+
+        self.assertEqual(names, expected_names)
 
     def test_neo_soul_canonical_id_wins_over_other_genre_aliases(self):
         genre = server.find_local_genre("neo-soul", spotify_backed=False)

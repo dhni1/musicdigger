@@ -11,7 +11,7 @@ import {
   toggleTheme,
   updateThemeUI,
 } from './shared/navigation.js';
-import { createHomePage } from './pages/home/index.js?v=20261221-3';
+import { createHomePage } from './pages/home/index.js?v=20261221-4';
 import { bindListeningPage } from './pages/listening/index.js';
 import { createMapPage } from './pages/map/index.js';
 import { createSpotifyService } from './services/spotify/index.js?v=20260716-1';

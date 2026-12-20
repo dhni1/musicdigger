@@ -2268,6 +2268,166 @@
       ]
     },
     {
+      "id": "korean-r-n-b",
+      "name": "Korean R&B",
+      "koreanName": "한국 R&B",
+      "description": "소울을 바탕으로 한 보컬부터 힙합 비트와 결합한 한국 R&B까지 들어보세요.",
+      "parent": "r-n-b",
+      "aliases": [
+        "한국 알앤비",
+        "국내 알앤비",
+        "국내 R&B"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean r&b"
+      ],
+      "similar": [
+        "korean-hip-hop",
+        "korean-jazz",
+        "neo-soul"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "instagram",
+          "artist": "DEAN",
+          "spotifyTrackId": "6z1kLsntE7FuzKZHZWrXYN",
+          "spotifyUri": "spotify:track:6z1kLsntE7FuzKZHZWrXYN",
+          "spotifyUrl": "https://open.spotify.com/track/6z1kLsntE7FuzKZHZWrXYN",
+          "album": "instagram",
+          "albumId": "1wW2yfORAbOEfn2Et1q687",
+          "albumUrl": "https://open.spotify.com/album/1wW2yfORAbOEfn2Et1q687",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2734ee9dc60013d5648d0f23bcc",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2734ee9dc60013d5648d0f23bcc",
+            "https://i.scdn.co/image/ab67616d00001e024ee9dc60013d5648d0f23bcc",
+            "https://i.scdn.co/image/ab67616d000048514ee9dc60013d5648d0f23bcc"
+          ],
+          "durationMs": 255728
+        },
+        {
+          "title": "가끔",
+          "artist": "Crush",
+          "spotifyTrackId": "3yUNSNlU0h7ag5DTABjr2a",
+          "spotifyUri": "spotify:track:3yUNSNlU0h7ag5DTABjr2a",
+          "spotifyUrl": "https://open.spotify.com/track/3yUNSNlU0h7ag5DTABjr2a",
+          "album": "Crush on You",
+          "albumId": "6hvSnbuh5dAzYqO87FZHWY",
+          "albumUrl": "https://open.spotify.com/album/6hvSnbuh5dAzYqO87FZHWY",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736543cdb71d36844b9fc8f224",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736543cdb71d36844b9fc8f224",
+            "https://i.scdn.co/image/ab67616d00001e026543cdb71d36844b9fc8f224",
+            "https://i.scdn.co/image/ab67616d000048516543cdb71d36844b9fc8f224"
+          ],
+          "durationMs": 263644
+        },
+        {
+          "title": "꺼내 먹어요",
+          "artist": "Zion.T",
+          "spotifyTrackId": "09Nhl3YQnChjlq8WmJz7FS",
+          "spotifyUri": "spotify:track:09Nhl3YQnChjlq8WmJz7FS",
+          "spotifyUrl": "https://open.spotify.com/track/09Nhl3YQnChjlq8WmJz7FS",
+          "album": "Eat",
+          "albumId": "4xI4eqUbq72Dk1slHQePQW",
+          "albumUrl": "https://open.spotify.com/album/4xI4eqUbq72Dk1slHQePQW",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c528ea1a7df3d0bfc4ad9610",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c528ea1a7df3d0bfc4ad9610",
+            "https://i.scdn.co/image/ab67616d00001e02c528ea1a7df3d0bfc4ad9610",
+            "https://i.scdn.co/image/ab67616d00004851c528ea1a7df3d0bfc4ad9610"
+          ],
+          "durationMs": 161617
+        },
+        {
+          "title": "한강",
+          "artist": "Hoody",
+          "spotifyTrackId": "6nSHtgTH5a959xPucs6Ilb",
+          "spotifyUri": "spotify:track:6nSHtgTH5a959xPucs6Ilb",
+          "spotifyUrl": "https://open.spotify.com/track/6nSHtgTH5a959xPucs6Ilb",
+          "album": "한강",
+          "albumId": "6Fnj40x1kkxtHK3icGVsqg",
+          "albumUrl": "https://open.spotify.com/album/6Fnj40x1kkxtHK3icGVsqg",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273f88e8bd9daa33a48e39c04ff",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273f88e8bd9daa33a48e39c04ff",
+            "https://i.scdn.co/image/ab67616d00001e02f88e8bd9daa33a48e39c04ff",
+            "https://i.scdn.co/image/ab67616d00004851f88e8bd9daa33a48e39c04ff"
+          ],
+          "durationMs": 200488
+        },
+        {
+          "title": "와르르 ♥",
+          "artist": "Colde",
+          "spotifyTrackId": "2VC2mqEeN3CMgBVJc9goc9",
+          "spotifyUri": "spotify:track:2VC2mqEeN3CMgBVJc9goc9",
+          "spotifyUrl": "https://open.spotify.com/track/2VC2mqEeN3CMgBVJc9goc9",
+          "album": "Love Part 1",
+          "albumId": "06zwgNWz2Tv18DfaeKecEo",
+          "albumUrl": "https://open.spotify.com/album/06zwgNWz2Tv18DfaeKecEo",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c2e6aff9f98dff97f5f9b6a5",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c2e6aff9f98dff97f5f9b6a5",
+            "https://i.scdn.co/image/ab67616d00001e02c2e6aff9f98dff97f5f9b6a5",
+            "https://i.scdn.co/image/ab67616d00004851c2e6aff9f98dff97f5f9b6a5"
+          ],
+          "durationMs": 272000
+        },
+        {
+          "title": "곤란한 노래",
+          "artist": "SUMIN, Slom",
+          "spotifyTrackId": "6xQnh8lTm10XOzLNxd2DCg",
+          "spotifyUri": "spotify:track:6xQnh8lTm10XOzLNxd2DCg",
+          "spotifyUrl": "https://open.spotify.com/track/6xQnh8lTm10XOzLNxd2DCg",
+          "album": "MINISERIES",
+          "albumId": "4c0fvocypE3743qXeleq3b",
+          "albumUrl": "https://open.spotify.com/album/4c0fvocypE3743qXeleq3b",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2733d583214e584d26541c2cf1e",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2733d583214e584d26541c2cf1e",
+            "https://i.scdn.co/image/ab67616d00001e023d583214e584d26541c2cf1e",
+            "https://i.scdn.co/image/ab67616d000048513d583214e584d26541c2cf1e"
+          ],
+          "durationMs": 172500
+        },
+        {
+          "title": "비누",
+          "artist": "비비",
+          "spotifyTrackId": "0lSJQip2wVidbu1JfZ4IEQ",
+          "spotifyUri": "spotify:track:0lSJQip2wVidbu1JfZ4IEQ",
+          "spotifyUrl": "https://open.spotify.com/track/0lSJQip2wVidbu1JfZ4IEQ",
+          "album": "비누",
+          "albumId": "6cffqSCtfQHUKJsf7iGZSs",
+          "albumUrl": "https://open.spotify.com/album/6cffqSCtfQHUKJsf7iGZSs",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27359b2cee47926f1d35b285519",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27359b2cee47926f1d35b285519",
+            "https://i.scdn.co/image/ab67616d00001e0259b2cee47926f1d35b285519",
+            "https://i.scdn.co/image/ab67616d0000485159b2cee47926f1d35b285519"
+          ],
+          "durationMs": 182200
+        },
+        {
+          "title": "bath",
+          "artist": "offonoff",
+          "spotifyTrackId": "22tAOnXPrSFOp2En3WcyyA",
+          "spotifyUri": "spotify:track:22tAOnXPrSFOp2En3WcyyA",
+          "spotifyUrl": "https://open.spotify.com/track/22tAOnXPrSFOp2En3WcyyA",
+          "album": "bath",
+          "albumId": "02NrdZD41xSb9J0dAseL6r",
+          "albumUrl": "https://open.spotify.com/album/02NrdZD41xSb9J0dAseL6r",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2739d05bcec07f558d3e47a9af1",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2739d05bcec07f558d3e47a9af1",
+            "https://i.scdn.co/image/ab67616d00001e029d05bcec07f558d3e47a9af1",
+            "https://i.scdn.co/image/ab67616d000048519d05bcec07f558d3e47a9af1"
+          ],
+          "durationMs": 261705
+        }
+      ]
+    },
+    {
       "id": "alternative-r-n-b",
       "name": "Alternative R&B",
       "description": "전자음과 실험적인 질감을 더한 현대 R&B",
@@ -3383,6 +3543,165 @@
       ]
     },
     {
+      "id": "korean-jazz",
+      "name": "Korean Jazz",
+      "koreanName": "한국 재즈",
+      "description": "보컬 재즈, 피아노 트리오, 색소폰과 하모니카로 이어지는 한국 재즈를 모았습니다.",
+      "parent": "jazz",
+      "aliases": [
+        "국내 재즈",
+        "케이 재즈"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean jazz"
+      ],
+      "similar": [
+        "korean-r-n-b",
+        "bebop",
+        "jazz-fusion"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "My Favorite Things",
+          "artist": "나윤선",
+          "spotifyTrackId": "2RYvc5YSJdbgj3zuatWtlW",
+          "spotifyUri": "spotify:track:2RYvc5YSJdbgj3zuatWtlW",
+          "spotifyUrl": "https://open.spotify.com/track/2RYvc5YSJdbgj3zuatWtlW",
+          "album": "Best Of Lounge Paris, Vol. 2",
+          "albumId": "55vL4AIjEv1FAJkqWDcMOM",
+          "albumUrl": "https://open.spotify.com/album/55vL4AIjEv1FAJkqWDcMOM",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2735982f5bab69748726efe534c",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2735982f5bab69748726efe534c",
+            "https://i.scdn.co/image/ab67616d00001e025982f5bab69748726efe534c",
+            "https://i.scdn.co/image/ab67616d000048515982f5bab69748726efe534c"
+          ],
+          "durationMs": 238533
+        },
+        {
+          "title": "즐겁게, 음악.",
+          "artist": "윤석철트리오, 윤석철",
+          "spotifyTrackId": "3Xb8MV1KDvW2AMRFgzOFtW",
+          "spotifyUri": "spotify:track:3Xb8MV1KDvW2AMRFgzOFtW",
+          "spotifyUrl": "https://open.spotify.com/track/3Xb8MV1KDvW2AMRFgzOFtW",
+          "album": "SONGBOOK",
+          "albumId": "7L6mSL2sVmD0glZyq5dOYK",
+          "albumUrl": "https://open.spotify.com/album/7L6mSL2sVmD0glZyq5dOYK",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27305bb068ce7f83cb7269a434a",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27305bb068ce7f83cb7269a434a",
+            "https://i.scdn.co/image/ab67616d00001e0205bb068ce7f83cb7269a434a",
+            "https://i.scdn.co/image/ab67616d0000485105bb068ce7f83cb7269a434a"
+          ],
+          "durationMs": 409765
+        },
+        {
+          "title": "온다온다",
+          "artist": "김오키, Park minpyo",
+          "spotifyTrackId": "2aZjsq8oZquXUV1uDLGekS",
+          "spotifyUri": "spotify:track:2aZjsq8oZquXUV1uDLGekS",
+          "spotifyUrl": "https://open.spotify.com/track/2aZjsq8oZquXUV1uDLGekS",
+          "album": "퇴마왕",
+          "albumId": "4fPVAy34NtPl58SGfAscXl",
+          "albumUrl": "https://open.spotify.com/album/4fPVAy34NtPl58SGfAscXl",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27385293b33974a1c5bb11c7120",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27385293b33974a1c5bb11c7120",
+            "https://i.scdn.co/image/ab67616d00001e0285293b33974a1c5bb11c7120",
+            "https://i.scdn.co/image/ab67616d0000485185293b33974a1c5bb11c7120"
+          ],
+          "durationMs": 403636
+        },
+        {
+          "title": "Yesterday",
+          "artist": "웅산",
+          "spotifyTrackId": "0DzVsrt4ZElR69GJm452ZQ",
+          "spotifyUri": "spotify:track:0DzVsrt4ZElR69GJm452ZQ",
+          "spotifyUrl": "https://open.spotify.com/track/0DzVsrt4ZElR69GJm452ZQ",
+          "album": "Yesterday",
+          "albumId": "2uA5Epf5jkdSa6hi7rrEgc",
+          "albumUrl": "https://open.spotify.com/album/2uA5Epf5jkdSa6hi7rrEgc",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27394790e053e8a67145464d140",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27394790e053e8a67145464d140",
+            "https://i.scdn.co/image/ab67616d00001e0294790e053e8a67145464d140",
+            "https://i.scdn.co/image/ab67616d0000485194790e053e8a67145464d140"
+          ],
+          "durationMs": 268520
+        },
+        {
+          "title": "Between",
+          "artist": "Youngjoo Song",
+          "spotifyTrackId": "4wZb7PLKYJJPZvRSVGDcFy",
+          "spotifyUri": "spotify:track:4wZb7PLKYJJPZvRSVGDcFy",
+          "spotifyUrl": "https://open.spotify.com/track/4wZb7PLKYJJPZvRSVGDcFy",
+          "album": "Between",
+          "albumId": "2OLFb0eRGR8ajx9nY3ELU2",
+          "albumUrl": "https://open.spotify.com/album/2OLFb0eRGR8ajx9nY3ELU2",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273494ae91d95cf2a0867623e93",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273494ae91d95cf2a0867623e93",
+            "https://i.scdn.co/image/ab67616d00001e02494ae91d95cf2a0867623e93",
+            "https://i.scdn.co/image/ab67616d00004851494ae91d95cf2a0867623e93"
+          ],
+          "durationMs": 416666
+        },
+        {
+          "title": "The Wind",
+          "artist": "전제덕",
+          "spotifyTrackId": "38AVQyLOn5dQrleCzRDlCv",
+          "spotifyUri": "spotify:track:38AVQyLOn5dQrleCzRDlCv",
+          "spotifyUrl": "https://open.spotify.com/track/38AVQyLOn5dQrleCzRDlCv",
+          "album": "Je Duk Jeon",
+          "albumId": "4wUiq1pbWMQqoYtJlHgfRd",
+          "albumUrl": "https://open.spotify.com/album/4wUiq1pbWMQqoYtJlHgfRd",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2735fcc69ecb23f4af38c4214f9",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2735fcc69ecb23f4af38c4214f9",
+            "https://i.scdn.co/image/ab67616d00001e025fcc69ecb23f4af38c4214f9",
+            "https://i.scdn.co/image/ab67616d000048515fcc69ecb23f4af38c4214f9"
+          ],
+          "durationMs": 336240
+        },
+        {
+          "title": "물안개",
+          "artist": "박성연",
+          "spotifyTrackId": "4koxiYFHcKtoFaEN9TgeO8",
+          "spotifyUri": "spotify:track:4koxiYFHcKtoFaEN9TgeO8",
+          "spotifyUrl": "https://open.spotify.com/track/4koxiYFHcKtoFaEN9TgeO8",
+          "album": "박성연과 Jazz At The Janus Vol.1",
+          "albumId": "19zqZSNTm7M1fo319W0Lzu",
+          "albumUrl": "https://open.spotify.com/album/19zqZSNTm7M1fo319W0Lzu",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273a3d0777bd1dd8f56d1a597ef",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273a3d0777bd1dd8f56d1a597ef",
+            "https://i.scdn.co/image/ab67616d00001e02a3d0777bd1dd8f56d1a597ef",
+            "https://i.scdn.co/image/ab67616d00004851a3d0777bd1dd8f56d1a597ef"
+          ],
+          "durationMs": 171885
+        },
+        {
+          "title": "Cherry Blossoms Are Gone",
+          "artist": "Malo, 전제덕",
+          "spotifyTrackId": "4X4GH09U7rMsVyFgc7kUth",
+          "spotifyUri": "spotify:track:4X4GH09U7rMsVyFgc7kUth",
+          "spotifyUrl": "https://open.spotify.com/track/4X4GH09U7rMsVyFgc7kUth",
+          "album": "Cherry Blossoms Are Gone (3)",
+          "albumId": "5guIgUtDr2NPRHYttYTljL",
+          "albumUrl": "https://open.spotify.com/album/5guIgUtDr2NPRHYttYTljL",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2732a05711ca58fb1a65030d68b",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2732a05711ca58fb1a65030d68b",
+            "https://i.scdn.co/image/ab67616d00001e022a05711ca58fb1a65030d68b",
+            "https://i.scdn.co/image/ab67616d000048512a05711ca58fb1a65030d68b"
+          ],
+          "durationMs": 260013
+        }
+      ]
+    },
+    {
       "id": "synth-pop",
       "name": "Synth-pop",
       "description": "신시사이저 중심의 선명하고 세련된 팝",
@@ -4187,6 +4506,165 @@
       ]
     },
     {
+      "id": "korean-ballad",
+      "name": "Korean Ballad",
+      "koreanName": "한국 발라드",
+      "description": "서정적인 멜로디와 보컬을 중심으로 한 가요 발라드와 드라마 OST를 모았습니다.",
+      "parent": "pop",
+      "aliases": [
+        "국내 발라드",
+        "가요 발라드"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean ballad"
+      ],
+      "similar": [
+        "korean-folk",
+        "k-pop",
+        "soundtrack"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "감사",
+          "artist": "김동률",
+          "spotifyTrackId": "6vL9tLXg2XnsYXndqpIUQS",
+          "spotifyUri": "spotify:track:6vL9tLXg2XnsYXndqpIUQS",
+          "spotifyUrl": "https://open.spotify.com/track/6vL9tLXg2XnsYXndqpIUQS",
+          "album": "기억속의 멜로디",
+          "albumId": "3bQEUGF2WB3YyIucl9rGKi",
+          "albumUrl": "https://open.spotify.com/album/3bQEUGF2WB3YyIucl9rGKi",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273ca1315dbcedf9331ea92e673",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273ca1315dbcedf9331ea92e673",
+            "https://i.scdn.co/image/ab67616d00001e02ca1315dbcedf9331ea92e673",
+            "https://i.scdn.co/image/ab67616d00004851ca1315dbcedf9331ea92e673"
+          ],
+          "durationMs": 285234
+        },
+        {
+          "title": "야생화",
+          "artist": "박효신",
+          "spotifyTrackId": "6tohHT5sQRMjdWHMNn190u",
+          "spotifyUri": "spotify:track:6tohHT5sQRMjdWHMNn190u",
+          "spotifyUrl": "https://open.spotify.com/track/6tohHT5sQRMjdWHMNn190u",
+          "album": "야생화",
+          "albumId": "4aLnzOsnBf5gqTDMJn3XLz",
+          "albumUrl": "https://open.spotify.com/album/4aLnzOsnBf5gqTDMJn3XLz",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2737645cbd0f9fefff1771ea50c",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2737645cbd0f9fefff1771ea50c",
+            "https://i.scdn.co/image/ab67616d00001e027645cbd0f9fefff1771ea50c",
+            "https://i.scdn.co/image/ab67616d000048517645cbd0f9fefff1771ea50c"
+          ],
+          "durationMs": 312091
+        },
+        {
+          "title": "바람이 분다",
+          "artist": "이소라",
+          "spotifyTrackId": "4TlKVrK0TnVlwvVSbUbbM4",
+          "spotifyUri": "spotify:track:4TlKVrK0TnVlwvVSbUbbM4",
+          "spotifyUrl": "https://open.spotify.com/track/4TlKVrK0TnVlwvVSbUbbM4",
+          "album": "눈썹달",
+          "albumId": "4s8nM5eaEQW2j57M4GUWBA",
+          "albumUrl": "https://open.spotify.com/album/4s8nM5eaEQW2j57M4GUWBA",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27368843a122e73ba5b3985cefb",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27368843a122e73ba5b3985cefb",
+            "https://i.scdn.co/image/ab67616d00001e0268843a122e73ba5b3985cefb",
+            "https://i.scdn.co/image/ab67616d0000485168843a122e73ba5b3985cefb"
+          ],
+          "durationMs": 236693
+        },
+        {
+          "title": "두 사람",
+          "artist": "성시경",
+          "spotifyTrackId": "3tEPgUhheyOJQhnH2IwQna",
+          "spotifyUri": "spotify:track:3tEPgUhheyOJQhnH2IwQna",
+          "spotifyUrl": "https://open.spotify.com/track/3tEPgUhheyOJQhnH2IwQna",
+          "album": "4집 - 다시 꿈꾸고 싶다",
+          "albumId": "1eXaht7XauVPJeXQZXekWR",
+          "albumUrl": "https://open.spotify.com/album/1eXaht7XauVPJeXQZXekWR",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27343a39ba3b87c3106881cdd6d",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27343a39ba3b87c3106881cdd6d",
+            "https://i.scdn.co/image/ab67616d00001e0243a39ba3b87c3106881cdd6d",
+            "https://i.scdn.co/image/ab67616d0000485143a39ba3b87c3106881cdd6d"
+          ],
+          "durationMs": 256146
+        },
+        {
+          "title": "I Believe",
+          "artist": "신승훈",
+          "spotifyTrackId": "5wGcauPYr3YP3zFu6uXM5X",
+          "spotifyUri": "spotify:track:5wGcauPYr3YP3zFu6uXM5X",
+          "spotifyUrl": "https://open.spotify.com/track/5wGcauPYr3YP3zFu6uXM5X",
+          "album": "8th",
+          "albumId": "3YSSCe3Q6QY2r4NMA6JDyZ",
+          "albumUrl": "https://open.spotify.com/album/3YSSCe3Q6QY2r4NMA6JDyZ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27397ea87b76f849592641f2994",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27397ea87b76f849592641f2994",
+            "https://i.scdn.co/image/ab67616d00001e0297ea87b76f849592641f2994",
+            "https://i.scdn.co/image/ab67616d0000485197ea87b76f849592641f2994"
+          ],
+          "durationMs": 286720
+        },
+        {
+          "title": "너였다면",
+          "artist": "정승환",
+          "spotifyTrackId": "5i6gHFXg4aLK5xvc2jJJC5",
+          "spotifyUri": "spotify:track:5i6gHFXg4aLK5xvc2jJJC5",
+          "spotifyUrl": "https://open.spotify.com/track/5i6gHFXg4aLK5xvc2jJJC5",
+          "album": "또 오해영, Pt. 5 (Original Television Soundtrack)",
+          "albumId": "02A9jQnxsbsumaRTj3nxQr",
+          "albumUrl": "https://open.spotify.com/album/02A9jQnxsbsumaRTj3nxQr",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273d302508be9a23d452069eaa2",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273d302508be9a23d452069eaa2",
+            "https://i.scdn.co/image/ab67616d00001e02d302508be9a23d452069eaa2",
+            "https://i.scdn.co/image/ab67616d00004851d302508be9a23d452069eaa2"
+          ],
+          "durationMs": 272847
+        },
+        {
+          "title": "만약에",
+          "artist": "태연 (TAEYEON)",
+          "spotifyTrackId": "76do9IBWqoiwV3EyoP25Le",
+          "spotifyUri": "spotify:track:76do9IBWqoiwV3EyoP25Le",
+          "spotifyUrl": "https://open.spotify.com/track/76do9IBWqoiwV3EyoP25Le",
+          "album": "쾌도 홍길동 OST",
+          "albumId": "5Efud8Wmo7vBQjSJI1WcJ7",
+          "albumUrl": "https://open.spotify.com/album/5Efud8Wmo7vBQjSJI1WcJ7",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273df0687edfc532a78ab858512",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273df0687edfc532a78ab858512",
+            "https://i.scdn.co/image/ab67616d00001e02df0687edfc532a78ab858512",
+            "https://i.scdn.co/image/ab67616d00004851df0687edfc532a78ab858512"
+          ],
+          "durationMs": 265613
+        },
+        {
+          "title": "처음부터지금까지",
+          "artist": "Ryu",
+          "spotifyTrackId": "3lM2IP1favlD0y8LP9KCAK",
+          "spotifyUri": "spotify:track:3lM2IP1favlD0y8LP9KCAK",
+          "spotifyUrl": "https://open.spotify.com/track/3lM2IP1favlD0y8LP9KCAK",
+          "album": "겨울연가 OST (Soundtrack)",
+          "albumId": "51MjijBqTfgUv4BNTiRigH",
+          "albumUrl": "https://open.spotify.com/album/51MjijBqTfgUv4BNTiRigH",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273653a4dee5d06fbf36848b1e0",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273653a4dee5d06fbf36848b1e0",
+            "https://i.scdn.co/image/ab67616d00001e02653a4dee5d06fbf36848b1e0",
+            "https://i.scdn.co/image/ab67616d00004851653a4dee5d06fbf36848b1e0"
+          ],
+          "durationMs": 269640
+        }
+      ]
+    },
+    {
       "id": "pop-rock",
       "name": "Pop Rock",
       "description": "팝의 멜로디와 록 밴드 사운드를 결합한 장르",
@@ -4340,6 +4818,165 @@
             "https://i.scdn.co/image/ab67616d0000b273c57d0367c948c90f91483d9d"
           ],
           "durationMs": 200000
+        }
+      ]
+    },
+    {
+      "id": "korean-trot",
+      "name": "Trot",
+      "koreanName": "트로트",
+      "description": "구수한 창법과 꺾는 음, 따라 부르기 쉬운 선율을 담은 한국 트로트를 모았습니다.",
+      "parent": "pop",
+      "aliases": [
+        "한국 트로트",
+        "국내 트로트",
+        "Korean Trot"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "trot"
+      ],
+      "similar": [
+        "korean-folk",
+        "korean-ballad"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "테스형!",
+          "artist": "나훈아",
+          "spotifyTrackId": "57oDPVvNldgc6setk832Ev",
+          "spotifyUri": "spotify:track:57oDPVvNldgc6setk832Ev",
+          "spotifyUrl": "https://open.spotify.com/track/57oDPVvNldgc6setk832Ev",
+          "album": "아홉 이야기",
+          "albumId": "3cbESEgKDuZ1JYO1yDTvB2",
+          "albumUrl": "https://open.spotify.com/album/3cbESEgKDuZ1JYO1yDTvB2",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273de00b4fd942065b125e23017",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273de00b4fd942065b125e23017",
+            "https://i.scdn.co/image/ab67616d00001e02de00b4fd942065b125e23017",
+            "https://i.scdn.co/image/ab67616d00004851de00b4fd942065b125e23017"
+          ],
+          "durationMs": 278413
+        },
+        {
+          "title": "비 내리는 영동교",
+          "artist": "Joo Hyun Mi",
+          "spotifyTrackId": "4yhp5Hb1JQloxakhdVhpaC",
+          "spotifyUri": "spotify:track:4yhp5Hb1JQloxakhdVhpaC",
+          "spotifyUrl": "https://open.spotify.com/track/4yhp5Hb1JQloxakhdVhpaC",
+          "album": "골든 특집",
+          "albumId": "33bdhnBOTffXh2Dif30dqV",
+          "albumUrl": "https://open.spotify.com/album/33bdhnBOTffXh2Dif30dqV",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2731f7d9836b1249e3f45f1a6b4",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2731f7d9836b1249e3f45f1a6b4",
+            "https://i.scdn.co/image/ab67616d00001e021f7d9836b1249e3f45f1a6b4",
+            "https://i.scdn.co/image/ab67616d000048511f7d9836b1249e3f45f1a6b4"
+          ],
+          "durationMs": 150866
+        },
+        {
+          "title": "동백아가씨",
+          "artist": "이미자",
+          "spotifyTrackId": "2s7htVorI1IvqDtB7E1Zlq",
+          "spotifyUri": "spotify:track:2s7htVorI1IvqDtB7E1Zlq",
+          "spotifyUrl": "https://open.spotify.com/track/2s7htVorI1IvqDtB7E1Zlq",
+          "album": "그시절 그노래 43집 - 이미자",
+          "albumId": "7n0xUmKXuJAWuTPGkhNQdK",
+          "albumUrl": "https://open.spotify.com/album/7n0xUmKXuJAWuTPGkhNQdK",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c89abe9d47aa416c834312df",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c89abe9d47aa416c834312df",
+            "https://i.scdn.co/image/ab67616d00001e02c89abe9d47aa416c834312df",
+            "https://i.scdn.co/image/ab67616d00004851c89abe9d47aa416c834312df"
+          ],
+          "durationMs": 201026
+        },
+        {
+          "title": "돌아와요 부산항에",
+          "artist": "조용필",
+          "spotifyTrackId": "3Tiadxop66peME6AQ1BaLW",
+          "spotifyUri": "spotify:track:3Tiadxop66peME6AQ1BaLW",
+          "spotifyUrl": "https://open.spotify.com/track/3Tiadxop66peME6AQ1BaLW",
+          "album": "조용필",
+          "albumId": "2ev1pKiYfeeFVpVVkcjeDE",
+          "albumUrl": "https://open.spotify.com/album/2ev1pKiYfeeFVpVVkcjeDE",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273dbf232650d12d818bdf2e02b",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273dbf232650d12d818bdf2e02b",
+            "https://i.scdn.co/image/ab67616d00001e02dbf232650d12d818bdf2e02b",
+            "https://i.scdn.co/image/ab67616d00004851dbf232650d12d818bdf2e02b"
+          ],
+          "durationMs": 164426
+        },
+        {
+          "title": "다함께 차차차",
+          "artist": "설운도",
+          "spotifyTrackId": "6oRXzIvhiBuwuJhmCyxiZQ",
+          "spotifyUri": "spotify:track:6oRXzIvhiBuwuJhmCyxiZQ",
+          "spotifyUrl": "https://open.spotify.com/track/6oRXzIvhiBuwuJhmCyxiZQ",
+          "album": "93 최신골든앨범",
+          "albumId": "202pX3SMlAmmaQetPrT3rO",
+          "albumUrl": "https://open.spotify.com/album/202pX3SMlAmmaQetPrT3rO",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c85c2005d788203b7807977c",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c85c2005d788203b7807977c",
+            "https://i.scdn.co/image/ab67616d00001e02c85c2005d788203b7807977c",
+            "https://i.scdn.co/image/ab67616d00004851c85c2005d788203b7807977c"
+          ],
+          "durationMs": 166106
+        },
+        {
+          "title": "아모르 파티",
+          "artist": "김연자",
+          "spotifyTrackId": "03ePVJDoOzhjfEwKnOY4qx",
+          "spotifyUri": "spotify:track:03ePVJDoOzhjfEwKnOY4qx",
+          "spotifyUrl": "https://open.spotify.com/track/03ePVJDoOzhjfEwKnOY4qx",
+          "album": "아모르 파티",
+          "albumId": "6ePTNuPbL3TFA1YV0cf8wB",
+          "albumUrl": "https://open.spotify.com/album/6ePTNuPbL3TFA1YV0cf8wB",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273ee8fe26348f03e9720c572cc",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273ee8fe26348f03e9720c572cc",
+            "https://i.scdn.co/image/ab67616d00001e02ee8fe26348f03e9720c572cc",
+            "https://i.scdn.co/image/ab67616d00004851ee8fe26348f03e9720c572cc"
+          ],
+          "durationMs": 218200
+        },
+        {
+          "title": "어머나!",
+          "artist": "장윤정",
+          "spotifyTrackId": "77U7ZuVAuhGIrCA8UPZ2kg",
+          "spotifyUri": "spotify:track:77U7ZuVAuhGIrCA8UPZ2kg",
+          "spotifyUrl": "https://open.spotify.com/track/77U7ZuVAuhGIrCA8UPZ2kg",
+          "album": "장윤정 - 어머나 !",
+          "albumId": "5KsHONTyu1Q5CxBqE6bnwn",
+          "albumUrl": "https://open.spotify.com/album/5KsHONTyu1Q5CxBqE6bnwn",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273f64eafa59f0c81d0228407e0",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273f64eafa59f0c81d0228407e0",
+            "https://i.scdn.co/image/ab67616d00001e02f64eafa59f0c81d0228407e0",
+            "https://i.scdn.co/image/ab67616d00004851f64eafa59f0c81d0228407e0"
+          ],
+          "durationMs": 192511
+        },
+        {
+          "title": "엄마아리랑",
+          "artist": "송가인",
+          "spotifyTrackId": "5bbg6e7vA191zvMfa3u37q",
+          "spotifyUri": "spotify:track:5bbg6e7vA191zvMfa3u37q",
+          "spotifyUrl": "https://open.spotify.com/track/5bbg6e7vA191zvMfa3u37q",
+          "album": "송가인 1st ALBUM '佳人'",
+          "albumId": "6JY5gRFnsmgZzcEExKcLjT",
+          "albumUrl": "https://open.spotify.com/album/6JY5gRFnsmgZzcEExKcLjT",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2735c604fd538a72a337fb23747",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2735c604fd538a72a337fb23747",
+            "https://i.scdn.co/image/ab67616d00001e025c604fd538a72a337fb23747",
+            "https://i.scdn.co/image/ab67616d000048515c604fd538a72a337fb23747"
+          ],
+          "durationMs": 224613
         }
       ]
     },
@@ -4498,6 +5135,166 @@
             "https://i.scdn.co/image/ab67616d0000485122805a1b17e41ae357bd98bc"
           ],
           "durationMs": 185573
+        }
+      ]
+    },
+    {
+      "id": "korean-city-pop",
+      "name": "Korean City Pop",
+      "koreanName": "한국 시티팝",
+      "description": "펑크와 디스코 리듬, 신시사이저를 활용한 한국의 도시적인 팝을 모았습니다.",
+      "parent": "city-pop",
+      "aliases": [
+        "국내 시티팝",
+        "코리안 시티팝"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean city pop"
+      ],
+      "similar": [
+        "k-pop",
+        "korean-house",
+        "synth-pop",
+        "disco"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "오랜만에",
+          "artist": "김현철",
+          "spotifyTrackId": "7e3ZGK5BAqEs2zQVyRPL90",
+          "spotifyUri": "spotify:track:7e3ZGK5BAqEs2zQVyRPL90",
+          "spotifyUrl": "https://open.spotify.com/track/7e3ZGK5BAqEs2zQVyRPL90",
+          "album": "김현철 Vol.1 (오랜만에/동네)",
+          "albumId": "6KV2GtukaOZmzsFKuvQggF",
+          "albumUrl": "https://open.spotify.com/album/6KV2GtukaOZmzsFKuvQggF",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27301d0508f13c7fd7fbf459701",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27301d0508f13c7fd7fbf459701",
+            "https://i.scdn.co/image/ab67616d00001e0201d0508f13c7fd7fbf459701",
+            "https://i.scdn.co/image/ab67616d0000485101d0508f13c7fd7fbf459701"
+          ],
+          "durationMs": 329626
+        },
+        {
+          "title": "샴푸의 요정",
+          "artist": "빛과 소금",
+          "spotifyTrackId": "0OxRmpJnl1hV1jHVH3V4me",
+          "spotifyUri": "spotify:track:0OxRmpJnl1hV1jHVH3V4me",
+          "spotifyUrl": "https://open.spotify.com/track/0OxRmpJnl1hV1jHVH3V4me",
+          "album": "빛과 소금",
+          "albumId": "2VHGFXnWLGnbwhZokQfzV8",
+          "albumUrl": "https://open.spotify.com/album/2VHGFXnWLGnbwhZokQfzV8",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273cd5e5723ab706ec1cca82909",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273cd5e5723ab706ec1cca82909",
+            "https://i.scdn.co/image/ab67616d00001e02cd5e5723ab706ec1cca82909",
+            "https://i.scdn.co/image/ab67616d00004851cd5e5723ab706ec1cca82909"
+          ],
+          "durationMs": 227306
+        },
+        {
+          "title": "서울 여자",
+          "artist": "유키카",
+          "spotifyTrackId": "6at6MpTibyLqAYnBee95Ev",
+          "spotifyUri": "spotify:track:6at6MpTibyLqAYnBee95Ev",
+          "spotifyUrl": "https://open.spotify.com/track/6at6MpTibyLqAYnBee95Ev",
+          "album": "서울여자",
+          "albumId": "5rsgGy09HIAwtIy5oF5MhF",
+          "albumUrl": "https://open.spotify.com/album/5rsgGy09HIAwtIy5oF5MhF",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273fb8b07d29db0c456d7449e14",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273fb8b07d29db0c456d7449e14",
+            "https://i.scdn.co/image/ab67616d00001e02fb8b07d29db0c456d7449e14",
+            "https://i.scdn.co/image/ab67616d00004851fb8b07d29db0c456d7449e14"
+          ],
+          "durationMs": 215693
+        },
+        {
+          "title": "Aqua (feat. Muzie)",
+          "artist": "김아름, 뮤지",
+          "spotifyTrackId": "2wxvPuX2kCTVBRn42Ez6fC",
+          "spotifyUri": "spotify:track:2wxvPuX2kCTVBRn42Ez6fC",
+          "spotifyUrl": "https://open.spotify.com/track/2wxvPuX2kCTVBRn42Ez6fC",
+          "album": "AQUA CITY",
+          "albumId": "6zwAQwh8Hk0XFWaBfXoux2",
+          "albumUrl": "https://open.spotify.com/album/6zwAQwh8Hk0XFWaBfXoux2",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27355400af9d4d82636ddb1f512",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27355400af9d4d82636ddb1f512",
+            "https://i.scdn.co/image/ab67616d00001e0255400af9d4d82636ddb1f512",
+            "https://i.scdn.co/image/ab67616d0000485155400af9d4d82636ddb1f512"
+          ],
+          "durationMs": 299500
+        },
+        {
+          "title": "광안리",
+          "artist": "레인보우 노트",
+          "spotifyTrackId": "7q0xIvLDmNcwqvAXbm5P9B",
+          "spotifyUri": "spotify:track:7q0xIvLDmNcwqvAXbm5P9B",
+          "spotifyUrl": "https://open.spotify.com/track/7q0xIvLDmNcwqvAXbm5P9B",
+          "album": "Rainbow note",
+          "albumId": "2pOvHZiXW7mYbeQaDRrZgp",
+          "albumUrl": "https://open.spotify.com/album/2pOvHZiXW7mYbeQaDRrZgp",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27365283281df29fb120f63b394",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27365283281df29fb120f63b394",
+            "https://i.scdn.co/image/ab67616d00001e0265283281df29fb120f63b394",
+            "https://i.scdn.co/image/ab67616d0000485165283281df29fb120f63b394"
+          ],
+          "durationMs": 228240
+        },
+        {
+          "title": "Orange Road (with YUKIKA)",
+          "artist": "Bronze, 유키카",
+          "spotifyTrackId": "0HITwsLMbMXKmiOyz41OjP",
+          "spotifyUri": "spotify:track:0HITwsLMbMXKmiOyz41OjP",
+          "spotifyUrl": "https://open.spotify.com/track/0HITwsLMbMXKmiOyz41OjP",
+          "album": "Aquarium",
+          "albumId": "22QfrmF0MIxc9In6DWqF1v",
+          "albumUrl": "https://open.spotify.com/album/22QfrmF0MIxc9In6DWqF1v",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2737ad9d9466c4538f9ec154064",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2737ad9d9466c4538f9ec154064",
+            "https://i.scdn.co/image/ab67616d00001e027ad9d9466c4538f9ec154064",
+            "https://i.scdn.co/image/ab67616d000048517ad9d9466c4538f9ec154064"
+          ],
+          "durationMs": 270270
+        },
+        {
+          "title": "한걸음 더",
+          "artist": "윤상",
+          "spotifyTrackId": "3KhqKb14XrlgixQf21kGkS",
+          "spotifyUri": "spotify:track:3KhqKb14XrlgixQf21kGkS",
+          "spotifyUrl": "https://open.spotify.com/track/3KhqKb14XrlgixQf21kGkS",
+          "album": "윤상 Best",
+          "albumId": "0lB1kkFGtvoUFz3QbFjp2p",
+          "albumUrl": "https://open.spotify.com/album/0lB1kkFGtvoUFz3QbFjp2p",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273fea1807877f7f7b7de8603a0",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273fea1807877f7f7b7de8603a0",
+            "https://i.scdn.co/image/ab67616d00001e02fea1807877f7f7b7de8603a0",
+            "https://i.scdn.co/image/ab67616d00004851fea1807877f7f7b7de8603a0"
+          ],
+          "durationMs": 187666
+        },
+        {
+          "title": "불을 밝혀줘",
+          "artist": "uju",
+          "spotifyTrackId": "1kTFcaOrSmY4XqneDu3oRm",
+          "spotifyUri": "spotify:track:1kTFcaOrSmY4XqneDu3oRm",
+          "spotifyUrl": "https://open.spotify.com/track/1kTFcaOrSmY4XqneDu3oRm",
+          "album": "선데이서울 Ep.1",
+          "albumId": "0e1xGcRS9hvmVjfDRaFK6V",
+          "albumUrl": "https://open.spotify.com/album/0e1xGcRS9hvmVjfDRaFK6V",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27389f095cc4d31e3a3f6a4656b",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27389f095cc4d31e3a3f6a4656b",
+            "https://i.scdn.co/image/ab67616d00001e0289f095cc4d31e3a3f6a4656b",
+            "https://i.scdn.co/image/ab67616d0000485189f095cc4d31e3a3f6a4656b"
+          ],
+          "durationMs": 190363
         }
       ]
     },
@@ -4825,6 +5622,165 @@
             "https://i.scdn.co/image/ab67616d00004851847b562f6711f072dd2b11a6"
           ],
           "durationMs": 243000
+        }
+      ]
+    },
+    {
+      "id": "korean-shoegaze",
+      "name": "Korean Shoegaze",
+      "koreanName": "한국 슈게이즈",
+      "description": "겹겹이 쌓인 기타와 잔향 속에 보컬이 스며드는 한국 슈게이즈를 들어보세요.",
+      "parent": "shoegaze",
+      "aliases": [
+        "국내 슈게이즈",
+        "한국 슈게이징"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean shoegaze"
+      ],
+      "similar": [
+        "korean-indie-rock",
+        "dream-pop",
+        "emo"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "흰천장",
+          "artist": "Parannoul",
+          "spotifyTrackId": "0w5DKGccxr2uWY3pFbVeUS",
+          "spotifyUri": "spotify:track:0w5DKGccxr2uWY3pFbVeUS",
+          "spotifyUrl": "https://open.spotify.com/track/0w5DKGccxr2uWY3pFbVeUS",
+          "album": "To See the Next Part of the Dream",
+          "albumId": "5IyHtkKQvafw7bQYFnx4FO",
+          "albumUrl": "https://open.spotify.com/album/5IyHtkKQvafw7bQYFnx4FO",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2731f478dacb513e939f5ac0586",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2731f478dacb513e939f5ac0586",
+            "https://i.scdn.co/image/ab67616d00001e021f478dacb513e939f5ac0586",
+            "https://i.scdn.co/image/ab67616d000048511f478dacb513e939f5ac0586"
+          ],
+          "durationMs": 600000
+        },
+        {
+          "title": "Dorothee Thines",
+          "artist": "Asian Glow",
+          "spotifyTrackId": "7kgorYYjQz8MOgbYP4hkdw",
+          "spotifyUri": "spotify:track:7kgorYYjQz8MOgbYP4hkdw",
+          "spotifyUrl": "https://open.spotify.com/track/7kgorYYjQz8MOgbYP4hkdw",
+          "album": "11100011",
+          "albumId": "2rWZtoDwT3QESDsZXnFleg",
+          "albumUrl": "https://open.spotify.com/album/2rWZtoDwT3QESDsZXnFleg",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273b883a1854d2b86224dd7098f",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273b883a1854d2b86224dd7098f",
+            "https://i.scdn.co/image/ab67616d00001e02b883a1854d2b86224dd7098f",
+            "https://i.scdn.co/image/ab67616d00004851b883a1854d2b86224dd7098f"
+          ],
+          "durationMs": 311151
+        },
+        {
+          "title": "Pause",
+          "artist": "TRPP",
+          "spotifyTrackId": "4QkulvFB9qxHBYmY4gO2lp",
+          "spotifyUri": "spotify:track:4QkulvFB9qxHBYmY4gO2lp",
+          "spotifyUrl": "https://open.spotify.com/track/4QkulvFB9qxHBYmY4gO2lp",
+          "album": "TRPP",
+          "albumId": "6XNwgOTNALDVGD8AujFUPg",
+          "albumUrl": "https://open.spotify.com/album/6XNwgOTNALDVGD8AujFUPg",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27308705443c413d5f04ad6e2d8",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27308705443c413d5f04ad6e2d8",
+            "https://i.scdn.co/image/ab67616d00001e0208705443c413d5f04ad6e2d8",
+            "https://i.scdn.co/image/ab67616d0000485108705443c413d5f04ad6e2d8"
+          ],
+          "durationMs": 178723
+        },
+        {
+          "title": "Elephant",
+          "artist": "Vidulgi OoyoO",
+          "spotifyTrackId": "2rNIEXS1PwvgjTSHlBBg5W",
+          "spotifyUri": "spotify:track:2rNIEXS1PwvgjTSHlBBg5W",
+          "spotifyUrl": "https://open.spotify.com/track/2rNIEXS1PwvgjTSHlBBg5W",
+          "album": "Aero",
+          "albumId": "3DJYF80riKaaqZZmQmMN1Y",
+          "albumUrl": "https://open.spotify.com/album/3DJYF80riKaaqZZmQmMN1Y",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2733552b4b13d82f7410a42a629",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2733552b4b13d82f7410a42a629",
+            "https://i.scdn.co/image/ab67616d00001e023552b4b13d82f7410a42a629",
+            "https://i.scdn.co/image/ab67616d000048513552b4b13d82f7410a42a629"
+          ],
+          "durationMs": 346853
+        },
+        {
+          "title": "Sleepwalk to Sink",
+          "artist": "BrokenTeeth",
+          "spotifyTrackId": "2fF36oP56Q6SqnRaYis014",
+          "spotifyUri": "spotify:track:2fF36oP56Q6SqnRaYis014",
+          "spotifyUrl": "https://open.spotify.com/track/2fF36oP56Q6SqnRaYis014",
+          "album": "How to Sink Slowly",
+          "albumId": "5KtM0k9z10QsJeUcZmdfGj",
+          "albumUrl": "https://open.spotify.com/album/5KtM0k9z10QsJeUcZmdfGj",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273f83c4a0e3c93b135120f36bc",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273f83c4a0e3c93b135120f36bc",
+            "https://i.scdn.co/image/ab67616d00001e02f83c4a0e3c93b135120f36bc",
+            "https://i.scdn.co/image/ab67616d00004851f83c4a0e3c93b135120f36bc"
+          ],
+          "durationMs": 373005
+        },
+        {
+          "title": "Dream I: 호박씨, 고마움, 아쉬움",
+          "artist": "Della Zyr",
+          "spotifyTrackId": "7lQKtV6Vaz0pTXAMoswgZS",
+          "spotifyUri": "spotify:track:7lQKtV6Vaz0pTXAMoswgZS",
+          "spotifyUrl": "https://open.spotify.com/track/7lQKtV6Vaz0pTXAMoswgZS",
+          "album": "비타민과 우려 Vitamins and Apprehension",
+          "albumId": "3KvDdvikW0qXKnfGYZQtXf",
+          "albumUrl": "https://open.spotify.com/album/3KvDdvikW0qXKnfGYZQtXf",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273fce68782e34afd2458d93f94",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273fce68782e34afd2458d93f94",
+            "https://i.scdn.co/image/ab67616d00001e02fce68782e34afd2458d93f94",
+            "https://i.scdn.co/image/ab67616d00004851fce68782e34afd2458d93f94"
+          ],
+          "durationMs": 97000
+        },
+        {
+          "title": "Nocturne",
+          "artist": "FOG",
+          "spotifyTrackId": "4lqhDAOi0wwRsuXc4ky69h",
+          "spotifyUri": "spotify:track:4lqhDAOi0wwRsuXc4ky69h",
+          "spotifyUrl": "https://open.spotify.com/track/4lqhDAOi0wwRsuXc4ky69h",
+          "album": "Fogesque",
+          "albumId": "4jFELtcaZOqz422afukoev",
+          "albumUrl": "https://open.spotify.com/album/4jFELtcaZOqz422afukoev",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273dcb62e3442d9449b02a6a6a5",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273dcb62e3442d9449b02a6a6a5",
+            "https://i.scdn.co/image/ab67616d00001e02dcb62e3442d9449b02a6a6a5",
+            "https://i.scdn.co/image/ab67616d00004851dcb62e3442d9449b02a6a6a5"
+          ],
+          "durationMs": 333862
+        },
+        {
+          "title": "두 점을 이어서",
+          "artist": "Wapddi",
+          "spotifyTrackId": "7wNzg9utxXNunx4fq1jVV9",
+          "spotifyUri": "spotify:track:7wNzg9utxXNunx4fq1jVV9",
+          "spotifyUrl": "https://open.spotify.com/track/7wNzg9utxXNunx4fq1jVV9",
+          "album": "으악! 나는 내던져졌다!",
+          "albumId": "0IRjqw5po0JGRoF38F4nTl",
+          "albumUrl": "https://open.spotify.com/album/0IRjqw5po0JGRoF38F4nTl",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273ecb8fbc04fe3e7900f7fd482",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273ecb8fbc04fe3e7900f7fd482",
+            "https://i.scdn.co/image/ab67616d00001e02ecb8fbc04fe3e7900f7fd482",
+            "https://i.scdn.co/image/ab67616d00004851ecb8fbc04fe3e7900f7fd482"
+          ],
+          "durationMs": 360293
         }
       ]
     },
@@ -6430,6 +7386,166 @@
       ]
     },
     {
+      "id": "korean-metal",
+      "name": "Korean Metal",
+      "koreanName": "한국 메탈",
+      "description": "스래시 메탈부터 메탈코어와 심포닉 블랙 메탈까지 한국 밴드의 곡을 모았습니다.",
+      "parent": "metal",
+      "aliases": [
+        "국내 메탈",
+        "한국 헤비메탈",
+        "국내 헤비메탈"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean metal"
+      ],
+      "similar": [
+        "korean-rock",
+        "hard-rock",
+        "nu-metal"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "Crashday",
+          "artist": "Crash",
+          "spotifyTrackId": "10XAaKT0BgKLbXYcHhZkj0",
+          "spotifyUri": "spotify:track:10XAaKT0BgKLbXYcHhZkj0",
+          "spotifyUrl": "https://open.spotify.com/track/10XAaKT0BgKLbXYcHhZkj0",
+          "album": "The Paragon of Animals",
+          "albumId": "06jSXbtJZchROGN5Pz8LIq",
+          "albumUrl": "https://open.spotify.com/album/06jSXbtJZchROGN5Pz8LIq",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273101426c13e63c1310ba5a400",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273101426c13e63c1310ba5a400",
+            "https://i.scdn.co/image/ab67616d00001e02101426c13e63c1310ba5a400",
+            "https://i.scdn.co/image/ab67616d00004851101426c13e63c1310ba5a400"
+          ],
+          "durationMs": 300120
+        },
+        {
+          "title": "Your Dead Heart",
+          "artist": "Remnants Of The Fallen",
+          "spotifyTrackId": "5AZCkiJib4ciuvcO1gX8eV",
+          "spotifyUri": "spotify:track:5AZCkiJib4ciuvcO1gX8eV",
+          "spotifyUrl": "https://open.spotify.com/track/5AZCkiJib4ciuvcO1gX8eV",
+          "album": "Shadow Walk",
+          "albumId": "2iMjE4IWVFlY1dsqq6Htda",
+          "albumUrl": "https://open.spotify.com/album/2iMjE4IWVFlY1dsqq6Htda",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273a5e643743737745a07674909",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273a5e643743737745a07674909",
+            "https://i.scdn.co/image/ab67616d00001e02a5e643743737745a07674909",
+            "https://i.scdn.co/image/ab67616d00004851a5e643743737745a07674909"
+          ],
+          "durationMs": 273165
+        },
+        {
+          "title": "Heart Of Hope",
+          "artist": "VASSLINE",
+          "spotifyTrackId": "6BPp908D7yYMUknjZ0QblK",
+          "spotifyUri": "spotify:track:6BPp908D7yYMUknjZ0QblK",
+          "spotifyUrl": "https://open.spotify.com/track/6BPp908D7yYMUknjZ0QblK",
+          "album": "Permanence",
+          "albumId": "6Xlca1Snkz2mKJkxgeON3w",
+          "albumUrl": "https://open.spotify.com/album/6Xlca1Snkz2mKJkxgeON3w",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273d1ce777b445bf9a536ce9c27",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273d1ce777b445bf9a536ce9c27",
+            "https://i.scdn.co/image/ab67616d00001e02d1ce777b445bf9a536ce9c27",
+            "https://i.scdn.co/image/ab67616d00004851d1ce777b445bf9a536ce9c27"
+          ],
+          "durationMs": 222719
+        },
+        {
+          "title": "Solace",
+          "artist": "End These Days, Ryo Kinoshita",
+          "spotifyTrackId": "2KDaojmQGs8G7g1GKi0Jsc",
+          "spotifyUri": "spotify:track:2KDaojmQGs8G7g1GKi0Jsc",
+          "spotifyUrl": "https://open.spotify.com/track/2KDaojmQGs8G7g1GKi0Jsc",
+          "album": "Ambivalence",
+          "albumId": "2QNdYkkl4W8VTpZ1afpADO",
+          "albumUrl": "https://open.spotify.com/album/2QNdYkkl4W8VTpZ1afpADO",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273dffe68aa753395173b5be85c",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273dffe68aa753395173b5be85c",
+            "https://i.scdn.co/image/ab67616d00001e02dffe68aa753395173b5be85c",
+            "https://i.scdn.co/image/ab67616d00004851dffe68aa753395173b5be85c"
+          ],
+          "durationMs": 191585
+        },
+        {
+          "title": "Chapter III. The Annunciation in Lust",
+          "artist": "Dark Mirror Ov Tragedy",
+          "spotifyTrackId": "2okkbmHlRzT8hPY5TlpERg",
+          "spotifyUri": "spotify:track:2okkbmHlRzT8hPY5TlpERg",
+          "spotifyUrl": "https://open.spotify.com/track/2okkbmHlRzT8hPY5TlpERg",
+          "album": "The Lord ov Shadows",
+          "albumId": "1StxeoK3E1NPvkrfwqoTWG",
+          "albumUrl": "https://open.spotify.com/album/1StxeoK3E1NPvkrfwqoTWG",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273840bb1a31fccdb2a8ea5aece",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273840bb1a31fccdb2a8ea5aece",
+            "https://i.scdn.co/image/ab67616d00001e02840bb1a31fccdb2a8ea5aece",
+            "https://i.scdn.co/image/ab67616d00004851840bb1a31fccdb2a8ea5aece"
+          ],
+          "durationMs": 806000
+        },
+        {
+          "title": "Lost Revolution",
+          "artist": "METHOD",
+          "spotifyTrackId": "32rWD3OD9helFwvcyq3IDL",
+          "spotifyUri": "spotify:track:32rWD3OD9helFwvcyq3IDL",
+          "spotifyUrl": "https://open.spotify.com/track/32rWD3OD9helFwvcyq3IDL",
+          "album": "ABSTRACT",
+          "albumId": "48grpNcCtFOwkmPJpIOxld",
+          "albumUrl": "https://open.spotify.com/album/48grpNcCtFOwkmPJpIOxld",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27343dfee402fff0065e0d6f592",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27343dfee402fff0065e0d6f592",
+            "https://i.scdn.co/image/ab67616d00001e0243dfee402fff0065e0d6f592",
+            "https://i.scdn.co/image/ab67616d0000485143dfee402fff0065e0d6f592"
+          ],
+          "durationMs": 303673
+        },
+        {
+          "title": "Dumb",
+          "artist": "Diablo",
+          "spotifyTrackId": "3v7CpgSaZrHk0uGskI3XUI",
+          "spotifyUri": "spotify:track:3v7CpgSaZrHk0uGskI3XUI",
+          "spotifyUrl": "https://open.spotify.com/track/3v7CpgSaZrHk0uGskI3XUI",
+          "album": "Dumb",
+          "albumId": "7suGIE0sSgKvaNsyLMJDYQ",
+          "albumUrl": "https://open.spotify.com/album/7suGIE0sSgKvaNsyLMJDYQ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2731e8f41386cfc76aaf852172f",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2731e8f41386cfc76aaf852172f",
+            "https://i.scdn.co/image/ab67616d00001e021e8f41386cfc76aaf852172f",
+            "https://i.scdn.co/image/ab67616d000048511e8f41386cfc76aaf852172f"
+          ],
+          "durationMs": 236253
+        },
+        {
+          "title": "Saturn In The Loop",
+          "artist": "Synsnake",
+          "spotifyTrackId": "64lzrvU44T9ZROrbKb2nYc",
+          "spotifyUri": "spotify:track:64lzrvU44T9ZROrbKb2nYc",
+          "spotifyUrl": "https://open.spotify.com/track/64lzrvU44T9ZROrbKb2nYc",
+          "album": "Fluxus",
+          "albumId": "60jQQZgiSg1QRymPhym2e6",
+          "albumUrl": "https://open.spotify.com/album/60jQQZgiSg1QRymPhym2e6",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736fb1655dfd3bbc226e1f1a50",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736fb1655dfd3bbc226e1f1a50",
+            "https://i.scdn.co/image/ab67616d00001e026fb1655dfd3bbc226e1f1a50",
+            "https://i.scdn.co/image/ab67616d000048516fb1655dfd3bbc226e1f1a50"
+          ],
+          "durationMs": 230573
+        }
+      ]
+    },
+    {
       "id": "progressive-house",
       "name": "Progressive House",
       "description": "서서히 고조되는 전개와 넓은 공간감의 하우스",
@@ -6579,6 +7695,167 @@
             "https://i.scdn.co/image/ab67616d0000b273544023aa98872d4deb347465"
           ],
           "durationMs": 363000
+        }
+      ]
+    },
+    {
+      "id": "korean-house",
+      "name": "Korean House",
+      "koreanName": "한국 하우스",
+      "description": "클래지콰이와 하우스룰즈가 선보인 하우스부터 서울 클럽 신의 딥 하우스까지 담았습니다.",
+      "parent": "house",
+      "aliases": [
+        "국내 하우스",
+        "케이 하우스",
+        "K-house"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean house"
+      ],
+      "similar": [
+        "korean-techno",
+        "korean-city-pop",
+        "tech-house",
+        "disco"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "It Makes You Forget (Itgehane)",
+          "artist": "Peggy Gou",
+          "spotifyTrackId": "0V8ExKqRc5LbUw43ozxnis",
+          "spotifyUri": "spotify:track:0V8ExKqRc5LbUw43ozxnis",
+          "spotifyUrl": "https://open.spotify.com/track/0V8ExKqRc5LbUw43ozxnis",
+          "album": "Once",
+          "albumId": "6iPrb23tXiLrKCCmiAqVTA",
+          "albumUrl": "https://open.spotify.com/album/6iPrb23tXiLrKCCmiAqVTA",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273e56ec6db717dc5c252261f9f",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273e56ec6db717dc5c252261f9f",
+            "https://i.scdn.co/image/ab67616d00001e02e56ec6db717dc5c252261f9f",
+            "https://i.scdn.co/image/ab67616d00004851e56ec6db717dc5c252261f9f"
+          ],
+          "durationMs": 395416
+        },
+        {
+          "title": "Like this",
+          "artist": "박혜진 Park Hye Jin",
+          "spotifyTrackId": "7pY3HE16Ir4ZFTEOmosP57",
+          "spotifyUri": "spotify:track:7pY3HE16Ir4ZFTEOmosP57",
+          "spotifyUrl": "https://open.spotify.com/track/7pY3HE16Ir4ZFTEOmosP57",
+          "album": "How can I",
+          "albumId": "7mUyZcmorwXzHxCJZNxXKD",
+          "albumUrl": "https://open.spotify.com/album/7mUyZcmorwXzHxCJZNxXKD",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2733aceceb2213ce55de5b0bcce",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2733aceceb2213ce55de5b0bcce",
+            "https://i.scdn.co/image/ab67616d00001e023aceceb2213ce55de5b0bcce",
+            "https://i.scdn.co/image/ab67616d000048513aceceb2213ce55de5b0bcce"
+          ],
+          "durationMs": 245804
+        },
+        {
+          "title": "Wake up",
+          "artist": "Didi Han",
+          "spotifyTrackId": "0GhnPw6g8hIsvbwWenUyqc",
+          "spotifyUri": "spotify:track:0GhnPw6g8hIsvbwWenUyqc",
+          "spotifyUrl": "https://open.spotify.com/track/0GhnPw6g8hIsvbwWenUyqc",
+          "album": "Wake Up",
+          "albumId": "0M33qAWinLZ2XdH2ESGYGL",
+          "albumUrl": "https://open.spotify.com/album/0M33qAWinLZ2XdH2ESGYGL",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273db842991fa994a1d791539d5",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273db842991fa994a1d791539d5",
+            "https://i.scdn.co/image/ab67616d00001e02db842991fa994a1d791539d5",
+            "https://i.scdn.co/image/ab67616d00004851db842991fa994a1d791539d5"
+          ],
+          "durationMs": 207090
+        },
+        {
+          "title": "Sonder",
+          "artist": "Closet Yi",
+          "spotifyTrackId": "0cu8KwVZVGbdS75hEeJ2Bi",
+          "spotifyUri": "spotify:track:0cu8KwVZVGbdS75hEeJ2Bi",
+          "spotifyUrl": "https://open.spotify.com/track/0cu8KwVZVGbdS75hEeJ2Bi",
+          "album": "Sonder",
+          "albumId": "7MVGNPWHOY667Z6LDMpXAz",
+          "albumUrl": "https://open.spotify.com/album/7MVGNPWHOY667Z6LDMpXAz",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736b251e86323e8d329df8d4c9",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736b251e86323e8d329df8d4c9",
+            "https://i.scdn.co/image/ab67616d00001e026b251e86323e8d329df8d4c9",
+            "https://i.scdn.co/image/ab67616d000048516b251e86323e8d329df8d4c9"
+          ],
+          "durationMs": 350496
+        },
+        {
+          "title": "Cloudride",
+          "artist": "Mogwaa",
+          "spotifyTrackId": "5vBL08BXBLaiHmkMWyWudZ",
+          "spotifyUri": "spotify:track:5vBL08BXBLaiHmkMWyWudZ",
+          "spotifyUrl": "https://open.spotify.com/track/5vBL08BXBLaiHmkMWyWudZ",
+          "album": "From Above",
+          "albumId": "4VnuGrXS9MJEwCqQK7QHoq",
+          "albumUrl": "https://open.spotify.com/album/4VnuGrXS9MJEwCqQK7QHoq",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2738d736d72379c6206006a4143",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2738d736d72379c6206006a4143",
+            "https://i.scdn.co/image/ab67616d00001e028d736d72379c6206006a4143",
+            "https://i.scdn.co/image/ab67616d000048518d736d72379c6206006a4143"
+          ],
+          "durationMs": 365779
+        },
+        {
+          "title": "Raingurl",
+          "artist": "Yaeji",
+          "spotifyTrackId": "4XXfQ8fBHMIgcygY4hV6RC",
+          "spotifyUri": "spotify:track:4XXfQ8fBHMIgcygY4hV6RC",
+          "spotifyUrl": "https://open.spotify.com/track/4XXfQ8fBHMIgcygY4hV6RC",
+          "album": "EP2",
+          "albumId": "6zB32HTy4cewV8V7TuHzKJ",
+          "albumUrl": "https://open.spotify.com/album/6zB32HTy4cewV8V7TuHzKJ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273e6eb6a66ed4426f5cb6c4d9a",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273e6eb6a66ed4426f5cb6c4d9a",
+            "https://i.scdn.co/image/ab67616d00001e02e6eb6a66ed4426f5cb6c4d9a",
+            "https://i.scdn.co/image/ab67616d00004851e6eb6a66ed4426f5cb6c4d9a"
+          ],
+          "durationMs": 237231
+        },
+        {
+          "title": "Stepping Out",
+          "artist": "클래지콰이",
+          "spotifyTrackId": "3Yyz9nUozUNYabT3nz42y2",
+          "spotifyUri": "spotify:track:3Yyz9nUozUNYabT3nz42y2",
+          "spotifyUrl": "https://open.spotify.com/track/3Yyz9nUozUNYabT3nz42y2",
+          "album": "Instant Pig",
+          "albumId": "19GaF7MTs4JGqFUdOYpiFr",
+          "albumUrl": "https://open.spotify.com/album/19GaF7MTs4JGqFUdOYpiFr",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2735b801422f67abce52ceed629",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2735b801422f67abce52ceed629",
+            "https://i.scdn.co/image/ab67616d00001e025b801422f67abce52ceed629",
+            "https://i.scdn.co/image/ab67616d000048515b801422f67abce52ceed629"
+          ],
+          "durationMs": 271266
+        },
+        {
+          "title": "Do It! (feat. 이윤정 Lee YoonJung)",
+          "artist": "하우스룰즈, 이윤정 Lee YoonJung",
+          "spotifyTrackId": "3aOnxYekCewIaVO3TNRK4e",
+          "spotifyUri": "spotify:track:3aOnxYekCewIaVO3TNRK4e",
+          "spotifyUrl": "https://open.spotify.com/track/3aOnxYekCewIaVO3TNRK4e",
+          "album": "Mojito",
+          "albumId": "3YgAlfZsB8TBpUxh0mwoJj",
+          "albumUrl": "https://open.spotify.com/album/3YgAlfZsB8TBpUxh0mwoJj",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736dd0833b56c8d18f8701828d",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736dd0833b56c8d18f8701828d",
+            "https://i.scdn.co/image/ab67616d00001e026dd0833b56c8d18f8701828d",
+            "https://i.scdn.co/image/ab67616d000048516dd0833b56c8d18f8701828d"
+          ],
+          "durationMs": 238500
         }
       ]
     },
@@ -7055,6 +8332,165 @@
             "https://i.scdn.co/image/ab67616d0000485118a5f4778d36717027432e02"
           ],
           "durationMs": 402560
+        }
+      ]
+    },
+    {
+      "id": "korean-techno",
+      "name": "Korean Techno",
+      "koreanName": "한국 테크노",
+      "description": "서울 클럽과 레이블에서 나온 묵직한 킥과 반복적인 신시사이저가 중심인 곡을 모았습니다.",
+      "parent": "techno",
+      "aliases": [
+        "국내 테크노",
+        "케이 테크노"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean techno"
+      ],
+      "similar": [
+        "korean-house",
+        "trance",
+        "tech-house"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "K-Force",
+          "artist": "Marcus L",
+          "spotifyTrackId": "1Ze7ULo89GTSKUWoq5Wq9K",
+          "spotifyUri": "spotify:track:1Ze7ULo89GTSKUWoq5Wq9K",
+          "spotifyUrl": "https://open.spotify.com/track/1Ze7ULo89GTSKUWoq5Wq9K",
+          "album": "K-Force",
+          "albumId": "3h6n9UfhtSP9LABbNy3GBP",
+          "albumUrl": "https://open.spotify.com/album/3h6n9UfhtSP9LABbNy3GBP",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273765848d082ccba3c17ddca99",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273765848d082ccba3c17ddca99",
+            "https://i.scdn.co/image/ab67616d00001e02765848d082ccba3c17ddca99",
+            "https://i.scdn.co/image/ab67616d00004851765848d082ccba3c17ddca99"
+          ],
+          "durationMs": 314613
+        },
+        {
+          "title": "Solitude",
+          "artist": "Damie",
+          "spotifyTrackId": "6eKNAdgn5HbqxYhbkSaZ8c",
+          "spotifyUri": "spotify:track:6eKNAdgn5HbqxYhbkSaZ8c",
+          "spotifyUrl": "https://open.spotify.com/track/6eKNAdgn5HbqxYhbkSaZ8c",
+          "album": "Ameniia Various Artists Series 002",
+          "albumId": "0VxleSywKgOOkzsmY8Y6ZR",
+          "albumUrl": "https://open.spotify.com/album/0VxleSywKgOOkzsmY8Y6ZR",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273341312d73c9f96ef2c1d0118",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273341312d73c9f96ef2c1d0118",
+            "https://i.scdn.co/image/ab67616d00001e02341312d73c9f96ef2c1d0118",
+            "https://i.scdn.co/image/ab67616d00004851341312d73c9f96ef2c1d0118"
+          ],
+          "durationMs": 328815
+        },
+        {
+          "title": "Night Circuit",
+          "artist": "Mars Parck",
+          "spotifyTrackId": "2paFpm79751rngBUPd5dXX",
+          "spotifyUri": "spotify:track:2paFpm79751rngBUPd5dXX",
+          "spotifyUrl": "https://open.spotify.com/track/2paFpm79751rngBUPd5dXX",
+          "album": "11YRS Faust Compilation",
+          "albumId": "76s0yoUPxN0RVGnbVXXGvD",
+          "albumUrl": "https://open.spotify.com/album/76s0yoUPxN0RVGnbVXXGvD",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27363ff1cf8c40423c78e8f0155",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27363ff1cf8c40423c78e8f0155",
+            "https://i.scdn.co/image/ab67616d00001e0263ff1cf8c40423c78e8f0155",
+            "https://i.scdn.co/image/ab67616d0000485163ff1cf8c40423c78e8f0155"
+          ],
+          "durationMs": 296813
+        },
+        {
+          "title": "Drowner's Highway",
+          "artist": "Joon Kwak, Jorengthericecake",
+          "spotifyTrackId": "5dEud8FyDajlMflLcslmYT",
+          "spotifyUri": "spotify:track:5dEud8FyDajlMflLcslmYT",
+          "spotifyUrl": "https://open.spotify.com/track/5dEud8FyDajlMflLcslmYT",
+          "album": "K-Express",
+          "albumId": "4YHP9YaXoNcVHWzgbUHmn5",
+          "albumUrl": "https://open.spotify.com/album/4YHP9YaXoNcVHWzgbUHmn5",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2735e130ceb9a785c54d4364940",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2735e130ceb9a785c54d4364940",
+            "https://i.scdn.co/image/ab67616d00001e025e130ceb9a785c54d4364940",
+            "https://i.scdn.co/image/ab67616d000048515e130ceb9a785c54d4364940"
+          ],
+          "durationMs": 439639
+        },
+        {
+          "title": "Behemoth",
+          "artist": "Stann Lumo",
+          "spotifyTrackId": "1NMeSGSLOmKoXK6jwAy00L",
+          "spotifyUri": "spotify:track:1NMeSGSLOmKoXK6jwAy00L",
+          "spotifyUrl": "https://open.spotify.com/track/1NMeSGSLOmKoXK6jwAy00L",
+          "album": "FAUST 002",
+          "albumId": "0YIK3L8QiIzzhv8nl0dRLX",
+          "albumUrl": "https://open.spotify.com/album/0YIK3L8QiIzzhv8nl0dRLX",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2731caf7ae9a9440e65c4f90d22",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2731caf7ae9a9440e65c4f90d22",
+            "https://i.scdn.co/image/ab67616d00001e021caf7ae9a9440e65c4f90d22",
+            "https://i.scdn.co/image/ab67616d000048511caf7ae9a9440e65c4f90d22"
+          ],
+          "durationMs": 292251
+        },
+        {
+          "title": "Beat Jam",
+          "artist": "Suman",
+          "spotifyTrackId": "7pYhDmMvkHRPApRzpcOqjV",
+          "spotifyUri": "spotify:track:7pYhDmMvkHRPApRzpcOqjV",
+          "spotifyUrl": "https://open.spotify.com/track/7pYhDmMvkHRPApRzpcOqjV",
+          "album": "Ameniia Various Artists Series 002",
+          "albumId": "0VxleSywKgOOkzsmY8Y6ZR",
+          "albumUrl": "https://open.spotify.com/album/0VxleSywKgOOkzsmY8Y6ZR",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273341312d73c9f96ef2c1d0118",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273341312d73c9f96ef2c1d0118",
+            "https://i.scdn.co/image/ab67616d00001e02341312d73c9f96ef2c1d0118",
+            "https://i.scdn.co/image/ab67616d00004851341312d73c9f96ef2c1d0118"
+          ],
+          "durationMs": 278381
+        },
+        {
+          "title": "Kimchi Slap",
+          "artist": "Marcus L, Kill.Gone",
+          "spotifyTrackId": "2wLHQixAIg971N8324c0dN",
+          "spotifyUri": "spotify:track:2wLHQixAIg971N8324c0dN",
+          "spotifyUrl": "https://open.spotify.com/track/2wLHQixAIg971N8324c0dN",
+          "album": "Kimchi Slap",
+          "albumId": "1Og5xOyFnDlpJX5iDtVTEp",
+          "albumUrl": "https://open.spotify.com/album/1Og5xOyFnDlpJX5iDtVTEp",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27392ed22f1ec80fa9a534b5186",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27392ed22f1ec80fa9a534b5186",
+            "https://i.scdn.co/image/ab67616d00001e0292ed22f1ec80fa9a534b5186",
+            "https://i.scdn.co/image/ab67616d0000485192ed22f1ec80fa9a534b5186"
+          ],
+          "durationMs": 326592
+        },
+        {
+          "title": "Harvest Moon",
+          "artist": "Damie",
+          "spotifyTrackId": "02ysxqD9EcHNCaDUiL2Zkt",
+          "spotifyUri": "spotify:track:02ysxqD9EcHNCaDUiL2Zkt",
+          "spotifyUrl": "https://open.spotify.com/track/02ysxqD9EcHNCaDUiL2Zkt",
+          "album": "Ameniia Various Artists Series 001",
+          "albumId": "4xA8XDIVL1r4GTd7AJE2ap",
+          "albumUrl": "https://open.spotify.com/album/4xA8XDIVL1r4GTd7AJE2ap",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273cc4ab4d4587349e59c8ae650",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273cc4ab4d4587349e59c8ae650",
+            "https://i.scdn.co/image/ab67616d00001e02cc4ab4d4587349e59c8ae650",
+            "https://i.scdn.co/image/ab67616d00004851cc4ab4d4587349e59c8ae650"
+          ],
+          "durationMs": 461852
         }
       ]
     },
@@ -9584,6 +11020,165 @@
             "https://i.scdn.co/image/ab67616d0000485199f499008143c1bd836eccef"
           ],
           "durationMs": 149906
+        }
+      ]
+    },
+    {
+      "id": "korean-folk",
+      "name": "Korean Folk",
+      "koreanName": "한국 포크",
+      "description": "통기타와 노랫말이 중심인 한국 싱어송라이터 음악과 포크 록을 모았습니다.",
+      "parent": "folk",
+      "aliases": [
+        "국내 포크",
+        "한국 포크송"
+      ],
+      "spotifySeedGenres": [],
+      "spotifySearchTerms": [
+        "korean folk"
+      ],
+      "similar": [
+        "k-indie",
+        "korean-ballad",
+        "korean-indie-rock"
+      ],
+      "fusion": [],
+      "tracks": [
+        {
+          "title": "서른 즈음에",
+          "artist": "김광석",
+          "spotifyTrackId": "1TctACIXwxJtgNkbaefh6Q",
+          "spotifyUri": "spotify:track:1TctACIXwxJtgNkbaefh6Q",
+          "spotifyUrl": "https://open.spotify.com/track/1TctACIXwxJtgNkbaefh6Q",
+          "album": "김광석 네번째",
+          "albumId": "4qaDRSKecT9bEBCj0JiUcF",
+          "albumUrl": "https://open.spotify.com/album/4qaDRSKecT9bEBCj0JiUcF",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2733d40822b491f9fff85c8ad5c",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2733d40822b491f9fff85c8ad5c",
+            "https://i.scdn.co/image/ab67616d00001e023d40822b491f9fff85c8ad5c",
+            "https://i.scdn.co/image/ab67616d000048513d40822b491f9fff85c8ad5c"
+          ],
+          "durationMs": 283773
+        },
+        {
+          "title": "행복의 나라로",
+          "artist": "한대수",
+          "spotifyTrackId": "1Lmwe6X08mTDwmBkVzbzkd",
+          "spotifyUri": "spotify:track:1Lmwe6X08mTDwmBkVzbzkd",
+          "spotifyUrl": "https://open.spotify.com/track/1Lmwe6X08mTDwmBkVzbzkd",
+          "album": "추억의 7080 오리지날(LP로 듣던 그시절 원음)",
+          "albumId": "1tVvoQDv7pITLNv5rY5IYm",
+          "albumUrl": "https://open.spotify.com/album/1tVvoQDv7pITLNv5rY5IYm",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2730ce378e2600dae81327f4019",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2730ce378e2600dae81327f4019",
+            "https://i.scdn.co/image/ab67616d00001e020ce378e2600dae81327f4019",
+            "https://i.scdn.co/image/ab67616d000048510ce378e2600dae81327f4019"
+          ],
+          "durationMs": 197355
+        },
+        {
+          "title": "아침이슬",
+          "artist": "Yang Hee Eun",
+          "spotifyTrackId": "0F31q5Kayk4hWYQrO7wajd",
+          "spotifyUri": "spotify:track:0F31q5Kayk4hWYQrO7wajd",
+          "spotifyUrl": "https://open.spotify.com/track/0F31q5Kayk4hWYQrO7wajd",
+          "album": "양희은이 처음부른 노래들",
+          "albumId": "12tVaUFB1qMEqdEpsKxDO4",
+          "albumUrl": "https://open.spotify.com/album/12tVaUFB1qMEqdEpsKxDO4",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736a7f8874819a2a3fdfefc739",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736a7f8874819a2a3fdfefc739",
+            "https://i.scdn.co/image/ab67616d00001e026a7f8874819a2a3fdfefc739",
+            "https://i.scdn.co/image/ab67616d000048516a7f8874819a2a3fdfefc739"
+          ],
+          "durationMs": 194220
+        },
+        {
+          "title": "나뭇잎 사이로",
+          "artist": "조동진",
+          "spotifyTrackId": "161h6Cb4YvQskJ85nEeCoa",
+          "spotifyUri": "spotify:track:161h6Cb4YvQskJ85nEeCoa",
+          "spotifyUrl": "https://open.spotify.com/track/161h6Cb4YvQskJ85nEeCoa",
+          "album": "나뭇잎 사이로/어떤날/진눈꺠비 (재발매)",
+          "albumId": "0kHbC95l6kzKGoLIwL7YRe",
+          "albumUrl": "https://open.spotify.com/album/0kHbC95l6kzKGoLIwL7YRe",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273cabd5fa67b0c7dfa0492f063",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273cabd5fa67b0c7dfa0492f063",
+            "https://i.scdn.co/image/ab67616d00001e02cabd5fa67b0c7dfa0492f063",
+            "https://i.scdn.co/image/ab67616d00004851cabd5fa67b0c7dfa0492f063"
+          ],
+          "durationMs": 239229
+        },
+        {
+          "title": "[김민기 1971] 친구",
+          "artist": "김민기",
+          "spotifyTrackId": "7iYZUaMCjSzmZHjq9H6l60",
+          "spotifyUri": "spotify:track:7iYZUaMCjSzmZHjq9H6l60",
+          "spotifyUrl": "https://open.spotify.com/track/7iYZUaMCjSzmZHjq9H6l60",
+          "album": "Past Life of 김민기 (6CD Box Set)",
+          "albumId": "0VxoaLDe0FIxkHpk29XrEZ",
+          "albumUrl": "https://open.spotify.com/album/0VxoaLDe0FIxkHpk29XrEZ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273d38247ea6f55fb221f492399",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273d38247ea6f55fb221f492399",
+            "https://i.scdn.co/image/ab67616d00001e02d38247ea6f55fb221f492399",
+            "https://i.scdn.co/image/ab67616d00004851d38247ea6f55fb221f492399"
+          ],
+          "durationMs": 190458
+        },
+        {
+          "title": "햇님",
+          "artist": "Kim Jeong-mi",
+          "spotifyTrackId": "5SPpiDP9oEg8xgaTcPp475",
+          "spotifyUri": "spotify:track:5SPpiDP9oEg8xgaTcPp475",
+          "spotifyUrl": "https://open.spotify.com/track/5SPpiDP9oEg8xgaTcPp475",
+          "album": "아름다운 강산",
+          "albumId": "4kyZk7YMaayathVg8BA5DI",
+          "albumUrl": "https://open.spotify.com/album/4kyZk7YMaayathVg8BA5DI",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2734cfdbc092a91fe2b026da690",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2734cfdbc092a91fe2b026da690",
+            "https://i.scdn.co/image/ab67616d00001e024cfdbc092a91fe2b026da690",
+            "https://i.scdn.co/image/ab67616d000048514cfdbc092a91fe2b026da690"
+          ],
+          "durationMs": 411613
+        },
+        {
+          "title": "시인의 마을",
+          "artist": "정태춘",
+          "spotifyTrackId": "5L8qjl39wy7o5oaaTGjT8w",
+          "spotifyUri": "spotify:track:5L8qjl39wy7o5oaaTGjT8w",
+          "spotifyUrl": "https://open.spotify.com/track/5L8qjl39wy7o5oaaTGjT8w",
+          "album": "사랑과 평화의 노래(시인의마을)",
+          "albumId": "4u389lIGXrar0Lk8gEi1ac",
+          "albumUrl": "https://open.spotify.com/album/4u389lIGXrar0Lk8gEi1ac",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2737070679ead88eab5da79ee9d",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2737070679ead88eab5da79ee9d",
+            "https://i.scdn.co/image/ab67616d00001e027070679ead88eab5da79ee9d",
+            "https://i.scdn.co/image/ab67616d000048517070679ead88eab5da79ee9d"
+          ],
+          "durationMs": 249547
+        },
+        {
+          "title": "자랑",
+          "artist": "곽진언",
+          "spotifyTrackId": "199onUPWOhg4hkqGLAZ3z3",
+          "spotifyUri": "spotify:track:199onUPWOhg4hkqGLAZ3z3",
+          "spotifyUrl": "https://open.spotify.com/track/199onUPWOhg4hkqGLAZ3z3",
+          "album": "나랑 갈래",
+          "albumId": "1Y8PhcCe5y1t8bYlekoyGS",
+          "albumUrl": "https://open.spotify.com/album/1Y8PhcCe5y1t8bYlekoyGS",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2730b6aea81d16c1332b0db05d6",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2730b6aea81d16c1332b0db05d6",
+            "https://i.scdn.co/image/ab67616d00001e020b6aea81d16c1332b0db05d6",
+            "https://i.scdn.co/image/ab67616d000048510b6aea81d16c1332b0db05d6"
+          ],
+          "durationMs": 254236
         }
       ]
     },
