@@ -522,7 +522,7 @@ class GenreIdentityTests(unittest.TestCase):
         self.assertEqual(len(genre_ids), len(genres))
 
         for genre in genres:
-            self.assertGreater(len(genre["tracks"]), server.TRACKS_PER_GENRE)
+            self.assertGreaterEqual(len(genre["tracks"]), 20)
             self.assertTrue(
                 all(
                     track.get("title", "").strip()

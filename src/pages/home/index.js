@@ -22,7 +22,8 @@ import {
 import { collectRepresentativeArtists } from './artists.js?v=20261221-6';
 
 function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActiveNav, showView }) {
-  const GENRE_CATALOG_VERSION = '20261221-7';
+  const GENRE_CATALOG_VERSION = '20261221-8';
+  const RECOMMENDATION_LIMIT = 20;
   const GENRE_DETAIL_RETRY_MS = 60_000;
   const COVER_IMAGE_RETRY_DELAY_MS = 750;
   const genreDetailRequests = new Map();
@@ -592,22 +593,21 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
 
   function applyGenreToUI(genre) {
     const tracks = genre.tracks ?? [];
+    const visibleTracks = tracks.slice(0, RECOMMENDATION_LIMIT);
 
     elements.genreTitle.textContent = getBrowseGenreName(genre);
     elements.genreDesc.textContent = genre.description ?? '';
     elements.currentGenreChip.textContent = getBrowseGenreName(genre);
-    elements.trackCount.textContent = String(tracks.length);
-    elements.homeTracksLink.hidden = !tracks.length && !genre.detailsLoading;
-    if (genre.detailsLoading && !tracks.length) {
+    elements.trackCount.textContent = String(visibleTracks.length);
+    elements.homeTracksLink.hidden = !visibleTracks.length && !genre.detailsLoading;
+    if (genre.detailsLoading && !visibleTracks.length) {
       renderTrackLoading();
     } else {
-      renderTracks(tracks);
+      renderTracks(visibleTracks);
     }
     if (!elements.artistsPanel.hidden) {
       renderArtists(tracks, genre.detailsLoading);
     }
-    syncRecommendationScroll();
-
     renderGenreConnections(genre);
     renderMapSelection(genre);
     renderGenreMap();
@@ -657,7 +657,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     elements.tracksPanel.hidden = showArtists;
     elements.trackCountLabel.hidden = showArtists;
     elements.artistsPanel.hidden = !showArtists;
-    syncRecommendationScroll();
     if (!showArtists) {
       return;
     }
@@ -686,22 +685,13 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     }
   }
 
-  function syncRecommendationScroll() {
-    const panel = elements.artistsPanel.hidden ? elements.tracksPanel : elements.artistsPanel;
-    const genreId = state.currentGenreId ?? '';
-    if (panel.dataset.scrollGenre !== genreId) {
-      panel.scrollTop = 0;
-      panel.dataset.scrollGenre = genreId;
-    }
-  }
-
   function renderCurrentGenreArtists() {
     const genre = state.genres.find(item => item.id === state.currentGenreId);
     renderArtists(genre?.tracks ?? [], genre?.detailsLoading);
   }
 
   function renderArtists(tracks, loading = false) {
-    const artists = collectRepresentativeArtists(tracks, artistCatalogue);
+    const artists = collectRepresentativeArtists(tracks, artistCatalogue).slice(0, RECOMMENDATION_LIMIT);
     const signature = JSON.stringify([loading, artists]);
     if (elements.artistList.dataset.renderSignature === signature) {
       return;
@@ -1092,7 +1082,6 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     if (!elements.artistsPanel.hidden) {
       renderArtists([]);
     }
-    syncRecommendationScroll();
     renderGenreConnections(null);
     renderMapSelection(null);
     renderGenreMap();

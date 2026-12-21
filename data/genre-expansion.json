@@ -807,6 +807,114 @@
           ],
           "durationMs": 220880,
           "artistId": "01QTIT5P1pFP3QnnFSdsJf"
+        },
+        {
+          "title": "Where I'm From",
+          "artist": "Digable Planets",
+          "spotifyTrackId": "1962ZwEY7WNQLcmYFn3eR9",
+          "spotifyUri": "spotify:track:1962ZwEY7WNQLcmYFn3eR9",
+          "spotifyUrl": "https://open.spotify.com/track/1962ZwEY7WNQLcmYFn3eR9",
+          "album": "Reachin' (A New Refutation Of Time And Space)",
+          "albumId": "5snUbps5KleLIP0cVI72lP",
+          "albumUrl": "https://open.spotify.com/album/5snUbps5KleLIP0cVI72lP",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c9f6a742f2337f938e89f599",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c9f6a742f2337f938e89f599",
+            "https://i.scdn.co/image/ab67616d00001e02c9f6a742f2337f938e89f599",
+            "https://i.scdn.co/image/ab67616d00004851c9f6a742f2337f938e89f599"
+          ],
+          "durationMs": 275342,
+          "artistId": "0gqIrDRL7CEPBWMmkuZPdQ"
+        },
+        {
+          "title": "What's Golden",
+          "artist": "Jurassic 5",
+          "spotifyTrackId": "3ptikEjKbpbXvJtOosLMuH",
+          "spotifyUri": "spotify:track:3ptikEjKbpbXvJtOosLMuH",
+          "spotifyUrl": "https://open.spotify.com/track/3ptikEjKbpbXvJtOosLMuH",
+          "album": "Power In Numbers",
+          "albumId": "2GvunWK2mtlTwVrxfC3ZWa",
+          "albumUrl": "https://open.spotify.com/album/2GvunWK2mtlTwVrxfC3ZWa",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273a99e0e8509401d186b6a56f1",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273a99e0e8509401d186b6a56f1",
+            "https://i.scdn.co/image/ab67616d00001e02a99e0e8509401d186b6a56f1",
+            "https://i.scdn.co/image/ab67616d00004851a99e0e8509401d186b6a56f1"
+          ],
+          "durationMs": 188560,
+          "artistId": "6wFId9Jhuf9AKVzWboOj2B"
+        },
+        {
+          "title": "Workinonit",
+          "artist": "J Dilla",
+          "spotifyTrackId": "33T6ABvdB3P2iYOWJnBjsQ",
+          "spotifyUri": "spotify:track:33T6ABvdB3P2iYOWJnBjsQ",
+          "spotifyUrl": "https://open.spotify.com/track/33T6ABvdB3P2iYOWJnBjsQ",
+          "album": "Donuts",
+          "albumId": "5fMlysqhFE0itGn4KezMBW",
+          "albumUrl": "https://open.spotify.com/album/5fMlysqhFE0itGn4KezMBW",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27383bb78285449998bb974da45",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27383bb78285449998bb974da45",
+            "https://i.scdn.co/image/ab67616d00001e0283bb78285449998bb974da45",
+            "https://i.scdn.co/image/ab67616d0000485183bb78285449998bb974da45"
+          ],
+          "durationMs": 177120,
+          "artistId": "0IVcLMMbm05VIjnzPkGCyp"
+        },
+        {
+          "title": "Afeni",
+          "artist": "Rapsody, PJ Morton",
+          "spotifyTrackId": "3MX8T5GmV2LmC35MLQp8gj",
+          "spotifyUri": "spotify:track:3MX8T5GmV2LmC35MLQp8gj",
+          "spotifyUrl": "https://open.spotify.com/track/3MX8T5GmV2LmC35MLQp8gj",
+          "album": "Eve",
+          "albumId": "0wb1msWeFJSepZZ23FmGT5",
+          "albumUrl": "https://open.spotify.com/album/0wb1msWeFJSepZZ23FmGT5",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273ebca7e16eb66c969706b32bc",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273ebca7e16eb66c969706b32bc",
+            "https://i.scdn.co/image/ab67616d00001e02ebca7e16eb66c969706b32bc",
+            "https://i.scdn.co/image/ab67616d00004851ebca7e16eb66c969706b32bc"
+          ],
+          "durationMs": 353466,
+          "artistId": "6NL31G53xThQXkFs7lDpL5"
+        },
+        {
+          "title": "Ottolenghi",
+          "artist": "Loyle Carner, Jordan Rakei",
+          "spotifyTrackId": "64I9byMYBlS1ARsC3vtpgW",
+          "spotifyUri": "spotify:track:64I9byMYBlS1ARsC3vtpgW",
+          "spotifyUrl": "https://open.spotify.com/track/64I9byMYBlS1ARsC3vtpgW",
+          "album": "Not Waving, But Drowning",
+          "albumId": "1kokRXXxrJzhxdMo0vsVDV",
+          "albumUrl": "https://open.spotify.com/album/1kokRXXxrJzhxdMo0vsVDV",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273b8fc4ee31953f1133106d64a",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273b8fc4ee31953f1133106d64a",
+            "https://i.scdn.co/image/ab67616d00001e02b8fc4ee31953f1133106d64a",
+            "https://i.scdn.co/image/ab67616d00004851b8fc4ee31953f1133106d64a"
+          ],
+          "durationMs": 197600,
+          "artistId": "4oDjh8wNW5vDHyFRrDYC4k"
+        },
+        {
+          "title": "Straight Out The Jungle",
+          "artist": "Jungle Brothers",
+          "spotifyTrackId": "6bVUwujYeG4u9IBm4Vugfs",
+          "spotifyUri": "spotify:track:6bVUwujYeG4u9IBm4Vugfs",
+          "spotifyUrl": "https://open.spotify.com/track/6bVUwujYeG4u9IBm4Vugfs",
+          "album": "Straight Out The Jungle",
+          "albumId": "4h2veBvPhM1RazJi8J1Siy",
+          "albumUrl": "https://open.spotify.com/album/4h2veBvPhM1RazJi8J1Siy",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273af7d50dbfd861e5359d8bb68",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273af7d50dbfd861e5359d8bb68",
+            "https://i.scdn.co/image/ab67616d00001e02af7d50dbfd861e5359d8bb68",
+            "https://i.scdn.co/image/ab67616d00004851af7d50dbfd861e5359d8bb68"
+          ],
+          "durationMs": 238796,
+          "artistId": "2iclO3rlyF0YVNE46ctYRj"
         }
       ]
     },
@@ -1110,6 +1218,114 @@
           ],
           "durationMs": 287200,
           "artistId": "3Mcii5XWf6E0lrY3Uky4cA"
+        },
+        {
+          "title": "We Can Freak it",
+          "artist": "Kurupt",
+          "spotifyTrackId": "1LIFefcmqnc99L31ky7sEi",
+          "spotifyUri": "spotify:track:1LIFefcmqnc99L31ky7sEi",
+          "spotifyUrl": "https://open.spotify.com/track/1LIFefcmqnc99L31ky7sEi",
+          "album": "Urban Music",
+          "albumId": "5UZWkOw8Jlp0CpdfHJx43t",
+          "albumUrl": "https://open.spotify.com/album/5UZWkOw8Jlp0CpdfHJx43t",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273f5303f4cb1ec4c452e93db20",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273f5303f4cb1ec4c452e93db20",
+            "https://i.scdn.co/image/ab67616d00001e02f5303f4cb1ec4c452e93db20",
+            "https://i.scdn.co/image/ab67616d00004851f5303f4cb1ec4c452e93db20"
+          ],
+          "durationMs": 195000,
+          "artistId": "6NyJIFHAePjHR1pFxwisqz"
+        },
+        {
+          "title": "Paparazzi - Radio Version",
+          "artist": "Xzibit",
+          "spotifyTrackId": "08jQ8KSyztbOXN3BsX5Z3p",
+          "spotifyUri": "spotify:track:08jQ8KSyztbOXN3BsX5Z3p",
+          "spotifyUrl": "https://open.spotify.com/track/08jQ8KSyztbOXN3BsX5Z3p",
+          "album": "FM4 Soundselection Vol. 1",
+          "albumId": "4z9eFDVfNCUkpvif2pe0IF",
+          "albumUrl": "https://open.spotify.com/album/4z9eFDVfNCUkpvif2pe0IF",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273650ff27f997f112dc7077185",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273650ff27f997f112dc7077185",
+            "https://i.scdn.co/image/ab67616d00001e02650ff27f997f112dc7077185",
+            "https://i.scdn.co/image/ab67616d00004851650ff27f997f112dc7077185"
+          ],
+          "durationMs": 236200,
+          "artistId": "4tujQJicOnuZRLiBFdp3Ou"
+        },
+        {
+          "title": "Gangsta Nation",
+          "artist": "Westside Connection, Nate Dogg",
+          "spotifyTrackId": "5riuy3KfL7XIRHKCZYRL7F",
+          "spotifyUri": "spotify:track:5riuy3KfL7XIRHKCZYRL7F",
+          "spotifyUrl": "https://open.spotify.com/track/5riuy3KfL7XIRHKCZYRL7F",
+          "album": "The Best Of Westside Connection",
+          "albumId": "1B6N53cn8FxHdmhqyGlDjq",
+          "albumUrl": "https://open.spotify.com/album/1B6N53cn8FxHdmhqyGlDjq",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273eab3efd9c25f60fb8e223855",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273eab3efd9c25f60fb8e223855",
+            "https://i.scdn.co/image/ab67616d00001e02eab3efd9c25f60fb8e223855",
+            "https://i.scdn.co/image/ab67616d00004851eab3efd9c25f60fb8e223855"
+          ],
+          "durationMs": 269133,
+          "artistId": "3zNM2tRfTX6LI1lN2PlrTt"
+        },
+        {
+          "title": "It's Funky Enough - Remastered Single",
+          "artist": "The D.O.C.",
+          "spotifyTrackId": "63LiOsvf1w1DSbmjbxjh4b",
+          "spotifyUri": "spotify:track:63LiOsvf1w1DSbmjbxjh4b",
+          "spotifyUrl": "https://open.spotify.com/track/63LiOsvf1w1DSbmjbxjh4b",
+          "album": "No One Can Do It Better",
+          "albumId": "3wAMdnbT6F7EM1c4mVe6zD",
+          "albumUrl": "https://open.spotify.com/album/3wAMdnbT6F7EM1c4mVe6zD",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273dab52e69d447177045fb917a",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273dab52e69d447177045fb917a",
+            "https://i.scdn.co/image/ab67616d00001e02dab52e69d447177045fb917a",
+            "https://i.scdn.co/image/ab67616d00004851dab52e69d447177045fb917a"
+          ],
+          "durationMs": 269973,
+          "artistId": "2htToCUWzqrvOX6ISJY1nd"
+        },
+        {
+          "title": "King Kunta",
+          "artist": "Kendrick Lamar",
+          "spotifyTrackId": "043Rs5H7XAV2soPAy88x02",
+          "spotifyUri": "spotify:track:043Rs5H7XAV2soPAy88x02",
+          "spotifyUrl": "https://open.spotify.com/track/043Rs5H7XAV2soPAy88x02",
+          "album": "To Pimp A Butterfly",
+          "albumId": "6w7lqIsvDPgTChMrPw5oIL",
+          "albumUrl": "https://open.spotify.com/album/6w7lqIsvDPgTChMrPw5oIL",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c54f244336fd6e0e1518fe77",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c54f244336fd6e0e1518fe77",
+            "https://i.scdn.co/image/ab67616d00001e02c54f244336fd6e0e1518fe77",
+            "https://i.scdn.co/image/ab67616d00004851c54f244336fd6e0e1518fe77"
+          ],
+          "durationMs": 234693,
+          "artistId": "2YZyLoL8N0Wb9xBt1NhZWg"
+        },
+        {
+          "title": "I Got 5 On It",
+          "artist": "Luniz, Michael Marshall",
+          "spotifyTrackId": "4IYKjN1DrYzxKXt0umJqsG",
+          "spotifyUri": "spotify:track:4IYKjN1DrYzxKXt0umJqsG",
+          "spotifyUrl": "https://open.spotify.com/track/4IYKjN1DrYzxKXt0umJqsG",
+          "album": "Operation Stackola",
+          "albumId": "5pMShIZc6oWiEtcQvXsKfb",
+          "albumUrl": "https://open.spotify.com/album/5pMShIZc6oWiEtcQvXsKfb",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c1ea4aac1ad07a38c59dd30c",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c1ea4aac1ad07a38c59dd30c",
+            "https://i.scdn.co/image/ab67616d00001e02c1ea4aac1ad07a38c59dd30c",
+            "https://i.scdn.co/image/ab67616d00004851c1ea4aac1ad07a38c59dd30c"
+          ],
+          "durationMs": 253533,
+          "artistId": "3z3g65U7mmyyBmmDfsQK9x"
         }
       ]
     },
@@ -2027,6 +2243,42 @@
           ],
           "durationMs": 140571,
           "artistId": "2B4ZHz4QDWJTXPFPgO5peE"
+        },
+        {
+          "title": "Make Room",
+          "artist": "Tha Alkaholiks",
+          "spotifyTrackId": "15nE4YgxzeyW8bAIfYC1g2",
+          "spotifyUri": "spotify:track:15nE4YgxzeyW8bAIfYC1g2",
+          "spotifyUrl": "https://open.spotify.com/track/15nE4YgxzeyW8bAIfYC1g2",
+          "album": "Hip-Hop Classics 1993, vol. 2",
+          "albumId": "0pNzasi7DgHP3fAaN53QXf",
+          "albumUrl": "https://open.spotify.com/album/0pNzasi7DgHP3fAaN53QXf",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273460938c8c015512575a2223b",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273460938c8c015512575a2223b",
+            "https://i.scdn.co/image/ab67616d00001e02460938c8c015512575a2223b",
+            "https://i.scdn.co/image/ab67616d00004851460938c8c015512575a2223b"
+          ],
+          "durationMs": 110000,
+          "artistId": "2FiRV4AeJUGaW98BhDIAKI"
+        },
+        {
+          "title": "Paparazzi - Radio Version",
+          "artist": "Xzibit",
+          "spotifyTrackId": "08jQ8KSyztbOXN3BsX5Z3p",
+          "spotifyUri": "spotify:track:08jQ8KSyztbOXN3BsX5Z3p",
+          "spotifyUrl": "https://open.spotify.com/track/08jQ8KSyztbOXN3BsX5Z3p",
+          "album": "FM4 Soundselection Vol. 1",
+          "albumId": "4z9eFDVfNCUkpvif2pe0IF",
+          "albumUrl": "https://open.spotify.com/album/4z9eFDVfNCUkpvif2pe0IF",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273650ff27f997f112dc7077185",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273650ff27f997f112dc7077185",
+            "https://i.scdn.co/image/ab67616d00001e02650ff27f997f112dc7077185",
+            "https://i.scdn.co/image/ab67616d00004851650ff27f997f112dc7077185"
+          ],
+          "durationMs": 236200,
+          "artistId": "4tujQJicOnuZRLiBFdp3Ou"
         }
       ]
     },
@@ -2368,6 +2620,78 @@
           ],
           "durationMs": 233960,
           "artistId": "1G9G7WwrXka3Z1r7aIDjI7"
+        },
+        {
+          "title": "Still Fly",
+          "artist": "Big Tymers",
+          "spotifyTrackId": "5H3c7nLyycQOkvZjtojFr3",
+          "spotifyUri": "spotify:track:5H3c7nLyycQOkvZjtojFr3",
+          "spotifyUrl": "https://open.spotify.com/track/5H3c7nLyycQOkvZjtojFr3",
+          "album": "Hood Rich",
+          "albumId": "5kRASjHmGQCcfBijbeQLxG",
+          "albumUrl": "https://open.spotify.com/album/5kRASjHmGQCcfBijbeQLxG",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273de6320a723ad14350cb26d76",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273de6320a723ad14350cb26d76",
+            "https://i.scdn.co/image/ab67616d00001e02de6320a723ad14350cb26d76",
+            "https://i.scdn.co/image/ab67616d00004851de6320a723ad14350cb26d76"
+          ],
+          "durationMs": 335586,
+          "artistId": "4jWGfUCFeTu5e0wprRhHXR"
+        },
+        {
+          "title": "Get Throwed",
+          "artist": "Bun B",
+          "spotifyTrackId": "1GvHHGznsAf6ivxkswBKlq",
+          "spotifyUri": "spotify:track:1GvHHGznsAf6ivxkswBKlq",
+          "spotifyUrl": "https://open.spotify.com/track/1GvHHGznsAf6ivxkswBKlq",
+          "album": "Trill (Edited)",
+          "albumId": "1Im1exmkkc2NQLPdfR3QkU",
+          "albumUrl": "https://open.spotify.com/album/1Im1exmkkc2NQLPdfR3QkU",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273143b7484c6e473aa96b9dc3d",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273143b7484c6e473aa96b9dc3d",
+            "https://i.scdn.co/image/ab67616d00001e02143b7484c6e473aa96b9dc3d",
+            "https://i.scdn.co/image/ab67616d00004851143b7484c6e473aa96b9dc3d"
+          ],
+          "durationMs": 233853,
+          "artistId": "45a6gCQWq61lIUDmr1tKuO"
+        },
+        {
+          "title": "Salt Shaker",
+          "artist": "Ying Yang Twins, Lil Jon & The East Side Boyz",
+          "spotifyTrackId": "4K6lBxk6UCvJpqRbnknUXw",
+          "spotifyUri": "spotify:track:4K6lBxk6UCvJpqRbnknUXw",
+          "spotifyUrl": "https://open.spotify.com/track/4K6lBxk6UCvJpqRbnknUXw",
+          "album": "Me & My Brother - Clean",
+          "albumId": "0ilklhTVEfyWqTPGqXEpeR",
+          "albumUrl": "https://open.spotify.com/album/0ilklhTVEfyWqTPGqXEpeR",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273e43bde85946e0edd036cde1b",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273e43bde85946e0edd036cde1b",
+            "https://i.scdn.co/image/ab67616d00001e02e43bde85946e0edd036cde1b",
+            "https://i.scdn.co/image/ab67616d00004851e43bde85946e0edd036cde1b"
+          ],
+          "durationMs": 251693,
+          "artistId": "44PA0rCQXikgOWbfY7Fq7m"
+        },
+        {
+          "title": "Ride Wit Me",
+          "artist": "Nelly, City Spud",
+          "spotifyTrackId": "1D70EbZoedMGzZWYZvfQIY",
+          "spotifyUri": "spotify:track:1D70EbZoedMGzZWYZvfQIY",
+          "spotifyUrl": "https://open.spotify.com/track/1D70EbZoedMGzZWYZvfQIY",
+          "album": "Country Grammar",
+          "albumId": "3Ej2Ae8nxp06thEoPhyaLJ",
+          "albumUrl": "https://open.spotify.com/album/3Ej2Ae8nxp06thEoPhyaLJ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2732b12e3efd30ad0b1dbced647",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2732b12e3efd30ad0b1dbced647",
+            "https://i.scdn.co/image/ab67616d00001e022b12e3efd30ad0b1dbced647",
+            "https://i.scdn.co/image/ab67616d000048512b12e3efd30ad0b1dbced647"
+          ],
+          "durationMs": 290133,
+          "artistId": "2gBjLmx6zQnFGQJCAQpRgw"
         }
       ]
     },
@@ -3250,6 +3574,78 @@
           ],
           "durationMs": 224417,
           "artistId": "5vSQUyT33qxr1xAX2Tkf3A"
+        },
+        {
+          "title": "ICE BOY",
+          "artist": "Corbin",
+          "spotifyTrackId": "6gPYtGm8rj1BmBd2x7EYIK",
+          "spotifyUri": "spotify:track:6gPYtGm8rj1BmBd2x7EYIK",
+          "spotifyUrl": "https://open.spotify.com/track/6gPYtGm8rj1BmBd2x7EYIK",
+          "album": "Mourn",
+          "albumId": "6BNknFrJ19Ts39RPKV1PT4",
+          "albumUrl": "https://open.spotify.com/album/6BNknFrJ19Ts39RPKV1PT4",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273f66c08419feea260f88d8b9c",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273f66c08419feea260f88d8b9c",
+            "https://i.scdn.co/image/ab67616d00001e02f66c08419feea260f88d8b9c",
+            "https://i.scdn.co/image/ab67616d00004851f66c08419feea260f88d8b9c"
+          ],
+          "durationMs": 265632,
+          "artistId": "3K40SMapVhc8PxyYFofHff"
+        },
+        {
+          "title": "Places",
+          "artist": "Shlohmo",
+          "spotifyTrackId": "3RN6IMCkcJr44Xm7tdWWaK",
+          "spotifyUri": "spotify:track:3RN6IMCkcJr44Xm7tdWWaK",
+          "spotifyUrl": "https://open.spotify.com/track/3RN6IMCkcJr44Xm7tdWWaK",
+          "album": "Bad Vibes",
+          "albumId": "5KRR8tyAUT6bcMOsCfM2Lh",
+          "albumUrl": "https://open.spotify.com/album/5KRR8tyAUT6bcMOsCfM2Lh",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736d6169daf495b06ef29a69bd",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736d6169daf495b06ef29a69bd",
+            "https://i.scdn.co/image/ab67616d00001e026d6169daf495b06ef29a69bd",
+            "https://i.scdn.co/image/ab67616d000048516d6169daf495b06ef29a69bd"
+          ],
+          "durationMs": 302210,
+          "artistId": "6y80I9YZi4DOpbaSUlL725"
+        },
+        {
+          "title": "Scary All Over",
+          "artist": "Fifty Grand",
+          "spotifyTrackId": "3tJ3AeNbMxY4uVc4V2ht52",
+          "spotifyUri": "spotify:track:3tJ3AeNbMxY4uVc4V2ht52",
+          "spotifyUrl": "https://open.spotify.com/track/3tJ3AeNbMxY4uVc4V2ht52",
+          "album": "Scary All Over",
+          "albumId": "022tOn5Lj8Jnuma9rXMTTm",
+          "albumUrl": "https://open.spotify.com/album/022tOn5Lj8Jnuma9rXMTTm",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273fb935a8e8bb791ba7486e6cc",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273fb935a8e8bb791ba7486e6cc",
+            "https://i.scdn.co/image/ab67616d00001e02fb935a8e8bb791ba7486e6cc",
+            "https://i.scdn.co/image/ab67616d00004851fb935a8e8bb791ba7486e6cc"
+          ],
+          "durationMs": 164597,
+          "artistId": "6XVOloBtqazlT9fufDyyZV"
+        },
+        {
+          "title": "Comfort Chain",
+          "artist": "Instupendo",
+          "spotifyTrackId": "0Db8f7uikjXxH3qHe0UKoW",
+          "spotifyUri": "spotify:track:0Db8f7uikjXxH3qHe0UKoW",
+          "spotifyUrl": "https://open.spotify.com/track/0Db8f7uikjXxH3qHe0UKoW",
+          "album": "Comfort Chain",
+          "albumId": "01qVg4PWWaeremZOHDVRS1",
+          "albumUrl": "https://open.spotify.com/album/01qVg4PWWaeremZOHDVRS1",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2734a41ed550aa0d6566e43b3f2",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2734a41ed550aa0d6566e43b3f2",
+            "https://i.scdn.co/image/ab67616d00001e024a41ed550aa0d6566e43b3f2",
+            "https://i.scdn.co/image/ab67616d000048514a41ed550aa0d6566e43b3f2"
+          ],
+          "durationMs": 184363,
+          "artistId": "3ctnkEZGtVBTxS7IMin8nC"
         }
       ]
     },
@@ -3647,6 +4043,114 @@
           ],
           "durationMs": 178626,
           "artistId": "2tIP7SsRs7vjIcLrU85W8J"
+        },
+        {
+          "title": "hold somebody (feat. powfu & sarcastic sounds)",
+          "artist": "guccihighwaters, Powfu, Sarcastic Sounds",
+          "spotifyTrackId": "3zj1UqWV5XFBMLGBmvokQ5",
+          "spotifyUri": "spotify:track:3zj1UqWV5XFBMLGBmvokQ5",
+          "spotifyUrl": "https://open.spotify.com/track/3zj1UqWV5XFBMLGBmvokQ5",
+          "album": "joke's on you",
+          "albumId": "7m81PtaaFgg72fNkVvU5gF",
+          "albumUrl": "https://open.spotify.com/album/7m81PtaaFgg72fNkVvU5gF",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2737126d2a489b41e56cd6d22e0",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2737126d2a489b41e56cd6d22e0",
+            "https://i.scdn.co/image/ab67616d00001e027126d2a489b41e56cd6d22e0",
+            "https://i.scdn.co/image/ab67616d000048517126d2a489b41e56cd6d22e0"
+          ],
+          "durationMs": 163726,
+          "artistId": "7EIOmfcBRSR63ZaUptkD09"
+        },
+        {
+          "title": "Everything",
+          "artist": "Smrtdeath",
+          "spotifyTrackId": "4Qzn54Dprpka1wDTKbjUDl",
+          "spotifyUri": "spotify:track:4Qzn54Dprpka1wDTKbjUDl",
+          "spotifyUrl": "https://open.spotify.com/track/4Qzn54Dprpka1wDTKbjUDl",
+          "album": "Everything",
+          "albumId": "7C5kG4g9hrGlFhmKn1Tsua",
+          "albumUrl": "https://open.spotify.com/album/7C5kG4g9hrGlFhmKn1Tsua",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273bf0cd1ae7b79c748afafb0ba",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273bf0cd1ae7b79c748afafb0ba",
+            "https://i.scdn.co/image/ab67616d00001e02bf0cd1ae7b79c748afafb0ba",
+            "https://i.scdn.co/image/ab67616d00004851bf0cd1ae7b79c748afafb0ba"
+          ],
+          "durationMs": 159033,
+          "artistId": "4NYeChhB65zL0ywl4rHmSk"
+        },
+        {
+          "title": "room to breathe",
+          "artist": "fats'e",
+          "spotifyTrackId": "3Mr7KgAZdL7XRHWrgt40hA",
+          "spotifyUri": "spotify:track:3Mr7KgAZdL7XRHWrgt40hA",
+          "spotifyUrl": "https://open.spotify.com/track/3Mr7KgAZdL7XRHWrgt40hA",
+          "album": "room to breathe",
+          "albumId": "59rI6RXnXBg1KEodwztPtS",
+          "albumUrl": "https://open.spotify.com/album/59rI6RXnXBg1KEodwztPtS",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27386a9560ed3e17246d756f885",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27386a9560ed3e17246d756f885",
+            "https://i.scdn.co/image/ab67616d00001e0286a9560ed3e17246d756f885",
+            "https://i.scdn.co/image/ab67616d0000485186a9560ed3e17246d756f885"
+          ],
+          "durationMs": 174242,
+          "artistId": "6XFt0iOyYmGY19gn8upF5t"
+        },
+        {
+          "title": "let you",
+          "artist": "iann dior",
+          "spotifyTrackId": "4f5CLAqFxYUFvLdtiZDwel",
+          "spotifyUri": "spotify:track:4f5CLAqFxYUFvLdtiZDwel",
+          "spotifyUrl": "https://open.spotify.com/track/4f5CLAqFxYUFvLdtiZDwel",
+          "album": "let you",
+          "albumId": "0KmJXH2iWEnHhGhtdWNbZY",
+          "albumUrl": "https://open.spotify.com/album/0KmJXH2iWEnHhGhtdWNbZY",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273014a55fb6537dc55ab15bcd5",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273014a55fb6537dc55ab15bcd5",
+            "https://i.scdn.co/image/ab67616d00001e02014a55fb6537dc55ab15bcd5",
+            "https://i.scdn.co/image/ab67616d00004851014a55fb6537dc55ab15bcd5"
+          ],
+          "durationMs": 151724,
+          "artistId": "6ASri4ePR7RlsvIQgWPJpS"
+        },
+        {
+          "title": "i'm a ghost but it hurts",
+          "artist": "Rxseboy, Alek Olsen",
+          "spotifyTrackId": "0J84S7kKSIvtdARzyWPAPj",
+          "spotifyUri": "spotify:track:0J84S7kKSIvtdARzyWPAPj",
+          "spotifyUrl": "https://open.spotify.com/track/0J84S7kKSIvtdARzyWPAPj",
+          "album": "i'm a ghost but it hurts",
+          "albumId": "3kqYu97A7tRrQONoonJXWq",
+          "albumUrl": "https://open.spotify.com/album/3kqYu97A7tRrQONoonJXWq",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27390c066785f2bfb6d50a44471",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27390c066785f2bfb6d50a44471",
+            "https://i.scdn.co/image/ab67616d00001e0290c066785f2bfb6d50a44471",
+            "https://i.scdn.co/image/ab67616d0000485190c066785f2bfb6d50a44471"
+          ],
+          "durationMs": 141437,
+          "artistId": "1ScHz7wPPxVTEKsc9g3Z0c"
+        },
+        {
+          "title": "Sunkissed",
+          "artist": "khai dreams",
+          "spotifyTrackId": "34RmzDXMv0ELSQTK4pNvX3",
+          "spotifyUri": "spotify:track:34RmzDXMv0ELSQTK4pNvX3",
+          "spotifyUrl": "https://open.spotify.com/track/34RmzDXMv0ELSQTK4pNvX3",
+          "album": "Now and Then",
+          "albumId": "4rfUHJjRb1Ywh0Gg8SEUcA",
+          "albumUrl": "https://open.spotify.com/album/4rfUHJjRb1Ywh0Gg8SEUcA",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273f456bd6e1b70bf5c043f7e10",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273f456bd6e1b70bf5c043f7e10",
+            "https://i.scdn.co/image/ab67616d00001e02f456bd6e1b70bf5c043f7e10",
+            "https://i.scdn.co/image/ab67616d00004851f456bd6e1b70bf5c043f7e10"
+          ],
+          "durationMs": 126464,
+          "artistId": "0lawSNBxNgJFQYJnQzLH8c"
         }
       ]
     },
@@ -4546,6 +5050,42 @@
           ],
           "durationMs": 128653,
           "artistId": "3I2KQWCAh5aOh1YJ62LIlQ"
+        },
+        {
+          "title": "Flex Up (feat. Future & Playboi Carti)",
+          "artist": "Lil Yachty, Future, Playboi Carti",
+          "spotifyTrackId": "6OXy0TSe5qZPD2simfXKfE",
+          "spotifyUri": "spotify:track:6OXy0TSe5qZPD2simfXKfE",
+          "spotifyUrl": "https://open.spotify.com/track/6OXy0TSe5qZPD2simfXKfE",
+          "album": "Lil Boat 3.5",
+          "albumId": "32IU7kNT0jFZlI2GSYp9lQ",
+          "albumUrl": "https://open.spotify.com/album/32IU7kNT0jFZlI2GSYp9lQ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2734a0fd9abeb6bb26c7d4371fb",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2734a0fd9abeb6bb26c7d4371fb",
+            "https://i.scdn.co/image/ab67616d00001e024a0fd9abeb6bb26c7d4371fb",
+            "https://i.scdn.co/image/ab67616d000048514a0fd9abeb6bb26c7d4371fb"
+          ],
+          "durationMs": 170858,
+          "artistId": "6icQOAFXDZKsumw3YXyusw"
+        },
+        {
+          "title": "SANJI",
+          "artist": "Cochise",
+          "spotifyTrackId": "3RW5sgSPNkl6G32EOxjsU9",
+          "spotifyUri": "spotify:track:3RW5sgSPNkl6G32EOxjsU9",
+          "spotifyUrl": "https://open.spotify.com/track/3RW5sgSPNkl6G32EOxjsU9",
+          "album": "SANJI",
+          "albumId": "70Quogp8Gj4O88dd4cMgur",
+          "albumUrl": "https://open.spotify.com/album/70Quogp8Gj4O88dd4cMgur",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27304eb7674aaa8175a7ebfa1bf",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27304eb7674aaa8175a7ebfa1bf",
+            "https://i.scdn.co/image/ab67616d00001e0204eb7674aaa8175a7ebfa1bf",
+            "https://i.scdn.co/image/ab67616d0000485104eb7674aaa8175a7ebfa1bf"
+          ],
+          "durationMs": 135256,
+          "artistId": "46HzS7yz0c9udVwtbHk1sx"
         }
       ]
     },
@@ -5378,6 +5918,114 @@
           ],
           "durationMs": 104326,
           "artistId": "7IO7OuaXHHZrg6TaWWKkxC"
+        },
+        {
+          "title": "Tanta Falta",
+          "artist": "Bryant Myers",
+          "spotifyTrackId": "6H8vwKQzKhw0oAgRPZsQge",
+          "spotifyUri": "spotify:track:6H8vwKQzKhw0oAgRPZsQge",
+          "spotifyUrl": "https://open.spotify.com/track/6H8vwKQzKhw0oAgRPZsQge",
+          "album": "Tanta Falta",
+          "albumId": "41rlAaHfREFibaYl9ZfLbN",
+          "albumUrl": "https://open.spotify.com/album/41rlAaHfREFibaYl9ZfLbN",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c437d0c846b3d05e9a2f1068",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c437d0c846b3d05e9a2f1068",
+            "https://i.scdn.co/image/ab67616d00001e02c437d0c846b3d05e9a2f1068",
+            "https://i.scdn.co/image/ab67616d00004851c437d0c846b3d05e9a2f1068"
+          ],
+          "durationMs": 181093,
+          "artistId": "6w9ToX5slZ4uIdmD17hJ3c"
+        },
+        {
+          "title": "Adan y Eva",
+          "artist": "Paulo Londra",
+          "spotifyTrackId": "132ALUzVLmqYB4UsBj5qD6",
+          "spotifyUri": "spotify:track:132ALUzVLmqYB4UsBj5qD6",
+          "spotifyUrl": "https://open.spotify.com/track/132ALUzVLmqYB4UsBj5qD6",
+          "album": "Homerun",
+          "albumId": "0qJkFmVwwNXP6fvSemDZqn",
+          "albumUrl": "https://open.spotify.com/album/0qJkFmVwwNXP6fvSemDZqn",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273cf7e54f668d6a31dd6566f24",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273cf7e54f668d6a31dd6566f24",
+            "https://i.scdn.co/image/ab67616d00001e02cf7e54f668d6a31dd6566f24",
+            "https://i.scdn.co/image/ab67616d00004851cf7e54f668d6a31dd6566f24"
+          ],
+          "durationMs": 256971,
+          "artistId": "3vQ0GE3mI0dAaxIMYe5g7z"
+        },
+        {
+          "title": "Goteo",
+          "artist": "Duki",
+          "spotifyTrackId": "1EoEU4HY57qaITp06TkC6B",
+          "spotifyUri": "spotify:track:1EoEU4HY57qaITp06TkC6B",
+          "spotifyUrl": "https://open.spotify.com/track/1EoEU4HY57qaITp06TkC6B",
+          "album": "Goteo",
+          "albumId": "6lfI4LBcu46SL3TzSw3rWg",
+          "albumUrl": "https://open.spotify.com/album/6lfI4LBcu46SL3TzSw3rWg",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273af4acb77d1a4b71f7f4a67d2",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273af4acb77d1a4b71f7f4a67d2",
+            "https://i.scdn.co/image/ab67616d00001e02af4acb77d1a4b71f7f4a67d2",
+            "https://i.scdn.co/image/ab67616d00004851af4acb77d1a4b71f7f4a67d2"
+          ],
+          "durationMs": 164457,
+          "artistId": "1bAftSH8umNcGZ0uyV7LMg"
+        },
+        {
+          "title": "Wapo Traketero",
+          "artist": "Nicki Nicole",
+          "spotifyTrackId": "5ctNuquTVDsfMb9jKzsYu0",
+          "spotifyUri": "spotify:track:5ctNuquTVDsfMb9jKzsYu0",
+          "spotifyUrl": "https://open.spotify.com/track/5ctNuquTVDsfMb9jKzsYu0",
+          "album": "Wapo Traketero",
+          "albumId": "0HvHR0nVBzvwkzsIMHDRoZ",
+          "albumUrl": "https://open.spotify.com/album/0HvHR0nVBzvwkzsIMHDRoZ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27373c4c5f774c0b078e746d64f",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27373c4c5f774c0b078e746d64f",
+            "https://i.scdn.co/image/ab67616d00001e0273c4c5f774c0b078e746d64f",
+            "https://i.scdn.co/image/ab67616d0000485173c4c5f774c0b078e746d64f"
+          ],
+          "durationMs": 181000,
+          "artistId": "2UZIAOlrnyZmyzt1nuXr9y"
+        },
+        {
+          "title": "Sola",
+          "artist": "Tiago PZK",
+          "spotifyTrackId": "3pzHeGuYcyFJIe0hg7kp2g",
+          "spotifyUri": "spotify:track:3pzHeGuYcyFJIe0hg7kp2g",
+          "spotifyUrl": "https://open.spotify.com/track/3pzHeGuYcyFJIe0hg7kp2g",
+          "album": "Sola",
+          "albumId": "6rftbiiMxYbgC656mokqGl",
+          "albumUrl": "https://open.spotify.com/album/6rftbiiMxYbgC656mokqGl",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27321b45e14c0a05822d13fd908",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27321b45e14c0a05822d13fd908",
+            "https://i.scdn.co/image/ab67616d00001e0221b45e14c0a05822d13fd908",
+            "https://i.scdn.co/image/ab67616d0000485121b45e14c0a05822d13fd908"
+          ],
+          "durationMs": 196144,
+          "artistId": "5Y3MV9DZ0d87NnVm56qSY1"
+        },
+        {
+          "title": "Apaga el Celular",
+          "artist": "LIT killah",
+          "spotifyTrackId": "7BhCvFVZwe04hLpNutqTdg",
+          "spotifyUri": "spotify:track:7BhCvFVZwe04hLpNutqTdg",
+          "spotifyUrl": "https://open.spotify.com/track/7BhCvFVZwe04hLpNutqTdg",
+          "album": "Apaga el celular",
+          "albumId": "4hl6j5ZMGsCxBhw3BuDDbK",
+          "albumUrl": "https://open.spotify.com/album/4hl6j5ZMGsCxBhw3BuDDbK",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27395c628b0cdee1d3326c683c2",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27395c628b0cdee1d3326c683c2",
+            "https://i.scdn.co/image/ab67616d00001e0295c628b0cdee1d3326c683c2",
+            "https://i.scdn.co/image/ab67616d0000485195c628b0cdee1d3326c683c2"
+          ],
+          "durationMs": 225942,
+          "artistId": "1vqR17Iv8VFdzure1TAXEq"
         }
       ]
     },
@@ -6330,6 +6978,42 @@
           ],
           "durationMs": 151000,
           "artistId": "36MQil20hjOpG5f52NQ4du"
+        },
+        {
+          "title": "You",
+          "artist": "G.Soul",
+          "spotifyTrackId": "0DkzOeTA4d5E1CXeY7D0Uj",
+          "spotifyUri": "spotify:track:0DkzOeTA4d5E1CXeY7D0Uj",
+          "spotifyUrl": "https://open.spotify.com/track/0DkzOeTA4d5E1CXeY7D0Uj",
+          "album": "Coming Home",
+          "albumId": "6QOHMxNOVeTTx4R9mpbtB5",
+          "albumUrl": "https://open.spotify.com/album/6QOHMxNOVeTTx4R9mpbtB5",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273a1a9503fefacc8deb28389e5",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273a1a9503fefacc8deb28389e5",
+            "https://i.scdn.co/image/ab67616d00001e02a1a9503fefacc8deb28389e5",
+            "https://i.scdn.co/image/ab67616d00004851a1a9503fefacc8deb28389e5"
+          ],
+          "durationMs": 212079,
+          "artistId": "0fLesFHNsJpalRtqzSYxnd"
+        },
+        {
+          "title": "Bonnie & Clyde",
+          "artist": "DeVita",
+          "spotifyTrackId": "2395WKvJwfuqPBgsyC5k9C",
+          "spotifyUri": "spotify:track:2395WKvJwfuqPBgsyC5k9C",
+          "spotifyUrl": "https://open.spotify.com/track/2395WKvJwfuqPBgsyC5k9C",
+          "album": "American Gothic",
+          "albumId": "6e7McZxhV5in98Ai5gTfnJ",
+          "albumUrl": "https://open.spotify.com/album/6e7McZxhV5in98Ai5gTfnJ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c88530a3191c67e4a79d1bf0",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c88530a3191c67e4a79d1bf0",
+            "https://i.scdn.co/image/ab67616d00001e02c88530a3191c67e4a79d1bf0",
+            "https://i.scdn.co/image/ab67616d00004851c88530a3191c67e4a79d1bf0"
+          ],
+          "durationMs": 192640,
+          "artistId": "5PS3ZZE5bBiZ3Ct9HiRG2B"
         }
       ]
     },
@@ -8769,6 +9453,78 @@
           ],
           "durationMs": 362000,
           "artistId": "570vCzcespB48HIQyTbDO6"
+        },
+        {
+          "title": "52nd Street Theme",
+          "artist": "Kenny Clarke",
+          "spotifyTrackId": "0gBIhcdZk0GaOXTipDqvux",
+          "spotifyUri": "spotify:track:0gBIhcdZk0GaOXTipDqvux",
+          "spotifyUrl": "https://open.spotify.com/track/0gBIhcdZk0GaOXTipDqvux",
+          "album": "100+ Jazz Classics",
+          "albumId": "4PxQAufrku5dCIpagLh30x",
+          "albumUrl": "https://open.spotify.com/album/4PxQAufrku5dCIpagLh30x",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736b3cd9d26430801b63587b01",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736b3cd9d26430801b63587b01",
+            "https://i.scdn.co/image/ab67616d00001e026b3cd9d26430801b63587b01",
+            "https://i.scdn.co/image/ab67616d000048516b3cd9d26430801b63587b01"
+          ],
+          "durationMs": 172746,
+          "artistId": "7xwlN7fhoOwNgDmRTwYZOa"
+        },
+        {
+          "title": "The Third World",
+          "artist": "Herbie Nichols",
+          "spotifyTrackId": "1x5OVSwXWyPd4mgJ163hDO",
+          "spotifyUri": "spotify:track:1x5OVSwXWyPd4mgJ163hDO",
+          "spotifyUrl": "https://open.spotify.com/track/1x5OVSwXWyPd4mgJ163hDO",
+          "album": "The Complete Blue Note Recordings Of Herbie Nichols",
+          "albumId": "0aLoFT88EQEjIaxLrCxphg",
+          "albumUrl": "https://open.spotify.com/album/0aLoFT88EQEjIaxLrCxphg",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273a8031d90cea89f19a2a951fa",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273a8031d90cea89f19a2a951fa",
+            "https://i.scdn.co/image/ab67616d00001e02a8031d90cea89f19a2a951fa",
+            "https://i.scdn.co/image/ab67616d00004851a8031d90cea89f19a2a951fa"
+          ],
+          "durationMs": 252733,
+          "artistId": "65kzYsVfMR2mJPPUmIYehi"
+        },
+        {
+          "title": "Fried Bananas",
+          "artist": "Dexter Gordon",
+          "spotifyTrackId": "5MLqR2FNoNUndyqgHrt8Io",
+          "spotifyUri": "spotify:track:5MLqR2FNoNUndyqgHrt8Io",
+          "spotifyUrl": "https://open.spotify.com/track/5MLqR2FNoNUndyqgHrt8Io",
+          "album": "More Power!",
+          "albumId": "74oqfUcHs1GGlR8zeUTU0D",
+          "albumUrl": "https://open.spotify.com/album/74oqfUcHs1GGlR8zeUTU0D",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273abf9ad8fe45d2719052ec32a",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273abf9ad8fe45d2719052ec32a",
+            "https://i.scdn.co/image/ab67616d00001e02abf9ad8fe45d2719052ec32a",
+            "https://i.scdn.co/image/ab67616d00004851abf9ad8fe45d2719052ec32a"
+          ],
+          "durationMs": 366866,
+          "artistId": "3NUsiT2JSyaWAnWaXxDzhQ"
+        },
+        {
+          "title": "Buzzy",
+          "artist": "Hampton Hawes",
+          "spotifyTrackId": "139Yfg7IhSkhbo6Wle1ZeY",
+          "spotifyUri": "spotify:track:139Yfg7IhSkhbo6Wle1ZeY",
+          "spotifyUrl": "https://open.spotify.com/track/139Yfg7IhSkhbo6Wle1ZeY",
+          "album": "Music At Night",
+          "albumId": "1IwhexYfMCDs3Uol4vSTdb",
+          "albumUrl": "https://open.spotify.com/album/1IwhexYfMCDs3Uol4vSTdb",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2738b05f5147e2d0d061b220881",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2738b05f5147e2d0d061b220881",
+            "https://i.scdn.co/image/ab67616d00001e028b05f5147e2d0d061b220881",
+            "https://i.scdn.co/image/ab67616d000048518b05f5147e2d0d061b220881"
+          ],
+          "durationMs": 158733,
+          "artistId": "6BvSJSt6l7QJO2GHvtwFOK"
         }
       ]
     },
@@ -11742,6 +12498,24 @@
           ],
           "durationMs": 276404,
           "artistId": "5jgrM70KwhWjQ3d8GhooLg"
+        },
+        {
+          "title": "Sweetness and Light",
+          "artist": "Lush",
+          "spotifyTrackId": "1Pr2b8WV0rFkSAjrnzUeDc",
+          "spotifyUri": "spotify:track:1Pr2b8WV0rFkSAjrnzUeDc",
+          "spotifyUrl": "https://open.spotify.com/track/1Pr2b8WV0rFkSAjrnzUeDc",
+          "album": "Gala",
+          "albumId": "1UBjGsLtSkSMHlBkCc2OI4",
+          "albumUrl": "https://open.spotify.com/album/1UBjGsLtSkSMHlBkCc2OI4",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273581bc388b3e8844db22a0612",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273581bc388b3e8844db22a0612",
+            "https://i.scdn.co/image/ab67616d00001e02581bc388b3e8844db22a0612",
+            "https://i.scdn.co/image/ab67616d00004851581bc388b3e8844db22a0612"
+          ],
+          "durationMs": 317093,
+          "artistId": "3ysp8GwsheDcBxP9q65lBg"
         }
       ]
     },
@@ -14693,6 +15467,78 @@
           ],
           "durationMs": 223505,
           "artistId": "6mEQK9m2krja6X1cfsAjfl"
+        },
+        {
+          "title": "逆夢",
+          "artist": "King Gnu",
+          "spotifyTrackId": "6ZiEWet0uFRwWBCEKCQ8rY",
+          "spotifyUri": "spotify:track:6ZiEWet0uFRwWBCEKCQ8rY",
+          "spotifyUrl": "https://open.spotify.com/track/6ZiEWet0uFRwWBCEKCQ8rY",
+          "album": "逆夢",
+          "albumId": "4ViuBpPF350uPP6bVoDmQ2",
+          "albumUrl": "https://open.spotify.com/album/4ViuBpPF350uPP6bVoDmQ2",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27379dd91f5ec6b11f34b450c66",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27379dd91f5ec6b11f34b450c66",
+            "https://i.scdn.co/image/ab67616d00001e0279dd91f5ec6b11f34b450c66",
+            "https://i.scdn.co/image/ab67616d0000485179dd91f5ec6b11f34b450c66"
+          ],
+          "durationMs": 307644,
+          "artistId": "6wxfx1yhyqjCPYwwxJktR2"
+        },
+        {
+          "title": "SAKURA",
+          "artist": "Ikimonogakari",
+          "spotifyTrackId": "1lTfD2M6UpJRWi3YLb8qb5",
+          "spotifyUri": "spotify:track:1lTfD2M6UpJRWi3YLb8qb5",
+          "spotifyUrl": "https://open.spotify.com/track/1lTfD2M6UpJRWi3YLb8qb5",
+          "album": "Chou Ikimonobakari Tennen Kinen Members Best Selection",
+          "albumId": "6CM8A3Uhws8mAcNOxpBRNq",
+          "albumUrl": "https://open.spotify.com/album/6CM8A3Uhws8mAcNOxpBRNq",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2734ff62a8bad528d3b04d0794e",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2734ff62a8bad528d3b04d0794e",
+            "https://i.scdn.co/image/ab67616d00001e024ff62a8bad528d3b04d0794e",
+            "https://i.scdn.co/image/ab67616d000048514ff62a8bad528d3b04d0794e"
+          ],
+          "durationMs": 353800,
+          "artistId": "5YneEA2nLtAhkD5t2769lZ"
+        },
+        {
+          "title": "Dance Hall",
+          "artist": "Mrs. GREEN APPLE",
+          "spotifyTrackId": "0bCFGatzvdO6fRqy5CxBK9",
+          "spotifyUri": "spotify:track:0bCFGatzvdO6fRqy5CxBK9",
+          "spotifyUrl": "https://open.spotify.com/track/0bCFGatzvdO6fRqy5CxBK9",
+          "album": "Halloween Mix for Kids",
+          "albumId": "4Naga98P196xuo43rC7bIE",
+          "albumUrl": "https://open.spotify.com/album/4Naga98P196xuo43rC7bIE",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2733fa539296917ac15b9707bd2",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2733fa539296917ac15b9707bd2",
+            "https://i.scdn.co/image/ab67616d00001e023fa539296917ac15b9707bd2",
+            "https://i.scdn.co/image/ab67616d000048513fa539296917ac15b9707bd2"
+          ],
+          "durationMs": 203149,
+          "artistId": "4QvgGvpgzgyUOo8Yp8LDm9"
+        },
+        {
+          "title": "Overdose",
+          "artist": "natori",
+          "spotifyTrackId": "2Dzzhb1oV5ckgOjWZLraIB",
+          "spotifyUri": "spotify:track:2Dzzhb1oV5ckgOjWZLraIB",
+          "spotifyUrl": "https://open.spotify.com/track/2Dzzhb1oV5ckgOjWZLraIB",
+          "album": "Overdose",
+          "albumId": "1ieXthJ9zXRWqTU8ROAeJa",
+          "albumUrl": "https://open.spotify.com/album/1ieXthJ9zXRWqTU8ROAeJa",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273d29582617459e5bb81bd90a6",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273d29582617459e5bb81bd90a6",
+            "https://i.scdn.co/image/ab67616d00001e02d29582617459e5bb81bd90a6",
+            "https://i.scdn.co/image/ab67616d00004851d29582617459e5bb81bd90a6"
+          ],
+          "durationMs": 197093,
+          "artistId": "6WmXWHmfBMhupyIs8MSqtu"
         }
       ]
     },
@@ -17250,6 +18096,42 @@
           ],
           "durationMs": 216278,
           "artistId": "7owveHzN1hmQuw6Ojg4sI3"
+        },
+        {
+          "title": "아니 벌써",
+          "artist": "산울림",
+          "spotifyTrackId": "6n8ux9GZYSRkqwFL7MYtmw",
+          "spotifyUri": "spotify:track:6n8ux9GZYSRkqwFL7MYtmw",
+          "spotifyUrl": "https://open.spotify.com/track/6n8ux9GZYSRkqwFL7MYtmw",
+          "album": "산울림 새 노래 모음 - 아니 벌써",
+          "albumId": "7uvtO9Z9KwAEYzdQsn0fk7",
+          "albumUrl": "https://open.spotify.com/album/7uvtO9Z9KwAEYzdQsn0fk7",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273010201d5302844eb7f290781",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273010201d5302844eb7f290781",
+            "https://i.scdn.co/image/ab67616d00001e02010201d5302844eb7f290781",
+            "https://i.scdn.co/image/ab67616d00004851010201d5302844eb7f290781"
+          ],
+          "durationMs": 338560,
+          "artistId": "04cr7qH71klBu2x9H7c0Iw"
+        },
+        {
+          "title": "행운을 빌어요",
+          "artist": "페퍼톤스",
+          "spotifyTrackId": "03JARaiVyO6xN2UNDi7NYZ",
+          "spotifyUri": "spotify:track:03JARaiVyO6xN2UNDi7NYZ",
+          "spotifyUrl": "https://open.spotify.com/track/03JARaiVyO6xN2UNDi7NYZ",
+          "album": "Beginner's Luck",
+          "albumId": "0rwMYpbxg4Iaw2RbCG07xv",
+          "albumUrl": "https://open.spotify.com/album/0rwMYpbxg4Iaw2RbCG07xv",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2737e46d330530b121f55cfa4e5",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2737e46d330530b121f55cfa4e5",
+            "https://i.scdn.co/image/ab67616d00001e027e46d330530b121f55cfa4e5",
+            "https://i.scdn.co/image/ab67616d000048517e46d330530b121f55cfa4e5"
+          ],
+          "durationMs": 260626,
+          "artistId": "0gos4GVpI0PzhyrWhsc7nj"
         }
       ]
     },
@@ -22356,6 +23238,114 @@
           ],
           "durationMs": 307240,
           "artistId": "0a5JcWqYvVQFOGWt6SxvL7"
+        },
+        {
+          "title": "The Hero",
+          "artist": "신해철",
+          "spotifyTrackId": "5dzRngKD6QWCWiJvF2uwKE",
+          "spotifyUri": "spotify:track:5dzRngKD6QWCWiJvF2uwKE",
+          "spotifyUrl": "https://open.spotify.com/track/5dzRngKD6QWCWiJvF2uwKE",
+          "album": "N.E.X.T Shin Hae Chul Reboot Yourself",
+          "albumId": "4hMKP6B8GXcY6u47Ir1d3a",
+          "albumUrl": "https://open.spotify.com/album/4hMKP6B8GXcY6u47Ir1d3a",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27337e8c54e45052e78d951a249",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27337e8c54e45052e78d951a249",
+            "https://i.scdn.co/image/ab67616d00001e0237e8c54e45052e78d951a249",
+            "https://i.scdn.co/image/ab67616d0000485137e8c54e45052e78d951a249"
+          ],
+          "durationMs": 391226,
+          "artistId": "0X7uU5t8s4p9vXE4PjPvfn"
+        },
+        {
+          "title": "깊은 밤의 서정곡",
+          "artist": "Black Hole",
+          "spotifyTrackId": "3UDcg2Q0Ud8j9XW5g7hV3S",
+          "spotifyUri": "spotify:track:3UDcg2Q0Ud8j9XW5g7hV3S",
+          "spotifyUrl": "https://open.spotify.com/track/3UDcg2Q0Ud8j9XW5g7hV3S",
+          "album": "miracle",
+          "albumId": "0Q74yZB0djxBXJTnBr5iyf",
+          "albumUrl": "https://open.spotify.com/album/0Q74yZB0djxBXJTnBr5iyf",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2735679cb894c1afbd3ddf0217c",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2735679cb894c1afbd3ddf0217c",
+            "https://i.scdn.co/image/ab67616d00001e025679cb894c1afbd3ddf0217c",
+            "https://i.scdn.co/image/ab67616d000048515679cb894c1afbd3ddf0217c"
+          ],
+          "durationMs": 331826,
+          "artistId": "4TnrCbCXJoVYpnxJ1Vbl3K"
+        },
+        {
+          "title": "Up In The Sky",
+          "artist": "백두산",
+          "spotifyTrackId": "1eFwdTjLgQlY4Kz0wE3rHB",
+          "spotifyUri": "spotify:track:1eFwdTjLgQlY4Kz0wE3rHB",
+          "spotifyUrl": "https://open.spotify.com/track/1eFwdTjLgQlY4Kz0wE3rHB",
+          "album": "골든앨범",
+          "albumId": "15Jbt19F8JOOfK8gFGvRje",
+          "albumUrl": "https://open.spotify.com/album/15Jbt19F8JOOfK8gFGvRje",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27311c8732820a0c6ef9f90ba28",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27311c8732820a0c6ef9f90ba28",
+            "https://i.scdn.co/image/ab67616d00001e0211c8732820a0c6ef9f90ba28",
+            "https://i.scdn.co/image/ab67616d0000485111c8732820a0c6ef9f90ba28"
+          ],
+          "durationMs": 274826,
+          "artistId": "6p2wteDS8Yjfpr8z9h7hM5"
+        },
+        {
+          "title": "Lazenca, Save Us",
+          "artist": "넥스트",
+          "spotifyTrackId": "36Hw6nql7JWFewO2pACBxa",
+          "spotifyUri": "spotify:track:36Hw6nql7JWFewO2pACBxa",
+          "spotifyUrl": "https://open.spotify.com/track/36Hw6nql7JWFewO2pACBxa",
+          "album": "Lazenca (A Space Rock Opera)",
+          "albumId": "2mWlCvFuYoal7fqMIMg7Qb",
+          "albumUrl": "https://open.spotify.com/album/2mWlCvFuYoal7fqMIMg7Qb",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2731b45b42ae27decfdb5bbd4f9",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2731b45b42ae27decfdb5bbd4f9",
+            "https://i.scdn.co/image/ab67616d00001e021b45b42ae27decfdb5bbd4f9",
+            "https://i.scdn.co/image/ab67616d000048511b45b42ae27decfdb5bbd4f9"
+          ],
+          "durationMs": 309106,
+          "artistId": "1BvcPcQ3raChuHJcAJrvGy"
+        },
+        {
+          "title": "겨울비",
+          "artist": "시나위",
+          "spotifyTrackId": "1pBnMD1iGx8d15Lyv1uqmy",
+          "spotifyUri": "spotify:track:1pBnMD1iGx8d15Lyv1uqmy",
+          "spotifyUrl": "https://open.spotify.com/track/1pBnMD1iGx8d15Lyv1uqmy",
+          "album": "SINAWE FOUR",
+          "albumId": "21XJCafuNjhoZesCYlx4UJ",
+          "albumUrl": "https://open.spotify.com/album/21XJCafuNjhoZesCYlx4UJ",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273c83fcb02641253ac63c9e539",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273c83fcb02641253ac63c9e539",
+            "https://i.scdn.co/image/ab67616d00001e02c83fcb02641253ac63c9e539",
+            "https://i.scdn.co/image/ab67616d00004851c83fcb02641253ac63c9e539"
+          ],
+          "durationMs": 317400,
+          "artistId": "43ZWoKv0bpQPtLkOlsDwZc"
+        },
+        {
+          "title": "Shout",
+          "artist": "김경호",
+          "spotifyTrackId": "1EiGnrNCYOxBbKyNTHx9yH",
+          "spotifyUri": "spotify:track:1EiGnrNCYOxBbKyNTHx9yH",
+          "spotifyUrl": "https://open.spotify.com/track/1EiGnrNCYOxBbKyNTHx9yH",
+          "album": "The Life",
+          "albumId": "2whTv68Bl5aELGjqok13yu",
+          "albumUrl": "https://open.spotify.com/album/2whTv68Bl5aELGjqok13yu",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273b0cf3aa59a7fe43da34f338a",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273b0cf3aa59a7fe43da34f338a",
+            "https://i.scdn.co/image/ab67616d00001e02b0cf3aa59a7fe43da34f338a",
+            "https://i.scdn.co/image/ab67616d00004851b0cf3aa59a7fe43da34f338a"
+          ],
+          "durationMs": 220693,
+          "artistId": "25Qd17778cR6eX2fnHBfig"
         }
       ]
     },
@@ -25249,6 +26239,114 @@
           ],
           "durationMs": 234815,
           "artistId": "0OmQCkk1rR3DJ0Y2NRxp6Z"
+        },
+        {
+          "title": "Arctica",
+          "artist": "Mogwaa",
+          "spotifyTrackId": "128jeNhUYl3FhO5CJhpw85",
+          "spotifyUri": "spotify:track:128jeNhUYl3FhO5CJhpw85",
+          "spotifyUrl": "https://open.spotify.com/track/128jeNhUYl3FhO5CJhpw85",
+          "album": "Arctica",
+          "albumId": "20oAaUHq4paPQijSKcuPRR",
+          "albumUrl": "https://open.spotify.com/album/20oAaUHq4paPQijSKcuPRR",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273f9651c56ba8ecffd4d02e7f7",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273f9651c56ba8ecffd4d02e7f7",
+            "https://i.scdn.co/image/ab67616d00001e02f9651c56ba8ecffd4d02e7f7",
+            "https://i.scdn.co/image/ab67616d00004851f9651c56ba8ecffd4d02e7f7"
+          ],
+          "durationMs": 400106,
+          "artistId": "0ZMvuGH9qIoI5xBA4g0Tqy"
+        },
+        {
+          "title": "Machine Shred VIP",
+          "artist": "Tameloop",
+          "spotifyTrackId": "0MaK5PkB58hb7VuxMVQq6i",
+          "spotifyUri": "spotify:track:0MaK5PkB58hb7VuxMVQq6i",
+          "spotifyUrl": "https://open.spotify.com/track/0MaK5PkB58hb7VuxMVQq6i",
+          "album": "Machine Shred VIP",
+          "albumId": "6ERfYfyIhJkljgh3PTSIPt",
+          "albumUrl": "https://open.spotify.com/album/6ERfYfyIhJkljgh3PTSIPt",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273da19fb8a4b225aed58b3cdbd",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273da19fb8a4b225aed58b3cdbd",
+            "https://i.scdn.co/image/ab67616d00001e02da19fb8a4b225aed58b3cdbd",
+            "https://i.scdn.co/image/ab67616d00004851da19fb8a4b225aed58b3cdbd"
+          ],
+          "durationMs": 202800,
+          "artistId": "3e0LyV4Cnc2KACsTdB7vso"
+        },
+        {
+          "title": "GACH (Feat. Garzón Robie, DeVita)",
+          "artist": "APRO, Garzón Robie, DeVita",
+          "spotifyTrackId": "01KSSotVb3OLw2iQbit3YV",
+          "spotifyUri": "spotify:track:01KSSotVb3OLw2iQbit3YV",
+          "spotifyUrl": "https://open.spotify.com/track/01KSSotVb3OLw2iQbit3YV",
+          "album": "BEAUTY FROM DIRTY",
+          "albumId": "6kC0JD9Byoxb27dtaPjmVY",
+          "albumUrl": "https://open.spotify.com/album/6kC0JD9Byoxb27dtaPjmVY",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273adf21afa5ef954901c9b497a",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273adf21afa5ef954901c9b497a",
+            "https://i.scdn.co/image/ab67616d00001e02adf21afa5ef954901c9b497a",
+            "https://i.scdn.co/image/ab67616d00004851adf21afa5ef954901c9b497a"
+          ],
+          "durationMs": 183000,
+          "artistId": "779Q9oJXqbVHN4DbtTYa6O"
+        },
+        {
+          "title": "PAC-TIVE",
+          "artist": "Yaeji, DiAN",
+          "spotifyTrackId": "7zJHgKgb9Lk9Qq2KNqSQ4Q",
+          "spotifyUri": "spotify:track:7zJHgKgb9Lk9Qq2KNqSQ4Q",
+          "spotifyUrl": "https://open.spotify.com/track/7zJHgKgb9Lk9Qq2KNqSQ4Q",
+          "album": "PAC-TIVE",
+          "albumId": "5dpJX0GUJSNwLqrp3XIobW",
+          "albumUrl": "https://open.spotify.com/album/5dpJX0GUJSNwLqrp3XIobW",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273a97414ab4c12939f895af623",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273a97414ab4c12939f895af623",
+            "https://i.scdn.co/image/ab67616d00001e02a97414ab4c12939f895af623",
+            "https://i.scdn.co/image/ab67616d00004851a97414ab4c12939f895af623"
+          ],
+          "durationMs": 122108,
+          "artistId": "2RqrWplViWHSGLzlhmDcbt"
+        },
+        {
+          "title": "Eternal Countdown",
+          "artist": "Closet Yi",
+          "spotifyTrackId": "5FNZtzDPBwALwOgTBL3AFK",
+          "spotifyUri": "spotify:track:5FNZtzDPBwALwOgTBL3AFK",
+          "spotifyUrl": "https://open.spotify.com/track/5FNZtzDPBwALwOgTBL3AFK",
+          "album": "Ruminate",
+          "albumId": "0HnPwkgKPYfsvR50wMthVu",
+          "albumUrl": "https://open.spotify.com/album/0HnPwkgKPYfsvR50wMthVu",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2737a2ddb2292d6cec1e086afad",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2737a2ddb2292d6cec1e086afad",
+            "https://i.scdn.co/image/ab67616d00001e027a2ddb2292d6cec1e086afad",
+            "https://i.scdn.co/image/ab67616d000048517a2ddb2292d6cec1e086afad"
+          ],
+          "durationMs": 320709,
+          "artistId": "1iqgi3aRUSccnZK8K0oIGp"
+        },
+        {
+          "title": "ACID RAIN",
+          "artist": "HYPNOSIS THERAPY",
+          "spotifyTrackId": "3nUN84fP2U05oUFK2NkLhp",
+          "spotifyUri": "spotify:track:3nUN84fP2U05oUFK2NkLhp",
+          "spotifyUrl": "https://open.spotify.com/track/3nUN84fP2U05oUFK2NkLhp",
+          "album": "PSILOCYBIN",
+          "albumId": "2oMSJiq1zLTaIGkpte4HwW",
+          "albumUrl": "https://open.spotify.com/album/2oMSJiq1zLTaIGkpte4HwW",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273172c078445aa5a80ff657934",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273172c078445aa5a80ff657934",
+            "https://i.scdn.co/image/ab67616d00001e02172c078445aa5a80ff657934",
+            "https://i.scdn.co/image/ab67616d00004851172c078445aa5a80ff657934"
+          ],
+          "durationMs": 227624,
+          "artistId": "6JwAbXBmKAP4lIett8KUiP"
         }
       ]
     },
@@ -29599,6 +30697,96 @@
           ],
           "durationMs": 151973,
           "artistId": "12CNljuN6DW9e5x61FS03b"
+        },
+        {
+          "title": "Chapter Three",
+          "artist": "Joe Gibbs & The Professionals",
+          "spotifyTrackId": "7HNbI760ncjsufyvRdGvIo",
+          "spotifyUri": "spotify:track:7HNbI760ncjsufyvRdGvIo",
+          "spotifyUrl": "https://open.spotify.com/track/7HNbI760ncjsufyvRdGvIo",
+          "album": "African Dub All-Mighty Chapter 3",
+          "albumId": "2Ev6LKlEV7T5xKmftk3ggk",
+          "albumUrl": "https://open.spotify.com/album/2Ev6LKlEV7T5xKmftk3ggk",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273d9b9b1ac820bddfc81337f2f",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273d9b9b1ac820bddfc81337f2f",
+            "https://i.scdn.co/image/ab67616d00001e02d9b9b1ac820bddfc81337f2f",
+            "https://i.scdn.co/image/ab67616d00004851d9b9b1ac820bddfc81337f2f"
+          ],
+          "durationMs": 216973,
+          "artistId": "3Vu3veu71fkooIRUtCcRwK"
+        },
+        {
+          "title": "Skylarking Dub",
+          "artist": "Horace Andy",
+          "spotifyTrackId": "7H4nNO5jboUqbgJSCLA9vX",
+          "spotifyUri": "spotify:track:7H4nNO5jboUqbgJSCLA9vX",
+          "spotifyUrl": "https://open.spotify.com/track/7H4nNO5jboUqbgJSCLA9vX",
+          "album": "This World",
+          "albumId": "2pTlbsCFSXvnON2DFUXJl2",
+          "albumUrl": "https://open.spotify.com/album/2pTlbsCFSXvnON2DFUXJl2",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273785c01c7f766ab9ce63e6401",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273785c01c7f766ab9ce63e6401",
+            "https://i.scdn.co/image/ab67616d00001e02785c01c7f766ab9ce63e6401",
+            "https://i.scdn.co/image/ab67616d00004851785c01c7f766ab9ce63e6401"
+          ],
+          "durationMs": 167760,
+          "artistId": "2ieAXAuLe6qQ3RJsqCxpoC"
+        },
+        {
+          "title": "Wandering Eye",
+          "artist": "Fat Freddy's Drop",
+          "spotifyTrackId": "7M1WfoimlU6uZ0LhenVUhx",
+          "spotifyUri": "spotify:track:7M1WfoimlU6uZ0LhenVUhx",
+          "spotifyUrl": "https://open.spotify.com/track/7M1WfoimlU6uZ0LhenVUhx",
+          "album": "Based on a True Story",
+          "albumId": "7eX7m3vqI4ovUBMEh3f4GU",
+          "albumUrl": "https://open.spotify.com/album/7eX7m3vqI4ovUBMEh3f4GU",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273d55fb78915595abb697f3582",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273d55fb78915595abb697f3582",
+            "https://i.scdn.co/image/ab67616d00001e02d55fb78915595abb697f3582",
+            "https://i.scdn.co/image/ab67616d00004851d55fb78915595abb697f3582"
+          ],
+          "durationMs": 589640,
+          "artistId": "32lo0J8u6KZJTwBOIBrdYS"
+        },
+        {
+          "title": "Bass Culture",
+          "artist": "Linton Kwesi Johnson",
+          "spotifyTrackId": "6h2SS2OiKB6wYZrd75h9n0",
+          "spotifyUri": "spotify:track:6h2SS2OiKB6wYZrd75h9n0",
+          "spotifyUrl": "https://open.spotify.com/track/6h2SS2OiKB6wYZrd75h9n0",
+          "album": "Bass Culture",
+          "albumId": "7unC5ENeNHJljlKtLQyseE",
+          "albumUrl": "https://open.spotify.com/album/7unC5ENeNHJljlKtLQyseE",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736f9dd97171a383e798190ba1",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736f9dd97171a383e798190ba1",
+            "https://i.scdn.co/image/ab67616d00001e026f9dd97171a383e798190ba1",
+            "https://i.scdn.co/image/ab67616d000048516f9dd97171a383e798190ba1"
+          ],
+          "durationMs": 366173,
+          "artistId": "0bvRYuXRvd14RYEE7c0PRW"
+        },
+        {
+          "title": "Fade Away",
+          "artist": "New Age Steppers",
+          "spotifyTrackId": "6Os3TFm9nlc51Fwp1TXIDT",
+          "spotifyUri": "spotify:track:6Os3TFm9nlc51Fwp1TXIDT",
+          "spotifyUrl": "https://open.spotify.com/track/6Os3TFm9nlc51Fwp1TXIDT",
+          "album": "New Age Steppers",
+          "albumId": "1yROWAC8VfvlOo6yX4n8Eh",
+          "albumUrl": "https://open.spotify.com/album/1yROWAC8VfvlOo6yX4n8Eh",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2733c764d36fe1cf3b16f84066d",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2733c764d36fe1cf3b16f84066d",
+            "https://i.scdn.co/image/ab67616d00001e023c764d36fe1cf3b16f84066d",
+            "https://i.scdn.co/image/ab67616d000048513c764d36fe1cf3b16f84066d"
+          ],
+          "durationMs": 336600,
+          "artistId": "2hvPjigNT7j8RZKG2qHrWA"
         }
       ]
     },
@@ -30081,6 +31269,132 @@
           ],
           "durationMs": 295469,
           "artistId": "1GQur7dDvAWhKT9u9YwBJZ"
+        },
+        {
+          "title": "Grazing In The Grass",
+          "artist": "Hugh Masekela",
+          "spotifyTrackId": "2P6Buc8kWRgShx7aHIadqu",
+          "spotifyUri": "spotify:track:2P6Buc8kWRgShx7aHIadqu",
+          "spotifyUrl": "https://open.spotify.com/track/2P6Buc8kWRgShx7aHIadqu",
+          "album": "The Promise Of A Future",
+          "albumId": "21YlyIf7r7nQGypMvogt2D",
+          "albumUrl": "https://open.spotify.com/album/21YlyIf7r7nQGypMvogt2D",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2733f9e4c21876c27b1f20cef07",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2733f9e4c21876c27b1f20cef07",
+            "https://i.scdn.co/image/ab67616d00001e023f9e4c21876c27b1f20cef07",
+            "https://i.scdn.co/image/ab67616d000048513f9e4c21876c27b1f20cef07"
+          ],
+          "durationMs": 157773,
+          "artistId": "1b3F5FI7TX4IWTNA4P1kWp"
+        },
+        {
+          "title": "Give Me a Reason",
+          "artist": "Ibibio Sound Machine",
+          "spotifyTrackId": "1XVpGy0ZtP30uRLwMYl6fS",
+          "spotifyUri": "spotify:track:1XVpGy0ZtP30uRLwMYl6fS",
+          "spotifyUrl": "https://open.spotify.com/track/1XVpGy0ZtP30uRLwMYl6fS",
+          "album": "Uyai",
+          "albumId": "44AtpFbYw5xNMcLpzXdG2K",
+          "albumUrl": "https://open.spotify.com/album/44AtpFbYw5xNMcLpzXdG2K",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273b0572cd3e3993747bf3931b2",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273b0572cd3e3993747bf3931b2",
+            "https://i.scdn.co/image/ab67616d00001e02b0572cd3e3993747bf3931b2",
+            "https://i.scdn.co/image/ab67616d00004851b0572cd3e3993747bf3931b2"
+          ],
+          "durationMs": 257946,
+          "artistId": "4J6CnIqPEtWYn3la2YYj2c"
+        },
+        {
+          "title": "Greetings",
+          "artist": "Joni Haastrup",
+          "spotifyTrackId": "6PNcHnt3qu2RXY1Y6Pn1l3",
+          "spotifyUri": "spotify:track:6PNcHnt3qu2RXY1Y6Pn1l3",
+          "spotifyUrl": "https://open.spotify.com/track/6PNcHnt3qu2RXY1Y6Pn1l3",
+          "album": "Wake Up Your Mind",
+          "albumId": "6PCekHK3pB3vuGDEaEZiRd",
+          "albumUrl": "https://open.spotify.com/album/6PCekHK3pB3vuGDEaEZiRd",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2736030fb39a8c7894bdec83b54",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2736030fb39a8c7894bdec83b54",
+            "https://i.scdn.co/image/ab67616d00001e026030fb39a8c7894bdec83b54",
+            "https://i.scdn.co/image/ab67616d000048516030fb39a8c7894bdec83b54"
+          ],
+          "durationMs": 374933,
+          "artistId": "4Mp7yETSzhsOZt0lm4TaRu"
+        },
+        {
+          "title": "Disco Dancer",
+          "artist": "Kiki Gyan",
+          "spotifyTrackId": "2cg2qFUrMNRWqwZViXp2B2",
+          "spotifyUri": "spotify:track:2cg2qFUrMNRWqwZViXp2B2",
+          "spotifyUrl": "https://open.spotify.com/track/2cg2qFUrMNRWqwZViXp2B2",
+          "album": "24 Hours in a Disco 1978-82",
+          "albumId": "2FFgeHZvd8RWBXpQvZuygg",
+          "albumUrl": "https://open.spotify.com/album/2FFgeHZvd8RWBXpQvZuygg",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27320936a48dd46af6a3097a174",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27320936a48dd46af6a3097a174",
+            "https://i.scdn.co/image/ab67616d00001e0220936a48dd46af6a3097a174",
+            "https://i.scdn.co/image/ab67616d0000485120936a48dd46af6a3097a174"
+          ],
+          "durationMs": 416800,
+          "artistId": "4lxYjU4q6B1KoDJOvNXzQy"
+        },
+        {
+          "title": "Super Afrobeat",
+          "artist": "The Daktaris",
+          "spotifyTrackId": "1SQyyy1NsxK5Ex9VxvIFgU",
+          "spotifyUri": "spotify:track:1SQyyy1NsxK5Ex9VxvIFgU",
+          "spotifyUrl": "https://open.spotify.com/track/1SQyyy1NsxK5Ex9VxvIFgU",
+          "album": "Soul Explosion",
+          "albumId": "2TAMhnKPSnun1WMj5o9Ag3",
+          "albumUrl": "https://open.spotify.com/album/2TAMhnKPSnun1WMj5o9Ag3",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273fe2626fed00955eaedcf3478",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273fe2626fed00955eaedcf3478",
+            "https://i.scdn.co/image/ab67616d00001e02fe2626fed00955eaedcf3478",
+            "https://i.scdn.co/image/ab67616d00004851fe2626fed00955eaedcf3478"
+          ],
+          "durationMs": 188813,
+          "artistId": "42ccKlw9sHnNr29o6gqnsv"
+        },
+        {
+          "title": "Heavy Heavy Heavy",
+          "artist": "Geraldo Pino",
+          "spotifyTrackId": "1kUHYY59MuSw5brKiqSybe",
+          "spotifyUri": "spotify:track:1kUHYY59MuSw5brKiqSybe",
+          "spotifyUrl": "https://open.spotify.com/track/1kUHYY59MuSw5brKiqSybe",
+          "album": "Heavy Heavy Heavy",
+          "albumId": "4G6YPF5Csh4vTigVwfcgQY",
+          "albumUrl": "https://open.spotify.com/album/4G6YPF5Csh4vTigVwfcgQY",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2739cbc12928afb1a7e77ad22d3",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2739cbc12928afb1a7e77ad22d3",
+            "https://i.scdn.co/image/ab67616d00001e029cbc12928afb1a7e77ad22d3",
+            "https://i.scdn.co/image/ab67616d000048519cbc12928afb1a7e77ad22d3"
+          ],
+          "durationMs": 394920,
+          "artistId": "6aUmoNP3dS6an1wvsfK7vg"
+        },
+        {
+          "title": "Gbeti Madjro",
+          "artist": "Orchestre Poly-Rythmo de Cotonou",
+          "spotifyTrackId": "3oyGo4wXUNgN911v9O0rvO",
+          "spotifyUri": "spotify:track:3oyGo4wXUNgN911v9O0rvO",
+          "spotifyUrl": "https://open.spotify.com/track/3oyGo4wXUNgN911v9O0rvO",
+          "album": "African Scream Contest: Raw & Psychedelic Afro Sounds from Benin & Togo 70s (Analog Africa No. 3)",
+          "albumId": "32JUHmz45lD9aVQP2vCLWG",
+          "albumUrl": "https://open.spotify.com/album/32JUHmz45lD9aVQP2vCLWG",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27308c48e41ade221ab757140e0",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27308c48e41ade221ab757140e0",
+            "https://i.scdn.co/image/ab67616d00001e0208c48e41ade221ab757140e0",
+            "https://i.scdn.co/image/ab67616d0000485108c48e41ade221ab757140e0"
+          ],
+          "durationMs": 174146,
+          "artistId": "2hzzC6W1jnkn6x6RyutlB3"
         }
       ]
     },
@@ -30423,6 +31737,42 @@
           ],
           "durationMs": 230600,
           "artistId": "41oppqjRz0wE0qI3WF2nZQ"
+        },
+        {
+          "title": "Vou Desafiar Você",
+          "artist": "Mc Sapao, DJ Detonna",
+          "spotifyTrackId": "0P3k6Jipqv1UWX0a4GmUuj",
+          "spotifyUri": "spotify:track:0P3k6Jipqv1UWX0a4GmUuj",
+          "spotifyUrl": "https://open.spotify.com/track/0P3k6Jipqv1UWX0a4GmUuj",
+          "album": "Vou Desafiar Você",
+          "albumId": "1wt9gQ0ol2V68bh3WJ6s21",
+          "albumUrl": "https://open.spotify.com/album/1wt9gQ0ol2V68bh3WJ6s21",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273389e36767a5cf58bdd01b96f",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273389e36767a5cf58bdd01b96f",
+            "https://i.scdn.co/image/ab67616d00001e02389e36767a5cf58bdd01b96f",
+            "https://i.scdn.co/image/ab67616d00004851389e36767a5cf58bdd01b96f"
+          ],
+          "durationMs": 242000,
+          "artistId": "4I4iP1ZXPT2eLo3R4cBPig"
+        },
+        {
+          "title": "Fuego",
+          "artist": "DJ Snake, Sean Paul, Anitta, Tainy",
+          "spotifyTrackId": "2hO7XfBcS5R957rg0VjAsy",
+          "spotifyUri": "spotify:track:2hO7XfBcS5R957rg0VjAsy",
+          "spotifyUrl": "https://open.spotify.com/track/2hO7XfBcS5R957rg0VjAsy",
+          "album": "Dance Hits",
+          "albumId": "2oaE06BU3q22T17nzaNEtL",
+          "albumUrl": "https://open.spotify.com/album/2oaE06BU3q22T17nzaNEtL",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2734f938a03a5662310f7bcf401",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2734f938a03a5662310f7bcf401",
+            "https://i.scdn.co/image/ab67616d00001e024f938a03a5662310f7bcf401",
+            "https://i.scdn.co/image/ab67616d000048514f938a03a5662310f7bcf401"
+          ],
+          "durationMs": 195428,
+          "artistId": "540vIaP2JwjQb9dm3aArA4"
         }
       ]
     },
@@ -30939,6 +32289,42 @@
           ],
           "durationMs": 246640,
           "artistId": "3rs3EOlJ8jyPpdGiQ9Mhub"
+        },
+        {
+          "title": "Nereyda",
+          "artist": "Raulin Rodriguez",
+          "spotifyTrackId": "4GqF1OeM18jaUiCs56JR5s",
+          "spotifyUri": "spotify:track:4GqF1OeM18jaUiCs56JR5s",
+          "spotifyUrl": "https://open.spotify.com/track/4GqF1OeM18jaUiCs56JR5s",
+          "album": "Regresa Amor",
+          "albumId": "64PLhfXkELD6htYvIBb4gv",
+          "albumUrl": "https://open.spotify.com/album/64PLhfXkELD6htYvIBb4gv",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2738c653a624eb875e0f1dae6e0",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2738c653a624eb875e0f1dae6e0",
+            "https://i.scdn.co/image/ab67616d00001e028c653a624eb875e0f1dae6e0",
+            "https://i.scdn.co/image/ab67616d000048518c653a624eb875e0f1dae6e0"
+          ],
+          "durationMs": 295760,
+          "artistId": "5rvaaWutd0gsbc2iMNo9k5"
+        },
+        {
+          "title": "Intentalo Tu",
+          "artist": "Joe Veras",
+          "spotifyTrackId": "2UFQi6Zr1yeaaUaUmbw4ZI",
+          "spotifyUri": "spotify:track:2UFQi6Zr1yeaaUaUmbw4ZI",
+          "spotifyUrl": "https://open.spotify.com/track/2UFQi6Zr1yeaaUaUmbw4ZI",
+          "album": "Carta De Verano",
+          "albumId": "0ycfoja65NlV6hdnikma8k",
+          "albumUrl": "https://open.spotify.com/album/0ycfoja65NlV6hdnikma8k",
+          "albumImage": "https://i.scdn.co/image/6c2c640245516b6f22e729b00bcfd427a98694a3",
+          "albumImages": [
+            "https://i.scdn.co/image/6c2c640245516b6f22e729b00bcfd427a98694a3",
+            "https://i.scdn.co/image/755d03e5795cdf29cda90c07ebc64a37330785f3",
+            "https://i.scdn.co/image/3dffd9fd4bfe490d16bb99cb43ebb249cf7d1a84"
+          ],
+          "durationMs": 245253,
+          "artistId": "3pbg6hZGMHg6G5TiuCh21K"
         }
       ]
     },
@@ -32424,6 +33810,96 @@
           ],
           "durationMs": 231378,
           "artistId": "6RPeBghYnSwGV6FOw7huuN"
+        },
+        {
+          "title": "Bebe Dame - LIVE FROM RED ROCKS",
+          "artist": "Grupo Frontera",
+          "spotifyTrackId": "5maA4nrS2dKUFh1FpMbBZ1",
+          "spotifyUri": "spotify:track:5maA4nrS2dKUFh1FpMbBZ1",
+          "spotifyUrl": "https://open.spotify.com/track/5maA4nrS2dKUFh1FpMbBZ1",
+          "album": "GRUPO FRONTERA - LIVE FROM RED ROCKS",
+          "albumId": "3YoKuTYZjPL2dfiRkABjoN",
+          "albumUrl": "https://open.spotify.com/album/3YoKuTYZjPL2dfiRkABjoN",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b27399ca82dcf10602c5273715ea",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b27399ca82dcf10602c5273715ea",
+            "https://i.scdn.co/image/ab67616d00001e0299ca82dcf10602c5273715ea",
+            "https://i.scdn.co/image/ab67616d0000485199ca82dcf10602c5273715ea"
+          ],
+          "durationMs": 248149,
+          "artistId": "6XkjpgcEsYab502Vr1bBeW"
+        },
+        {
+          "title": "Porte Freson",
+          "artist": "Kevin AMF",
+          "spotifyTrackId": "2b5C8yfEb7SX6wT4eyh3rs",
+          "spotifyUri": "spotify:track:2b5C8yfEb7SX6wT4eyh3rs",
+          "spotifyUrl": "https://open.spotify.com/track/2b5C8yfEb7SX6wT4eyh3rs",
+          "album": "Porte Freson",
+          "albumId": "1LDHFFnVz8MuxYPe8ExTVX",
+          "albumUrl": "https://open.spotify.com/album/1LDHFFnVz8MuxYPe8ExTVX",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273ed863eedb23141d7952714d4",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273ed863eedb23141d7952714d4",
+            "https://i.scdn.co/image/ab67616d00001e02ed863eedb23141d7952714d4",
+            "https://i.scdn.co/image/ab67616d00004851ed863eedb23141d7952714d4"
+          ],
+          "durationMs": 172285,
+          "artistId": "1XtR9vPQD6cjmHlR5PuHPu"
+        },
+        {
+          "title": "FIRST LOVE",
+          "artist": "Oscar Ortiz, Edgardo Nuñez",
+          "spotifyTrackId": "3QQAeMQbbjZXVFbF8DgFWT",
+          "spotifyUri": "spotify:track:3QQAeMQbbjZXVFbF8DgFWT",
+          "spotifyUrl": "https://open.spotify.com/track/3QQAeMQbbjZXVFbF8DgFWT",
+          "album": "FIRST LOVE",
+          "albumId": "4NNAc6EF4agYuWUqZ5OZr0",
+          "albumUrl": "https://open.spotify.com/album/4NNAc6EF4agYuWUqZ5OZr0",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273e47439187384e475312992b9",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273e47439187384e475312992b9",
+            "https://i.scdn.co/image/ab67616d00001e02e47439187384e475312992b9",
+            "https://i.scdn.co/image/ab67616d00004851e47439187384e475312992b9"
+          ],
+          "durationMs": 169440,
+          "artistId": "0FvHxb8a4I0A2i8jKCsFei"
+        },
+        {
+          "title": "Conmigo No Pueden",
+          "artist": "HERNAN TREJO",
+          "spotifyTrackId": "6LbiJSK6NNs9zmDDelpCd7",
+          "spotifyUri": "spotify:track:6LbiJSK6NNs9zmDDelpCd7",
+          "spotifyUrl": "https://open.spotify.com/track/6LbiJSK6NNs9zmDDelpCd7",
+          "album": "Conmigo No Pueden",
+          "albumId": "5HpW8vzFbaJ1fWg0f2xY4p",
+          "albumUrl": "https://open.spotify.com/album/5HpW8vzFbaJ1fWg0f2xY4p",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b273d19c4a4435a5bca9fad512e0",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b273d19c4a4435a5bca9fad512e0",
+            "https://i.scdn.co/image/ab67616d00001e02d19c4a4435a5bca9fad512e0",
+            "https://i.scdn.co/image/ab67616d00004851d19c4a4435a5bca9fad512e0"
+          ],
+          "durationMs": 153043,
+          "artistId": "2JW58Zzu11HCWLaMou9UGD"
+        },
+        {
+          "title": "Corazón Frío",
+          "artist": "Jasiel Nuñez, DannyLux",
+          "spotifyTrackId": "0KSwFEkVh0KCBR0TwqBVen",
+          "spotifyUri": "spotify:track:0KSwFEkVh0KCBR0TwqBVen",
+          "spotifyUrl": "https://open.spotify.com/track/0KSwFEkVh0KCBR0TwqBVen",
+          "album": "Corazón Frío",
+          "albumId": "7aC9iMxYc7mHTN3mJWZFc1",
+          "albumUrl": "https://open.spotify.com/album/7aC9iMxYc7mHTN3mJWZFc1",
+          "albumImage": "https://i.scdn.co/image/ab67616d0000b2738210922bd13ba3142d6dc755",
+          "albumImages": [
+            "https://i.scdn.co/image/ab67616d0000b2738210922bd13ba3142d6dc755",
+            "https://i.scdn.co/image/ab67616d00001e028210922bd13ba3142d6dc755",
+            "https://i.scdn.co/image/ab67616d000048518210922bd13ba3142d6dc755"
+          ],
+          "durationMs": 263810,
+          "artistId": "0T8Ix53aIN4F7aEKj4EnKy"
         }
       ]
     },

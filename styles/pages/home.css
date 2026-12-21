@@ -1,4 +1,6 @@
 .home-layout {
+  --track-row-height: 56px;
+  --first-track-row-height: 76px;
   display: grid;
   grid-template:
     "hero tracks" auto
@@ -294,6 +296,7 @@
 }
 
 .recommendation-panel:not([hidden]) {
+  display: grid;
   flex: 1 1 auto;
   min-width: 0;
 }
@@ -307,13 +310,15 @@
   list-style: none;
 }
 
-.artist-list > .empty-state {
+.artist-list > .empty-state,
+.artist-list > .artist-card:last-child:nth-child(odd) {
   grid-column: 1 / -1;
 }
 
 .artist-card {
+  --artist-portrait-size: 54px;
   display: grid;
-  grid-template-columns: 54px minmax(0, 1fr);
+  grid-template-columns: var(--artist-portrait-size) minmax(0, 1fr);
   gap: 11px;
   align-items: center;
   min-height: 78px;
@@ -323,10 +328,14 @@
   background: var(--bg-panel-2);
 }
 
+.artist-card:first-child {
+  --artist-portrait-size: 60px;
+}
+
 .artist-portrait {
   position: relative;
   display: grid;
-  width: 54px;
+  width: var(--artist-portrait-size);
   aspect-ratio: 1;
   place-items: center;
   overflow: hidden;
@@ -371,6 +380,10 @@
   text-underline-offset: 3px;
 }
 
+.artist-card:first-child .artist-name {
+  font-size: 1rem;
+}
+
 .artist-external {
   margin-inline-start: 4px;
   color: var(--accent);
@@ -400,6 +413,8 @@
 }
 
 .track-list {
+  display: flex;
+  flex-direction: column;
   padding: 0;
   margin: 0;
   list-style: none;
@@ -408,18 +423,19 @@
 .track-list li {
   --track-cover-size: 40px;
   display: grid;
-  grid-template-columns: 46px minmax(0, 1fr) auto 44px;
+  flex: 1 0 auto;
+  grid-template-columns: 56px minmax(0, 1fr) auto 44px;
   align-items: center;
   gap: 11px;
-  min-height: 56px;
+  min-height: var(--track-row-height);
   padding: 5px 3px;
   border-bottom: 1px solid var(--line);
   transition: background 150ms ease;
 }
 
 .track-list li:first-child:not(.empty-state) {
-  --track-cover-size: 46px;
-  min-height: 64px;
+  --track-cover-size: 56px;
+  min-height: var(--first-track-row-height);
 }
 
 .track-list li:last-child {
@@ -513,7 +529,7 @@
 }
 
 .track-list li:first-child .track-title {
-  font-size: 0.98rem;
+  font-size: 1.0625rem;
 }
 
 a.track-title:hover {
@@ -601,14 +617,47 @@ a.track-title:hover {
 }
 
 @media (min-width: 741px) {
-  .detail-panel:has(.recommendation-panel:not([hidden]) > :is(.track-list, .artist-list) > :nth-child(4)) {
-    align-self: stretch;
-    contain: size;
+  .home-layout {
+    --track-row-height: 49px;
   }
 
-  .recommendation-panel {
-    min-block-size: 0;
-    overflow-y: auto;
+  .detail-panel:has(.recommendation-panel:not([hidden]) > :is(.track-list, .artist-list) > :nth-child(4)) {
+    align-self: stretch;
+  }
+
+  .browse-panel:has(.genre-card:nth-child(8)) {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+  }
+
+  .browse-panel .genre-grid {
+    flex: 1 0 auto;
+  }
+
+  .track-list li:not(.empty-state) {
+    padding-block: 2px;
+  }
+
+  .artist-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .artist-list:has(> .artist-card:nth-child(4)) {
+    /* Reserve the same minimum height as the 20-track list. */
+    min-block-size: calc(19 * var(--track-row-height) + var(--first-track-row-height));
+  }
+}
+
+@media (min-width: 741px) and (max-width: 980px) {
+  .artist-card {
+    --artist-portrait-size: 40px;
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .artist-card:first-child {
+    --artist-portrait-size: 46px;
   }
 }
 
