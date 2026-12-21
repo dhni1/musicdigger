@@ -165,7 +165,7 @@ class SpotifyCatalog:
                 tracks = []
 
         if not tracks:
-            tracks = local_tracks[:TRACKS_PER_GENRE]
+            tracks = local_tracks
 
         enriched_track_count = sum(bool(track.get("albumImage")) for track in tracks)
         if enriched_track_count == len(tracks) and tracks:
@@ -175,7 +175,7 @@ class SpotifyCatalog:
         else:
             tracks_source = "local"
         tracks_complete = (
-            len(tracks) >= TRACKS_PER_GENRE
+            len(tracks) >= (len(local_tracks) or TRACKS_PER_GENRE)
             and enriched_track_count == len(tracks)
         )
 
@@ -257,7 +257,7 @@ class SpotifyCatalog:
         return self._search_tracks_for_genre(search_terms)
 
     def _enrich_local_tracks(self, local_tracks):
-        tracks = [dict(track) for track in local_tracks[:TRACKS_PER_GENRE]]
+        tracks = [dict(track) for track in local_tracks]
         if not tracks:
             return []
 

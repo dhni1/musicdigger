@@ -129,8 +129,8 @@ class VinylAnimationPerformanceTests(unittest.TestCase):
         self.assertIsNotNone(modal_open)
         self.assertIn("requestImmediatePlaybackPoll();", modal_open.group("body"))
 
-    def test_all_eight_genre_covers_start_loading_and_get_one_retry(self):
-        self.assertIn("loading: 'eager'", self.home_js)
+    def test_first_eight_genre_covers_load_eagerly_and_covers_get_one_retry(self):
+        self.assertIn("loading: index < 8 ? 'eager' : 'lazy'", self.home_js)
         self.assertIn("COVER_IMAGE_RETRY_DELAY_MS", self.home_js)
         self.assertIn("retryAttempted", self.home_js)
 

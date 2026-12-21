@@ -294,9 +294,7 @@
 }
 
 .recommendation-panel:not([hidden]) {
-  display: flex;
   flex: 1 1 auto;
-  flex-direction: column;
   min-width: 0;
 }
 
@@ -402,9 +400,6 @@
 }
 
 .track-list {
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
   padding: 0;
   margin: 0;
   list-style: none;
@@ -413,7 +408,6 @@
 .track-list li {
   --track-cover-size: 40px;
   display: grid;
-  flex: 1 0 auto;
   grid-template-columns: 46px minmax(0, 1fr) auto 44px;
   align-items: center;
   gap: 11px;
@@ -607,8 +601,14 @@ a.track-title:hover {
 }
 
 @media (min-width: 741px) {
-  .detail-panel:has(#tracks-panel:not([hidden]) .track-list > li:nth-child(4)) {
+  .detail-panel:has(.recommendation-panel:not([hidden]) > :is(.track-list, .artist-list) > :nth-child(4)) {
     align-self: stretch;
+    contain: size;
+  }
+
+  .recommendation-panel {
+    min-block-size: 0;
+    overflow-y: auto;
   }
 }
 

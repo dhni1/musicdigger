@@ -22,7 +22,7 @@ import {
 import { collectRepresentativeArtists } from './artists.js?v=20261221-6';
 
 function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActiveNav, showView }) {
-  const GENRE_CATALOG_VERSION = '20261221-4';
+  const GENRE_CATALOG_VERSION = '20261221-7';
   const GENRE_DETAIL_RETRY_MS = 60_000;
   const COVER_IMAGE_RETRY_DELAY_MS = 750;
   const genreDetailRequests = new Map();
@@ -606,6 +606,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     if (!elements.artistsPanel.hidden) {
       renderArtists(tracks, genre.detailsLoading);
     }
+    syncRecommendationScroll();
 
     renderGenreConnections(genre);
     renderMapSelection(genre);
@@ -656,13 +657,17 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     elements.tracksPanel.hidden = showArtists;
     elements.trackCountLabel.hidden = showArtists;
     elements.artistsPanel.hidden = !showArtists;
+    syncRecommendationScroll();
     if (!showArtists) {
       return;
     }
 
     renderCurrentGenreArtists();
     if (!artistCatalogueRequest) {
-      artistCatalogueRequest = fetchWithTimeout('/data/spotify-artists.json', BACKEND_REQUEST_TIMEOUT_MS)
+      artistCatalogueRequest = fetchWithTimeout(
+        `/data/spotify-artists.json?v=${GENRE_CATALOG_VERSION}`,
+        BACKEND_REQUEST_TIMEOUT_MS,
+      )
         .then(response => {
           if (!response.ok) {
             throw new Error('Artist catalogue unavailable');
@@ -678,6 +683,15 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
         .catch(() => {
           artistCatalogueRequest = null;
         });
+    }
+  }
+
+  function syncRecommendationScroll() {
+    const panel = elements.artistsPanel.hidden ? elements.tracksPanel : elements.artistsPanel;
+    const genreId = state.currentGenreId ?? '';
+    if (panel.dataset.scrollGenre !== genreId) {
+      panel.scrollTop = 0;
+      panel.dataset.scrollGenre = genreId;
     }
   }
 
@@ -860,9 +874,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     const image = createElement('img', {
       attributes: {
         alt: '',
-        // A genre only renders eight covers. Loading the complete visible list
-        // immediately avoids placeholders lingering inside the scroll panel.
-        loading: 'eager',
+        loading: index < 8 ? 'eager' : 'lazy',
         decoding: 'async',
         fetchpriority: index === 0 ? 'high' : 'auto',
       },
@@ -1080,6 +1092,7 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     if (!elements.artistsPanel.hidden) {
       renderArtists([]);
     }
+    syncRecommendationScroll();
     renderGenreConnections(null);
     renderMapSelection(null);
     renderGenreMap();

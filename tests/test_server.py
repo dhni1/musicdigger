@@ -522,7 +522,7 @@ class GenreIdentityTests(unittest.TestCase):
         self.assertEqual(len(genre_ids), len(genres))
 
         for genre in genres:
-            self.assertEqual(len(genre["tracks"]), server.TRACKS_PER_GENRE)
+            self.assertGreater(len(genre["tracks"]), server.TRACKS_PER_GENRE)
             self.assertTrue(
                 all(
                     track.get("title", "").strip()
@@ -537,7 +537,7 @@ class GenreIdentityTests(unittest.TestCase):
                 )
                 for track in genre["tracks"]
             }
-            self.assertEqual(len(track_keys), server.TRACKS_PER_GENRE)
+            self.assertEqual(len(track_keys), len(genre["tracks"]))
             if genre.get("parent"):
                 self.assertIn(genre["parent"], genre_ids)
             for relation in ["subgenres", "similar", "fusion"]:
@@ -552,7 +552,7 @@ class GenreIdentityTests(unittest.TestCase):
         self.assertTrue(all(genre["spotifySearchTerms"] for genre in expansion))
         self.assertTrue(
             all(
-                len(genre["tracks"]) == server.TRACKS_PER_GENRE
+                len(genre["tracks"]) > server.TRACKS_PER_GENRE
                 for genre in expansion
             )
         )
@@ -590,7 +590,9 @@ class GenreIdentityTests(unittest.TestCase):
                     detail = catalog.get_genre_details(query)
                     self.assertEqual(detail["id"], genre_id)
                     self.assertEqual(detail["koreanName"], name)
-                    self.assertEqual(len(detail["tracks"]), server.TRACKS_PER_GENRE)
+                    genre = server.find_local_genre(genre_id, spotify_backed=False)
+                    self.assertGreater(len(detail["tracks"]), server.TRACKS_PER_GENRE)
+                    self.assertEqual(detail["tracks"], genre["tracks"])
 
         self.assertEqual(names, expected_names)
 
