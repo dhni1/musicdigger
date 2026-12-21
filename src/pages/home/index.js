@@ -19,6 +19,7 @@ import {
   makeTrackKey,
   slugify,
 } from '../../shared/utils.js?v=20260716-1';
+import { collectRepresentativeArtists } from './artists.js?v=20261221-6';
 
 function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActiveNav, showView }) {
   const GENRE_CATALOG_VERSION = '20261221-4';
@@ -27,6 +28,8 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
   const genreDetailRequests = new Map();
   const spotifyOembedCoverRequests = new Map();
   let browseScope = 'all';
+  let artistCatalogue;
+  let artistCatalogueRequest;
 
   async function loadGenres() {
     let bootstrapGenres;
@@ -600,6 +603,9 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     } else {
       renderTracks(tracks);
     }
+    if (!elements.artistsPanel.hidden) {
+      renderArtists(tracks, genre.detailsLoading);
+    }
 
     renderGenreConnections(genre);
     renderMapSelection(genre);
@@ -614,6 +620,146 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
         tagName: 'li',
       }),
     );
+  }
+
+  function bindRecommendationTabs() {
+    const tabs = [elements.tracksTab, elements.artistsTab];
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => selectRecommendationTab(tab));
+      tab.addEventListener('keydown', event => {
+        const nextIndex = {
+          ArrowLeft: (index - 1 + tabs.length) % tabs.length,
+          ArrowRight: (index + 1) % tabs.length,
+          Home: 0,
+          End: tabs.length - 1,
+        }[event.key];
+        if (nextIndex === undefined) {
+          return;
+        }
+
+        event.preventDefault();
+        selectRecommendationTab(tabs[nextIndex]);
+        tabs[nextIndex].focus();
+      });
+    });
+    elements.homeTracksLink.addEventListener('click', () => selectRecommendationTab(elements.tracksTab));
+  }
+
+  function selectRecommendationTab(tab) {
+    for (const button of [elements.tracksTab, elements.artistsTab]) {
+      const active = button === tab;
+      button.setAttribute('aria-selected', String(active));
+      button.tabIndex = active ? 0 : -1;
+    }
+
+    const showArtists = tab === elements.artistsTab;
+    elements.tracksPanel.hidden = showArtists;
+    elements.trackCountLabel.hidden = showArtists;
+    elements.artistsPanel.hidden = !showArtists;
+    if (!showArtists) {
+      return;
+    }
+
+    renderCurrentGenreArtists();
+    if (!artistCatalogueRequest) {
+      artistCatalogueRequest = fetchWithTimeout('/data/spotify-artists.json', BACKEND_REQUEST_TIMEOUT_MS)
+        .then(response => {
+          if (!response.ok) {
+            throw new Error('Artist catalogue unavailable');
+          }
+          return response.json();
+        })
+        .then(data => {
+          artistCatalogue = data;
+          if (!elements.artistsPanel.hidden) {
+            renderCurrentGenreArtists();
+          }
+        })
+        .catch(() => {
+          artistCatalogueRequest = null;
+        });
+    }
+  }
+
+  function renderCurrentGenreArtists() {
+    const genre = state.genres.find(item => item.id === state.currentGenreId);
+    renderArtists(genre?.tracks ?? [], genre?.detailsLoading);
+  }
+
+  function renderArtists(tracks, loading = false) {
+    const artists = collectRepresentativeArtists(tracks, artistCatalogue);
+    const signature = JSON.stringify([loading, artists]);
+    if (elements.artistList.dataset.renderSignature === signature) {
+      return;
+    }
+    elements.artistList.dataset.renderSignature = signature;
+    if (elements.artistList.contains(document.activeElement)) {
+      elements.artistsPanel.focus({ preventScroll: true });
+    }
+    clearChildren(elements.artistList);
+
+    if (!artists.length) {
+      elements.artistList.appendChild(createEmptyState(
+        loading ? '대표 아티스트를 찾고 있습니다.' : '소개할 아티스트가 아직 없습니다.',
+        { tagName: 'li' },
+      ));
+      return;
+    }
+
+    artists.forEach(artist => {
+      const card = createElement('li', { className: 'artist-card' });
+      const portrait = createElement('div', {
+        className: 'artist-portrait',
+        text: getTrackMonogram(artist.name),
+        attributes: { 'aria-hidden': 'true' },
+      });
+      const imageUrl = sanitizeHttpUrl(artist.image);
+      if (imageUrl) {
+        const image = createElement('img', {
+          attributes: { alt: '', loading: 'lazy', decoding: 'async' },
+        });
+        image.addEventListener('load', () => image.classList.add('is-ready'), { once: true });
+        image.addEventListener('error', () => image.remove(), { once: true });
+        image.src = imageUrl;
+        portrait.appendChild(image);
+      }
+
+      const info = createElement('div', { className: 'artist-card-info' });
+      const action = artist.hasProfile ? '프로필 열기' : '검색';
+      const profileLink = createElement('a', {
+        className: 'artist-name',
+        text: artist.name,
+        attributes: {
+          href: artist.href,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          'aria-label': `${artist.name} Spotify에서 ${action} (새 탭)`,
+        },
+      });
+      profileLink.appendChild(createElement('span', {
+        className: 'artist-external',
+        text: '↗',
+        attributes: { 'aria-hidden': 'true' },
+      }));
+      info.appendChild(profileLink);
+
+      const songs = createElement('ul', {
+        className: 'artist-tracks',
+        attributes: { 'aria-label': '추천곡' },
+      });
+      artist.tracks.slice(0, 2).forEach(track => {
+        const song = createElement('li');
+        const spotifyUrl = getSpotifyTrackUrl(track);
+        song.appendChild(spotifyUrl ? createElement('a', {
+          text: track.title,
+          attributes: { href: spotifyUrl, target: '_blank', rel: 'noopener noreferrer' },
+        }) : createTextBlock('span', track.title));
+        songs.appendChild(song);
+      });
+      info.appendChild(songs);
+      card.append(portrait, info);
+      elements.artistList.appendChild(card);
+    });
   }
 
   async function fetchWithTimeout(url, timeoutMs) {
@@ -931,6 +1077,9 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
         tagName: 'li',
       }),
     );
+    if (!elements.artistsPanel.hidden) {
+      renderArtists([]);
+    }
     renderGenreConnections(null);
     renderMapSelection(null);
     renderGenreMap();
@@ -1014,6 +1163,8 @@ function createHomePage({ likeTrack, renderGenreMap, renderMapSelection, setActi
     const genre = state.genres.find(item => item.id === state.currentGenreId);
     return genre?.name ?? 'No Genre';
   }
+
+  bindRecommendationTabs();
 
   return {
     applySearch,

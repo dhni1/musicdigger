@@ -16,7 +16,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="design.css?v=20261221-5">
+  <link rel="stylesheet" href="design.css?v=20261221-6">
   <script src="config.js"></script>
   <script src="spotify-config.js"></script>
 </head>
@@ -162,13 +162,24 @@
               </div>
             </section>
 
-            <section id="essential-tracks" class="panel-surface detail-panel" aria-labelledby="tracks-heading" tabindex="-1">
+            <section id="essential-tracks" class="panel-surface detail-panel" aria-label="장르 추천" tabindex="-1">
               <header class="home-section-heading">
-                <h2 id="tracks-heading">대표곡</h2>
-                <p class="home-track-meta"><span id="current-genre-chip"></span><span><span id="track-count">0</span>곡</span></p>
+                <div class="segmented-control" role="tablist" aria-label="추천 보기">
+                  <button id="tracks-tab" type="button" role="tab" aria-selected="true" aria-controls="tracks-panel">대표곡</button>
+                  <button id="artists-tab" type="button" role="tab" aria-selected="false" aria-controls="artists-panel" tabindex="-1">대표 아티스트</button>
+                </div>
+                <p class="home-track-meta">
+                  <span id="current-genre-chip"></span>
+                  <span id="track-count-label"><span id="track-count">0</span>곡</span>
+                </p>
               </header>
 
-              <ol id="track-list" class="track-list"></ol>
+              <div id="tracks-panel" class="recommendation-panel" role="tabpanel" aria-labelledby="tracks-tab" tabindex="0">
+                <ol id="track-list" class="track-list"></ol>
+              </div>
+              <div id="artists-panel" class="recommendation-panel" role="tabpanel" aria-labelledby="artists-tab" tabindex="0" hidden>
+                <ul id="artist-list" class="artist-list"></ul>
+              </div>
             </section>
 
             <aside class="panel-surface side-panel" aria-labelledby="connections-heading">
@@ -195,7 +206,7 @@
               <header class="home-section-heading">
                 <h2 id="browse-heading">장르 둘러보기</h2>
                 <div class="browse-options">
-                  <div class="genre-scope" role="group" aria-label="장르 범위">
+                  <div class="segmented-control" role="group" aria-label="장르 범위">
                     <button id="browse-all" type="button" aria-pressed="true">전체</button>
                     <button id="browse-korean" type="button" aria-pressed="false">한국 장르</button>
                   </div>
@@ -673,6 +684,6 @@
       </div>
     </section>
   </div>
-  <script type="module" src="script.js?v=20261221-5"></script>
+  <script type="module" src="script.js?v=20261221-6"></script>
 </body>
 </html>
